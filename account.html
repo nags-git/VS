@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Account — Veteran Strong</title>
+    <meta name="description" content="Your Veteran Strong member profile, security, notifications, payments, documents, and membership." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+  </head>
+  <body class="portal-body portal-body--white">
+    <a href="#main" class="vs-skip">Skip to content</a>
+
+    <header data-portal-nav data-current="account"></header>
+
+    <main id="main" class="account">
+      <div class="account__inner">
+
+        <nav class="agero-crumbs" aria-label="Breadcrumb">
+          <ol class="agero-crumbs__list">
+            <li><a href="portal.html" class="agero-crumbs__link">Dashboard</a></li>
+            <li class="agero-crumbs__sep" aria-hidden="true">
+              <svg viewBox="0 0 6 10" width="6" height="10" fill="none">
+                <path d="M1 1 L5 5 L1 9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </li>
+            <li><span class="agero-crumbs__current">My Account</span></li>
+          </ol>
+        </nav>
+
+        <!-- Hero -->
+        <section class="account-hero" aria-labelledby="account-title">
+          <p class="account-hero__eyebrow">Member account</p>
+          <h1 id="account-title" class="account-hero__title">Your account, <strong>in one place.</strong></h1>
+          <p class="account-hero__body">Manage your profile, sign-in, notifications, payment methods, documents, and membership &mdash; all in plain English.</p>
+        </section>
+
+        <!-- Member overview (always visible) -->
+        <section class="account-overview" aria-label="Member overview">
+          <article class="account-overview__card">
+            <span class="account-overview__avatar" aria-hidden="true" id="ov-avatar">JJ</span>
+            <div class="account-overview__info">
+              <h2 class="account-overview__name" data-bind="fullName">&mdash;</h2>
+              <ul class="account-overview__meta" role="list">
+                <li data-bind="memberId">Member ID &mdash;</li>
+                <li class="account-overview__sep" aria-hidden="true"></li>
+                <li data-bind="enrolledAt">Member since &mdash;</li>
+                <li class="account-overview__chip" data-bind="planCost">At no cost</li>
+              </ul>
+            </div>
+            <div class="account-overview__actions">
+              <button type="button" class="account-overview__edit" data-tab-go="profile">Edit profile</button>
+            </div>
+          </article>
+        </section>
+
+        <!-- Tabs -->
+        <div class="account-tabs">
+          <div class="account-tabs__head">
+            <div class="account-tabs__rail" role="tablist" aria-label="Account sections">
+              <button type="button" role="tab" class="account-tabs__tab" data-tab="profile" aria-selected="true" aria-controls="panel-profile" id="tab-profile">Profile</button>
+              <button type="button" role="tab" class="account-tabs__tab" data-tab="security" aria-selected="false" aria-controls="panel-security" id="tab-security" tabindex="-1">Security</button>
+              <button type="button" role="tab" class="account-tabs__tab" data-tab="notifications" aria-selected="false" aria-controls="panel-notifications" id="tab-notifications" tabindex="-1">Notifications</button>
+              <button type="button" role="tab" class="account-tabs__tab" data-tab="billing" aria-selected="false" aria-controls="panel-billing" id="tab-billing" tabindex="-1">Billing</button>
+              <button type="button" role="tab" class="account-tabs__tab" data-tab="documents" aria-selected="false" aria-controls="panel-documents" id="tab-documents" tabindex="-1">Documents</button>
+              <button type="button" role="tab" class="account-tabs__tab" data-tab="membership" aria-selected="false" aria-controls="panel-membership" id="tab-membership" tabindex="-1">Membership</button>
+            </div>
+            <button type="button" class="account-tabs__logout" data-account-logout>
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="none" aria-hidden="true">
+                <path d="M11 4 H5 C4 4 3 5 3 6 V14 C3 15 4 16 5 16 H11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M14 7 L17 10 L14 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M17 10 H8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+              Log out
+            </button>
+          </div>
+
+          <!-- Panel: Profile -->
+          <section class="account-tabs__panel" role="tabpanel" id="panel-profile" aria-labelledby="tab-profile" data-tab-panel="profile">
+            <article class="account-block">
+              <header class="account-block__head">
+                <div>
+                  <h2 class="account-block__title">Personal information</h2>
+                  <p class="account-block__sub">Used for identity verification and to mail any documents that can&rsquo;t be delivered electronically.</p>
+                </div>
+                <button type="button" class="account-btn account-btn--ghost">Edit personal info</button>
+              </header>
+              <dl class="account-dl">
+                <div class="account-dl__row">
+                  <dt class="account-dl__label">Full name</dt>
+                  <dd class="account-dl__value" data-bind="fullName">&mdash;</dd>
+                  <dd class="account-dl__hint">From identity verification</dd>
+                </div>
+                <div class="account-dl__row">
+                  <dt class="account-dl__label">Date of birth</dt>
+                  <dd class="account-dl__value" data-bind="dobMasked">&mdash;</dd>
+                  <dd class="account-dl__hint">Masked for security</dd>
+                </div>
+                <div class="account-dl__row">
+                  <dt class="account-dl__label">Email</dt>
+                  <dd class="account-dl__value" data-bind="email">&mdash;</dd>
+                  <dd class="account-dl__hint"><a href="#">Change</a></dd>
+                </div>
+                <div class="account-dl__row">
+                  <dt class="account-dl__label">Phone</dt>
+                  <dd class="account-dl__value" data-bind="phone">&mdash;</dd>
+                  <dd class="account-dl__hint"><a href="#">Change</a></dd>
+                </div>
+                <div class="account-dl__row">
+                  <dt class="account-dl__label">Mailing address</dt>
+                  <dd class="account-dl__value" data-bind="address">&mdash;</dd>
+                  <dd class="account-dl__hint"><a href="#">Change</a></dd>
+                </div>
+              </dl>
+            </article>
+          </section>
+
+          <!-- Panel: Security -->
+          <section class="account-tabs__panel" role="tabpanel" id="panel-security" aria-labelledby="tab-security" data-tab-panel="security" hidden>
+            <article class="account-block">
+              <header class="account-block__head">
+                <div>
+                  <h2 class="account-block__title">Sign-in &amp; security</h2>
+                  <p class="account-block__sub">Your sign-in method, password, and where you&rsquo;ve been signed in recently.</p>
+                </div>
+                <button type="button" class="account-btn account-btn--ghost">Sign out everywhere</button>
+              </header>
+
+              <div class="account-stack">
+                <div class="account-row">
+                  <div class="account-row__main">
+                    <h3 class="account-row__title">Email login</h3>
+                    <p class="account-row__sub" data-bind="email">&mdash;</p>
+                  </div>
+                  <button type="button" class="account-btn account-btn--text">Change</button>
+                </div>
+                <div class="account-row">
+                  <div class="account-row__main">
+                    <h3 class="account-row__title">Password</h3>
+                    <p class="account-row__sub">Last changed about 6 months ago</p>
+                  </div>
+                  <button type="button" class="account-btn account-btn--text">Change</button>
+                </div>
+                <div class="account-row">
+                  <div class="account-row__main">
+                    <h3 class="account-row__title">2-step verification</h3>
+                    <p class="account-row__sub">Required for sign-in. Codes sent by SMS to the phone on file.</p>
+                  </div>
+                  <label class="account-toggle">
+                    <input type="checkbox" checked aria-label="Two-step verification" />
+                    <span class="account-toggle__track"><span class="account-toggle__thumb"></span></span>
+                  </label>
+                </div>
+              </div>
+            </article>
+
+            <article class="account-block">
+              <header class="account-block__head">
+                <div>
+                  <h2 class="account-block__title">Where you&rsquo;re signed in</h2>
+                  <p class="account-block__sub">If you don&rsquo;t recognize one of these, sign out everywhere and change your password.</p>
+                </div>
+              </header>
+              <div class="account-stack" id="sessions"></div>
+            </article>
+
+            <article class="account-block">
+              <header class="account-block__head">
+                <div>
+                  <h2 class="account-block__title">Privacy &amp; data controls</h2>
+                  <p class="account-block__sub">Consent, opt-outs, and how to cancel. Honored separately from any partner programs.</p>
+                </div>
+              </header>
+              <div class="account-stack">
+                <div class="account-row">
+                  <div class="account-row__main">
+                    <h3 class="account-row__title">Manage communication consent</h3>
+                    <p class="account-row__sub">Review, edit, and revoke consents recorded for credit-related communication.</p>
+                  </div>
+                  <button type="button" class="account-btn account-btn--text">Open</button>
+                </div>
+                <div class="account-row">
+                  <div class="account-row__main">
+                    <h3 class="account-row__title">Download privacy record</h3>
+                    <p class="account-row__sub">Export consent and disclosure history.</p>
+                  </div>
+                  <button type="button" class="account-btn account-btn--text">Export</button>
+                </div>
+                <div class="account-row">
+                  <div class="account-row__main">
+                    <h3 class="account-row__title">Cancel monitoring enrollment</h3>
+                    <p class="account-row__sub">Stops Equifax credit monitoring features.</p>
+                  </div>
+                  <button type="button" class="account-btn account-btn--text">Cancel</button>
+                </div>
+                <div class="account-row">
+                  <div class="account-row__main">
+                    <h3 class="account-row__title">Do Not Sell or Share</h3>
+                    <p class="account-row__sub">Honor opt-out of personal information.</p>
+                  </div>
+                  <label class="account-toggle">
+                    <input type="checkbox" checked aria-label="Do Not Sell or Share" />
+                    <span class="account-toggle__track"><span class="account-toggle__thumb"></span></span>
+                  </label>
+                </div>
+              </div>
+            </article>
+          </section>
+
+          <!-- Panel: Notifications -->
+          <section class="account-tabs__panel" role="tabpanel" id="panel-notifications" aria-labelledby="tab-notifications" data-tab-panel="notifications" hidden>
+            <article class="account-block">
+              <header class="account-block__head">
+                <div>
+                  <h2 class="account-block__title">Alert preferences</h2>
+                  <p class="account-block__sub">Turn alerts on or off. Preferences are saved when you toggle.</p>
+                </div>
+              </header>
+              <div class="account-stack">
+                <div class="account-row">
+                  <div class="account-row__main">
+                    <h3 class="account-row__title">Score change</h3>
+                    <p class="account-row__sub">Notify me when my VantageScore changes by 1 point or more.</p>
+                  </div>
+                  <label class="account-toggle">
+                    <input type="checkbox" checked aria-label="Score change alerts" />
+                    <span class="account-toggle__track"><span class="account-toggle__thumb"></span></span>
+                  </label>
+                </div>
+                <div class="account-row">
+                  <div class="account-row__main">
+                    <h3 class="account-row__title">Balance change</h3>
+                    <p class="account-row__sub">Notify me on a meaningful balance movement across my reported accounts.</p>
+                  </div>
+                  <label class="account-toggle">
+                    <input type="checkbox" checked aria-label="Balance change alerts" />
+                    <span class="account-toggle__track"><span class="account-toggle__thumb"></span></span>
+                  </label>
+                </div>
+                <div class="account-row">
+                  <div class="account-row__main">
+                    <h3 class="account-row__title">New inquiry</h3>
+                    <p class="account-row__sub">Notify me when a new hard inquiry appears on my file.</p>
+                  </div>
+                  <label class="account-toggle">
+                    <input type="checkbox" checked aria-label="New inquiry alerts" />
+                    <span class="account-toggle__track"><span class="account-toggle__thumb"></span></span>
+                  </label>
+                </div>
+                <div class="account-row">
+                  <div class="account-row__main">
+                    <h3 class="account-row__title">Address or name change</h3>
+                    <p class="account-row__sub">Notify me on new personal information appearing on my file.</p>
+                  </div>
+                  <label class="account-toggle">
+                    <input type="checkbox" checked aria-label="Address or name change alerts" />
+                    <span class="account-toggle__track"><span class="account-toggle__thumb"></span></span>
+                  </label>
+                </div>
+                <div class="account-row">
+                  <div class="account-row__main">
+                    <h3 class="account-row__title">Telco &amp; utility</h3>
+                    <p class="account-row__sub">Notify me when telco or utility providers report.</p>
+                  </div>
+                  <label class="account-toggle">
+                    <input type="checkbox" aria-label="Telco and utility alerts" />
+                    <span class="account-toggle__track"><span class="account-toggle__thumb"></span></span>
+                  </label>
+                </div>
+                <div class="account-row">
+                  <div class="account-row__main">
+                    <h3 class="account-row__title">Monthly report ready</h3>
+                    <p class="account-row__sub">Notify me when a new monthly credit report is available.</p>
+                  </div>
+                  <label class="account-toggle">
+                    <input type="checkbox" checked aria-label="Monthly report ready alerts" />
+                    <span class="account-toggle__track"><span class="account-toggle__thumb"></span></span>
+                  </label>
+                </div>
+              </div>
+            </article>
+
+            <article class="account-block">
+              <header class="account-block__head">
+                <div>
+                  <h2 class="account-block__title">Delivery channels</h2>
+                  <p class="account-block__sub">Where you&rsquo;d like to be reached. Channels can also be toggled per-alert in your inbox.</p>
+                </div>
+              </header>
+              <div class="account-stack">
+                <div class="account-row">
+                  <div class="account-row__main">
+                    <h3 class="account-row__title">Email</h3>
+                    <p class="account-row__sub" data-bind="email">&mdash;</p>
+                  </div>
+                  <span class="account-pill account-pill--on">Enabled</span>
+                </div>
+                <div class="account-row">
+                  <div class="account-row__main">
+                    <h3 class="account-row__title">SMS</h3>
+                    <p class="account-row__sub" data-bind="phone">&mdash;</p>
+                  </div>
+                  <span class="account-pill account-pill--on">Enabled</span>
+                </div>
+                <div class="account-row">
+                  <div class="account-row__main">
+                    <h3 class="account-row__title">In-portal notifications</h3>
+                    <p class="account-row__sub">Always available when you visit Veteran Strong.</p>
+                  </div>
+                  <span class="account-pill account-pill--on">Enabled</span>
+                </div>
+              </div>
+            </article>
+          </section>
+
+          <!-- Panel: Billing -->
+          <section class="account-tabs__panel" role="tabpanel" id="panel-billing" aria-labelledby="tab-billing" data-tab-panel="billing" hidden>
+            <article class="account-block">
+              <header class="account-block__head">
+                <div>
+                  <h2 class="account-block__title">Payment methods</h2>
+                  <p class="account-block__sub">Saved cards for any optional purchases or future Veteran Strong Plus membership. Credit monitoring is at no cost &mdash; there is nothing to pay for the credit benefit itself.</p>
+                </div>
+                <button type="button" class="account-btn account-btn--ghost">Add a card</button>
+              </header>
+              <div class="account-stack" id="payment-methods"></div>
+            </article>
+
+            <article class="account-block">
+              <header class="account-block__head">
+                <div>
+                  <h2 class="account-block__title">Billing &amp; payment history</h2>
+                  <p class="account-block__sub">A receipt of every charge tied to your Veteran Strong account.</p>
+                </div>
+                <button type="button" class="account-btn account-btn--ghost">Download all as PDF</button>
+              </header>
+              <div id="billing"></div>
+            </article>
+          </section>
+
+          <!-- Panel: Documents -->
+          <section class="account-tabs__panel" role="tabpanel" id="panel-documents" aria-labelledby="tab-documents" data-tab-panel="documents" hidden>
+            <article class="account-block">
+              <header class="account-block__head">
+                <div>
+                  <h2 class="account-block__title">Documents</h2>
+                  <p class="account-block__sub">Monthly credit reports, alert archives, and identity restoration case files. Click any document to download.</p>
+                </div>
+              </header>
+              <div class="account-stack" id="documents-list"></div>
+            </article>
+
+            <article class="account-block">
+              <header class="account-block__head">
+                <div>
+                  <h2 class="account-block__title">Linked accounts</h2>
+                  <p class="account-block__sub">Connecting accounts is optional. It improves the accuracy of monitoring and personal recommendations. Your bank credentials are never stored.</p>
+                </div>
+                <button type="button" class="account-btn account-btn--ghost">Connect an account</button>
+              </header>
+              <div class="account-stack" id="linked-list"></div>
+            </article>
+          </section>
+
+          <!-- Panel: Membership -->
+          <section class="account-tabs__panel" role="tabpanel" id="panel-membership" aria-labelledby="tab-membership" data-tab-panel="membership" hidden>
+            <article class="account-block">
+              <header class="account-block__head">
+                <div>
+                  <h2 class="account-block__title">Current plan</h2>
+                  <p class="account-block__sub">Your active Veteran Strong plan and how to change it.</p>
+                </div>
+              </header>
+              <div class="account-membership">
+                <div class="account-membership__plan">
+                  <p class="account-membership__eyebrow">Veteran Strong</p>
+                  <h3 class="account-membership__name" data-bind="planTier">Veteran Strong</h3>
+                  <p class="account-membership__since" data-bind="planSince">Member since &mdash;</p>
+                  <p class="account-membership__cost"><span class="account-pill account-pill--strong">At no cost</span></p>
+                  <ul class="account-membership__list" role="list">
+                    <li>Equifax credit monitoring</li>
+                    <li>Monthly credit reports</li>
+                    <li>Identity protection with $1M reimbursement coverage</li>
+                    <li>Specialist-assisted restoration support</li>
+                  </ul>
+                  <button type="button" class="account-btn account-btn--text">Cancel or change plan</button>
+                </div>
+                <aside class="account-membership__upsell">
+                  <p class="account-membership__upsell-tag">Veteran Strong Plus</p>
+                  <h3 class="account-membership__upsell-title">Get even more.</h3>
+                  <p class="account-membership__upsell-body">Priority access to partner experts, deeper monitoring, and additional financial benefits.</p>
+                  <a class="account-btn account-btn--filled" href="vs-plus.html">Learn about Plus</a>
+                </aside>
+              </div>
+            </article>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer data-portal-footer></footer>
+
+    <script src="assets/js/portal-chrome.js"></script>
+
+    <script type="module">
+      import { loadData, fmt } from "./assets/js/data.js";
+
+      const data = await loadData();
+      const m = data.member;
+      const p = m.profile;
+      const a = data.account;
+
+      const initials = `${(m.firstName || "").charAt(0)}${(m.lastInitial || "").charAt(0)}`.toUpperCase();
+      document.getElementById("ov-avatar").textContent = initials;
+
+      const addressLine = `${p.address.line1}${p.address.line2 ? ", " + p.address.line2 : ""}, ${p.address.city}, ${p.address.state} ${p.address.zip}`;
+      const memberSince = `Member since ${fmt.dateMonthYear(m.enrolledAt)}`;
+      const memberIdLine = `Member ID ${m.memberId}`;
+
+      const bindings = {
+        fullName: p.fullName,
+        dobMasked: p.dobMasked,
+        email: p.email,
+        phone: p.phone,
+        address: addressLine,
+        memberId: memberIdLine,
+        enrolledAt: memberSince,
+        planCost: m.plan.cost,
+        planTier: m.plan.tier,
+        planSince: memberSince,
+      };
+      Object.entries(bindings).forEach(([key, value]) => {
+        document.querySelectorAll(`[data-bind="${key}"]`).forEach((el) => {
+          el.textContent = value;
+        });
+      });
+
+      // Sessions list
+      document.getElementById("sessions").innerHTML = a.sessions.map((s) => `
+        <div class="account-row">
+          <span class="account-session-icon" aria-hidden="true">${s.device.charAt(0)}</span>
+          <div class="account-row__main">
+            <h3 class="account-row__title">${s.device} &mdash; ${s.browser}${s.current ? " (this device)" : ""}</h3>
+            <p class="account-row__sub">${s.location} &middot; ${s.lastActive}</p>
+          </div>
+          <button type="button" class="account-btn account-btn--text">${s.current ? "This is you" : "Sign out"}</button>
+        </div>
+      `).join("");
+
+      // Payment methods
+      const pmEl = document.getElementById("payment-methods");
+      if (a.paymentMethods.length === 0) {
+        pmEl.innerHTML = `
+          <div class="account-empty">
+            <h3 class="account-empty__title">No saved cards</h3>
+            <p class="account-empty__body">There&rsquo;s nothing to pay for credit monitoring &mdash; it&rsquo;s at no cost. Add a card here only if you plan to upgrade to Veteran Strong Plus or use à-la-carte services.</p>
+          </div>
+        `;
+      } else {
+        pmEl.innerHTML = a.paymentMethods.map((pm) => `
+          <div class="account-row">
+            <span class="account-card-brand" aria-hidden="true">${pm.brand.toUpperCase()}</span>
+            <div class="account-row__main">
+              <h3 class="account-row__title">&bull;&bull;&bull;&bull; ${pm.last4}</h3>
+              <p class="account-row__sub">${pm.label} &middot; expires ${String(pm.expMonth).padStart(2, "0")}/${pm.expYear}${pm.default ? " &middot; default" : ""}</p>
+            </div>
+            <button type="button" class="account-btn account-btn--text">Manage</button>
+          </div>
+        `).join("");
+      }
+
+      // Billing history
+      const billingEl = document.getElementById("billing");
+      const charges = a.billing.charges;
+      if (charges.length === 0) {
+        billingEl.innerHTML = `
+          <div class="account-empty">
+            <h3 class="account-empty__title">You haven&rsquo;t been charged for anything.</h3>
+            <p class="account-empty__body">Credit monitoring and identity protection are at no cost as a Veteran Strong member. If you ever upgrade or buy an à-la-carte service, every receipt will appear here.</p>
+          </div>
+        `;
+      } else {
+        billingEl.innerHTML = `
+          <div class="account-table-wrap">
+            <table class="account-table">
+              <thead><tr><th scope="col">Date</th><th scope="col">Item</th><th scope="col">Amount</th><th scope="col">Status</th><th scope="col">Receipt</th></tr></thead>
+              <tbody>
+                ${charges.map((c) => `
+                  <tr>
+                    <td>${fmt.dateLong(c.date)}</td>
+                    <td>${c.item}</td>
+                    <td>${fmt.money(c.amount)}</td>
+                    <td><span class="account-pill account-pill--strong">${c.status}</span></td>
+                    <td><a href="${c.receiptUrl || "#"}">Download</a></td>
+                  </tr>
+                `).join("")}
+              </tbody>
+            </table>
+          </div>
+        `;
+      }
+
+      // Documents
+      const docsEl = document.getElementById("documents-list");
+      const docKindLabel = { report: "RPT", alerts: "ALR", restoration: "RST" };
+      docsEl.innerHTML = a.documents.map((d) => `
+        <div class="account-row">
+          <span class="account-doc-icon" aria-hidden="true">${docKindLabel[d.kind] || "DOC"}</span>
+          <div class="account-row__main">
+            <h3 class="account-row__title">${d.name}</h3>
+            <p class="account-row__sub">${fmt.dateLong(d.date)} &middot; ${d.size}</p>
+          </div>
+          <a class="account-btn account-btn--text" href="${d.downloadUrl}">Download</a>
+        </div>
+      `).join("");
+
+      // Linked accounts
+      const linkedEl = document.getElementById("linked-list");
+      const kindLabel = { bank: "Bank account", card: "Credit card", investment: "Investment account" };
+      linkedEl.innerHTML = a.linkedAccounts.map((l) => `
+        <div class="account-row">
+          <div class="account-row__main">
+            <h3 class="account-row__title">${l.name}</h3>
+            <p class="account-row__sub">${kindLabel[l.kind] || l.kind}${l.lastSync ? " &middot; last sync " + l.lastSync.toLowerCase() : ""}</p>
+          </div>
+          <span class="account-pill ${l.connected ? "account-pill--on" : "account-pill--off"}">${l.connected ? "Connected" : "Not connected"}</span>
+          <button type="button" class="account-btn account-btn--text">${l.connected ? "Manage" : "Connect"}</button>
+        </div>
+      `).join("");
+    </script>
+
+    <script>
+      (() => {
+        const tabs = document.querySelectorAll('.account-tabs__tab');
+        const panels = document.querySelectorAll('[data-tab-panel]');
+
+        function activate(name) {
+          tabs.forEach((t) => {
+            const isActive = t.dataset.tab === name;
+            t.setAttribute('aria-selected', String(isActive));
+            t.tabIndex = isActive ? 0 : -1;
+          });
+          panels.forEach((p) => {
+            p.hidden = p.dataset.tabPanel !== name;
+          });
+          if (history.replaceState) {
+            history.replaceState(null, '', `#${name}`);
+          }
+        }
+
+        tabs.forEach((tab) => {
+          tab.addEventListener('click', () => activate(tab.dataset.tab));
+        });
+
+        // Cross-section deep links (e.g. "Edit profile" button)
+        document.querySelectorAll('[data-tab-go]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const name = btn.dataset.tabGo;
+            activate(name);
+            document.querySelector('.account-tabs')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          });
+        });
+
+        // Keyboard navigation (Left/Right/Home/End)
+        const rail = document.querySelector('.account-tabs__rail');
+        if (rail) {
+          rail.addEventListener('keydown', (e) => {
+            const list = Array.from(tabs);
+            const current = list.findIndex((t) => t === document.activeElement);
+            if (current < 0) return;
+            let next = current;
+            if (e.key === 'ArrowRight') next = (current + 1) % list.length;
+            else if (e.key === 'ArrowLeft') next = (current - 1 + list.length) % list.length;
+            else if (e.key === 'Home') next = 0;
+            else if (e.key === 'End') next = list.length - 1;
+            else return;
+            e.preventDefault();
+            list[next].focus();
+            activate(list[next].dataset.tab);
+          });
+        }
+
+        // Open the tab matching the URL hash on load
+        const initial = window.location.hash.replace('#', '');
+        const valid = ['profile', 'security', 'notifications', 'billing', 'documents', 'membership'];
+        if (valid.includes(initial)) {
+          activate(initial);
+        }
+
+        // Logout
+        document.querySelector('[data-account-logout]')?.addEventListener('click', () => {
+          try {
+            sessionStorage.clear();
+            localStorage.removeItem('vs-session');
+            localStorage.removeItem('vs-member');
+          } catch (_) {}
+          window.location.assign('home.html');
+        });
+      })();
+    </script>
+  </body>
+</html>

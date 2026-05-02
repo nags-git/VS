@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dashboard — Veteran Strong</title>
+    <meta name="description" content="Your Veteran Strong member dashboard — your upcoming concierge session, no-cost benefits, and personalization tasks." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+  </head>
+  <body class="portal-body">
+    <a href="#main" class="vs-skip">Skip to content</a>
+
+    <header data-portal-nav data-current="portal"></header>
+
+    <main id="main" class="portal">
+      <div class="portal__inner">
+
+        <!-- Upcoming meeting banner -->
+        <section class="portal-meeting" aria-labelledby="meeting-title">
+          <div class="portal-meeting__person">
+            <img class="portal-meeting__avatar" src="assets/img/portal/concierge-avatar.png" alt="">
+            <div class="portal-meeting__id">
+              <p class="portal-meeting__name">Robert Miller</p>
+              <p class="portal-meeting__role">Your Account Concierge</p>
+            </div>
+          </div>
+
+          <span class="portal-meeting__divider" aria-hidden="true"></span>
+
+          <div class="portal-meeting__copy">
+            <h2 id="meeting-title" class="portal-meeting__title">
+              <span class="portal-meeting__icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none">
+                  <rect x="2" y="3" width="12" height="11" rx="2" stroke="currentColor" stroke-width="1.4"/>
+                  <path d="M2 6 H14" stroke="currentColor" stroke-width="1.4"/>
+                  <path d="M5 1 V4 M11 1 V4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                </svg>
+              </span>
+              Upcoming Introductory Session
+            </h2>
+            <p class="portal-meeting__body">In this brief introductory meeting, we will review your account settings, map out your next steps, and ensure you are positioned to get the most out of your benefits.</p>
+          </div>
+
+          <span class="portal-meeting__divider" aria-hidden="true"></span>
+
+          <div class="portal-meeting__when">
+            <p class="portal-meeting__date">February 14, 2026 at 10:30 AM</p>
+            <a href="portal.html" class="portal-meeting__change">Change date and time</a>
+          </div>
+        </section>
+
+        <!-- No-Cost Benefits -->
+        <section class="portal-section" aria-labelledby="ncb-title">
+          <header class="portal-section__head">
+            <h2 id="ncb-title" class="portal-section__title">No-Cost Benefits</h2>
+            <span class="portal-section__rule" aria-hidden="true"></span>
+            <a href="all-benefits.html" class="portal-section__cta">
+              Explore all Benefits
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+                <path d="M4 12 H20 M14 6 L20 12 L14 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </header>
+
+          <ul class="portal-benefits" role="list">
+            <li class="portal-benefit">
+              <div class="portal-benefit__visual">
+                <img class="portal-benefit__bg" src="assets/img/home/card-base-1.png" alt="" aria-hidden="true">
+                <img class="portal-benefit__logo" src="assets/img/home/card-equifax.png" alt="Equifax">
+              </div>
+              <div class="portal-benefit__body">
+                <h3 class="portal-benefit__title">Credit and ID Theft Protection</h3>
+                <p class="portal-benefit__copy">Safeguard your personal information and monitor your credit with industry-leading identity protection and alerts.</p>
+                <a href="dashboard.html" class="portal-btn portal-btn--ghost">View details</a>
+              </div>
+            </li>
+
+            <li class="portal-benefit">
+              <div class="portal-benefit__visual">
+                <img class="portal-benefit__bg" src="assets/img/home/card-base-2.png" alt="" aria-hidden="true">
+                <img class="portal-benefit__logo" src="assets/img/home/card-turbotax-logo.svg" alt="TurboTax">
+              </div>
+              <div class="portal-benefit__body">
+                <h3 class="portal-benefit__title">Turbotax Tax Preparation</h3>
+                <p class="portal-benefit__copy">Maximize your returns with expert tax professionals who understand military pay, retirement, and Veteran-specific deductions.</p>
+                <a href="#" class="portal-btn portal-btn--ghost">View details</a>
+              </div>
+            </li>
+
+            <li class="portal-benefit">
+              <div class="portal-benefit__visual">
+                <img class="portal-benefit__bg" src="assets/img/home/card-base-3.png" alt="" aria-hidden="true">
+                <img class="portal-benefit__logo" src="assets/img/home/card-fox.png" alt="Fox Nation">
+              </div>
+              <div class="portal-benefit__body">
+                <h3 class="portal-benefit__title">Fox Nation Subscription</h3>
+                <p class="portal-benefit__copy">Enjoy exclusive access to premium streaming content, documentaries, and shows that celebrate American history and values.</p>
+                <a href="#" class="portal-btn portal-btn--ghost">View details</a>
+              </div>
+            </li>
+
+            <li class="portal-benefit">
+              <div class="portal-benefit__visual">
+                <img class="portal-benefit__bg" src="assets/img/home/card-base-4.png" alt="" aria-hidden="true">
+                <img class="portal-benefit__logo" src="assets/img/home/card-statefarm-logo.png" alt="State Farm">
+              </div>
+              <div class="portal-benefit__body">
+                <h3 class="portal-benefit__title">State Farm Roadside Assistance</h3>
+                <p class="portal-benefit__copy">Get peace of mind on the road with reliable, 24/7 roadside assistance tailored specifically for our members.</p>
+                <a href="#" class="portal-btn portal-btn--ghost">View details</a>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Get to know you better -->
+        <section class="portal-section" aria-labelledby="gtky-title">
+          <header class="portal-section__head">
+            <h2 id="gtky-title" class="portal-section__title">Get to know you better</h2>
+            <span class="portal-section__rule" aria-hidden="true"></span>
+          </header>
+
+          <div class="portal-concierge" aria-label="Account concierge">
+            <div class="portal-concierge__person">
+              <img class="portal-concierge__avatar" src="assets/img/portal/concierge-avatar.png" alt="">
+              <div class="portal-concierge__id">
+                <p class="portal-concierge__name">Robert Miller</p>
+                <p class="portal-concierge__role">Your Account Concierge</p>
+              </div>
+            </div>
+            <div class="portal-concierge__bubble">
+              <p class="portal-concierge__msg">Welcome to Veteran Strong! Let&rsquo;s get your profile set up so you can start using your benefits. Complete the simple steps below, or schedule a call with me for guided support.</p>
+              <a href="#" class="portal-btn portal-btn--primary">Schedule a call</a>
+            </div>
+          </div>
+
+          <div class="portal-verify-wrap" data-task-wrap>
+            <ul class="portal-tiles portal-tiles--tabs" role="tablist" data-task-tabs>
+              <li role="presentation">
+                <button class="portal-tile portal-tile--tab portal-tile--done" type="button" role="tab" data-task-tab="service" aria-selected="false">
+                  <span class="portal-tile__check" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                      <circle cx="12" cy="12" r="10" fill="currentColor"/>
+                      <path d="M7 12 L11 16 L17 9" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                  <span class="portal-tile__icon" aria-hidden="true">
+                    <svg viewBox="0 0 56 56" width="40" height="40" fill="none">
+                      <path d="M28 4 L46 12 V26 C46 38 38 47 28 52 C18 47 10 38 10 26 V12 Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+                      <path d="M20 26 L26 32 L36 22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                  <span class="portal-tile__label">Tell Us About Your Service</span>
+                </button>
+              </li>
+              <li role="presentation">
+                <button class="portal-tile portal-tile--tab portal-tile--active" type="button" role="tab" data-task-tab="financial" aria-selected="true">
+                  <span class="portal-tile__check" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                      <circle cx="12" cy="12" r="10" fill="currentColor"/>
+                      <path d="M7 12 L11 16 L17 9" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                  <span class="portal-tile__icon" aria-hidden="true">
+                    <svg viewBox="0 0 56 56" width="42" height="42" fill="none">
+                      <path d="M6 46 L18 30 L26 36 L40 18 L50 26" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                      <path d="M40 18 L50 18 L50 28" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                  <span class="portal-tile__label">Shape Your Financial Profile</span>
+                </button>
+              </li>
+              <li role="presentation">
+                <button class="portal-tile portal-tile--tab" type="button" role="tab" data-task-tab="household" aria-selected="false">
+                  <span class="portal-tile__check" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                      <circle cx="12" cy="12" r="10" fill="currentColor"/>
+                      <path d="M7 12 L11 16 L17 9" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                  <span class="portal-tile__icon" aria-hidden="true">
+                    <svg viewBox="0 0 56 56" width="42" height="42" fill="none">
+                      <circle cx="28" cy="28" r="10" stroke="currentColor" stroke-width="2.5"/>
+                      <path d="M28 4 V12 M28 44 V52 M4 28 H12 M44 28 H52 M11 11 L16 16 M40 40 L45 45 M11 45 L16 40 M40 16 L45 11" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                    </svg>
+                  </span>
+                  <span class="portal-tile__label">Personalize Your Household</span>
+                </button>
+              </li>
+            </ul>
+
+            <div class="portal-verify portal-task-panel" role="tabpanel" data-task-panel>
+              <button type="button" class="portal-verify__close" data-task-close aria-label="Close">
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true">
+                  <path d="M3 3 L13 13 M13 3 L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+                <span>Close</span>
+              </button>
+
+              <!-- Service questionnaire -->
+              <div class="portal-task" data-task-step="service-q1" hidden>
+                <h3 class="portal-task__title">Service Information</h3>
+                <p class="portal-task__progress">Question 1/3</p>
+                <p class="portal-task__question">Which branch did you serve in?</p>
+                <select class="portal-verify__input portal-verify__input--select portal-task__select">
+                  <option>Army</option><option>Navy</option><option>Air Force</option><option>Marines</option><option>Coast Guard</option><option>Space Force</option>
+                </select>
+                <button type="button" class="portal-btn portal-btn--primary portal-task__submit" data-go-task-step="service-q2">Continue</button>
+                <p class="portal-verify__secured">
+                  <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true">
+                    <path d="M8 1 L14 4 V8 C14 11 11.5 14 8 15 C4.5 14 2 11 2 8 V4 Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                    <path d="M5.5 8 L7.2 9.5 L10.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  Your data is secure
+                </p>
+              </div>
+              <div class="portal-task" data-task-step="service-q2" hidden>
+                <h3 class="portal-task__title">Service Information</h3>
+                <p class="portal-task__progress">Question 2/3</p>
+                <p class="portal-task__question">What was your service status?</p>
+                <select class="portal-verify__input portal-verify__input--select portal-task__select">
+                  <option>Active duty</option><option>Reserves</option><option>National Guard</option><option>Veteran (separated)</option><option>Retired</option>
+                </select>
+                <button type="button" class="portal-btn portal-btn--primary portal-task__submit" data-go-task-step="service-q3">Continue</button>
+                <p class="portal-verify__secured">
+                  <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true">
+                    <path d="M8 1 L14 4 V8 C14 11 11.5 14 8 15 C4.5 14 2 11 2 8 V4 Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                    <path d="M5.5 8 L7.2 9.5 L10.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  Your data is secure
+                </p>
+              </div>
+              <div class="portal-task" data-task-step="service-q3" hidden>
+                <h3 class="portal-task__title">Service Information</h3>
+                <p class="portal-task__progress">Question 3/3</p>
+                <p class="portal-task__question">How many years of service?</p>
+                <select class="portal-verify__input portal-verify__input--select portal-task__select">
+                  <option>Less than 4 years</option><option>4–8 years</option><option>8–12 years</option><option>12–20 years</option><option>20+ years</option>
+                </select>
+                <button type="button" class="portal-btn portal-btn--primary portal-task__submit" data-task-complete="service" data-go-task-tab="financial">Continue</button>
+                <p class="portal-verify__secured">
+                  <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true">
+                    <path d="M8 1 L14 4 V8 C14 11 11.5 14 8 15 C4.5 14 2 11 2 8 V4 Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                    <path d="M5.5 8 L7.2 9.5 L10.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  Your data is secure
+                </p>
+              </div>
+
+              <!-- Financial questionnaire -->
+              <div class="portal-task" data-task-step="financial-q1">
+                <h3 class="portal-task__title">Financial Information</h3>
+                <p class="portal-task__progress">Question 1/3</p>
+                <p class="portal-task__question">What&rsquo;s your annual household income?</p>
+                <select class="portal-verify__input portal-verify__input--select portal-task__select">
+                  <option>Less than $50,000</option>
+                  <option selected>$50,000 - $150,000</option>
+                  <option>$150,000 - $250,000</option>
+                  <option>$250,000+</option>
+                  <option>Prefer not to say</option>
+                </select>
+                <button type="button" class="portal-btn portal-btn--primary portal-task__submit" data-go-task-step="financial-q2">Continue</button>
+                <p class="portal-verify__secured">
+                  <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true">
+                    <path d="M8 1 L14 4 V8 C14 11 11.5 14 8 15 C4.5 14 2 11 2 8 V4 Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                    <path d="M5.5 8 L7.2 9.5 L10.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  Your data is secure
+                </p>
+              </div>
+              <div class="portal-task" data-task-step="financial-q2" hidden>
+                <h3 class="portal-task__title">Financial Information</h3>
+                <p class="portal-task__progress">Question 2/3</p>
+                <p class="portal-task__question">Do you currently own a home?</p>
+                <select class="portal-verify__input portal-verify__input--select portal-task__select">
+                  <option>Yes — with a mortgage</option><option>Yes — owned outright</option><option>No — I rent</option><option>No — other</option>
+                </select>
+                <button type="button" class="portal-btn portal-btn--primary portal-task__submit" data-go-task-step="financial-q3">Continue</button>
+                <p class="portal-verify__secured">
+                  <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true">
+                    <path d="M8 1 L14 4 V8 C14 11 11.5 14 8 15 C4.5 14 2 11 2 8 V4 Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                    <path d="M5.5 8 L7.2 9.5 L10.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  Your data is secure
+                </p>
+              </div>
+              <div class="portal-task" data-task-step="financial-q3" hidden>
+                <h3 class="portal-task__title">Financial Information</h3>
+                <p class="portal-task__progress">Question 3/3</p>
+                <p class="portal-task__question">What&rsquo;s your top financial priority right now?</p>
+                <select class="portal-verify__input portal-verify__input--select portal-task__select">
+                  <option>Building credit</option><option>Paying down debt</option><option>Saving for retirement</option><option>Buying a home</option><option>Emergency fund</option>
+                </select>
+                <button type="button" class="portal-btn portal-btn--primary portal-task__submit" data-task-complete="financial" data-go-task-tab="household">Continue</button>
+                <p class="portal-verify__secured">
+                  <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true">
+                    <path d="M8 1 L14 4 V8 C14 11 11.5 14 8 15 C4.5 14 2 11 2 8 V4 Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                    <path d="M5.5 8 L7.2 9.5 L10.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  Your data is secure
+                </p>
+              </div>
+
+              <!-- Household questionnaire -->
+              <div class="portal-task" data-task-step="household-q1" hidden>
+                <h3 class="portal-task__title">Household Information</h3>
+                <p class="portal-task__progress">Question 1/3</p>
+                <p class="portal-task__question">How many people are in your household?</p>
+                <select class="portal-verify__input portal-verify__input--select portal-task__select">
+                  <option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option>
+                </select>
+                <button type="button" class="portal-btn portal-btn--primary portal-task__submit" data-go-task-step="household-q2">Continue</button>
+                <p class="portal-verify__secured">
+                  <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true">
+                    <path d="M8 1 L14 4 V8 C14 11 11.5 14 8 15 C4.5 14 2 11 2 8 V4 Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                    <path d="M5.5 8 L7.2 9.5 L10.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  Your data is secure
+                </p>
+              </div>
+              <div class="portal-task" data-task-step="household-q2" hidden>
+                <h3 class="portal-task__title">Household Information</h3>
+                <p class="portal-task__progress">Question 2/3</p>
+                <p class="portal-task__question">Do you have dependents?</p>
+                <select class="portal-verify__input portal-verify__input--select portal-task__select">
+                  <option>Yes — children only</option><option>Yes — parents/family</option><option>Yes — both</option><option>No</option>
+                </select>
+                <button type="button" class="portal-btn portal-btn--primary portal-task__submit" data-go-task-step="household-q3">Continue</button>
+                <p class="portal-verify__secured">
+                  <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true">
+                    <path d="M8 1 L14 4 V8 C14 11 11.5 14 8 15 C4.5 14 2 11 2 8 V4 Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                    <path d="M5.5 8 L7.2 9.5 L10.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  Your data is secure
+                </p>
+              </div>
+              <div class="portal-task" data-task-step="household-q3" hidden>
+                <h3 class="portal-task__title">Household Information</h3>
+                <p class="portal-task__progress">Question 3/3</p>
+                <p class="portal-task__question">What benefits matter most to your family?</p>
+                <select class="portal-verify__input portal-verify__input--select portal-task__select">
+                  <option>Health and wellness</option><option>Education</option><option>Travel and entertainment</option><option>Home and family</option><option>Financial planning</option>
+                </select>
+                <button type="button" class="portal-btn portal-btn--primary portal-task__submit" data-task-complete="household">Continue</button>
+                <p class="portal-verify__secured">
+                  <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true">
+                    <path d="M8 1 L14 4 V8 C14 11 11.5 14 8 15 C4.5 14 2 11 2 8 V4 Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                    <path d="M5.5 8 L7.2 9.5 L10.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  Your data is secure
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Referral Program -->
+        <section class="portal-section" aria-labelledby="ref-title">
+          <header class="portal-section__head">
+            <h2 id="ref-title" class="portal-section__title">Referral Program</h2>
+            <span class="portal-section__rule" aria-hidden="true"></span>
+          </header>
+
+          <article class="portal-referral">
+            <div class="portal-referral__media" aria-hidden="true">
+              <img src="assets/img/portal/referral-hero.png" alt="">
+            </div>
+            <div class="portal-referral__copy">
+              <p class="portal-referral__eyebrow">Stronger Together</p>
+              <h3 class="portal-referral__title">
+                <span class="portal-referral__title-line">Grow the Community,</span>
+                <span class="portal-referral__title-line portal-referral__title-line--strong">Double Your Discounts</span>
+              </h3>
+              <p class="portal-referral__body">Our collective buying power grows with every new member. Invite 3 Veterans to join the platform, and we&rsquo;ll thank you with a free year of Veteran Strong Plus to maximize your everyday savings.</p>
+              <a href="#" class="portal-btn portal-btn--primary">
+                Refer a veteran friend
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+                  <path d="M4 12 H20 M14 6 L20 12 L14 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </section>
+
+      </div>
+    </main>
+
+    <footer data-portal-footer></footer>
+
+    <script src="assets/js/portal-chrome.js"></script>
+    <script src="assets/js/portal-task-flow.js"></script>
+  </body>
+</html>

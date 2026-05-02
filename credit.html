@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Credit score — Veteran Strong</title>
+    <meta name="description" content="Your VantageScore 3.0 with 12-month history and the factors that move it." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+  </head>
+  <body class="portal-body--credit">
+    <a href="#main" class="vs-skip">Skip to content</a>
+
+    <div class="vs-page">
+      <header data-portal-nav data-current="credit"></header>
+      <nav data-portal-subnav data-current="credit"></nav>
+
+      <main id="main" class="vs-main vs-container">
+        <section class="vs-section vs-text-center" aria-labelledby="credit-title">
+          <p class="vs-eyebrow">Credit score</p>
+          <h1 id="credit-title" class="vs-h1 vs-mt-3">Track your score with confidence.</h1>
+          <p class="vs-lead vs-mt-3 vs-measure-narrow vs-mx-auto">A clean score view with your 12-month history, score band, and the factors that move it.</p>
+        </section>
+
+        <section class="vs-section dash-row" aria-label="Current score and history">
+          <article class="score-card" aria-labelledby="score-num-label">
+            <span class="score-card__provider">Equifax VantageScore 3.0</span>
+            <div class="score-card__big">
+              <p class="score-card__num" data-count-up="724"><span id="score-num-label" class="vs-sr">Current score</span>724</p>
+              <p class="score-card__delta">+5 this month</p>
+            </div>
+            <p class="score-card__date">As of Apr 24, 2026 · Next monthly refresh expected May 24, 2026.</p>
+
+            <div class="vs-rail" id="score-rail">
+              <div class="vs-rail__head">
+                <span>Score band</span>
+                <span>Good</span>
+              </div>
+              <div class="vs-rail__track" role="img" aria-label="Score 724 of 850">
+                <div class="vs-rail__fill" data-rail-value="724"></div>
+              </div>
+              <div class="vs-rail__legend">
+                <span>300</span>
+                <span>850</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="vs-card vs-card--lg">
+            <p class="vs-eyebrow">Score history</p>
+            <h2 class="vs-card__title">12-month trend</h2>
+            <p class="vs-card__sub">From <strong>660</strong> in May to <strong>724</strong> in April — a 64-point gain.</p>
+            <svg id="credit-history" aria-hidden="false"></svg>
+          </article>
+        </section>
+
+        <section class="vs-section" aria-label="Score tools">
+          <div class="score-tools">
+            <a class="score-tool" href="optimal-path.html">
+              <p class="vs-eyebrow">Plan</p>
+              <h3 class="score-tool__title vs-mt-3">Your monthly score plan</h3>
+              <p class="score-tool__sub vs-mt-2">Four specific actions ranked by estimated impact, plus per-account guidance.</p>
+              <span class="score-tool__arrow">Open plan &rarr;</span>
+            </a>
+            <a class="score-tool" href="score-simulator.html">
+              <p class="vs-eyebrow">What if?</p>
+              <h3 class="score-tool__title vs-mt-3">Score simulator</h3>
+              <p class="score-tool__sub vs-mt-2">See how scenarios like paying down cards, opening new credit, or a missed payment could move your score.</p>
+              <span class="score-tool__arrow">Try scenarios &rarr;</span>
+            </a>
+          </div>
+        </section>
+
+        <section class="vs-section" aria-label="Factors that affect your score">
+          <h2 class="vs-h3 vs-mt-3">What's moving your score</h2>
+          <p class="vs-card__sub vs-mt-3">Each card explains one piece of how lenders see your credit. Greens are working in your favor; ambers and yellows could use a closer look.</p>
+
+          <div class="vs-grid vs-grid--5 vs-mt-6" id="factors"></div>
+        </section>
+      </main>
+
+      <footer data-portal-footer></footer>
+    </div>
+
+    <script src="assets/js/portal-chrome.js"></script>
+
+    <script type="module">
+      import { loadData, statusLabel } from "./assets/js/data.js";
+      import { paintLineChart } from "./assets/js/line-chart.js";
+      import { paintScoreRail } from "./assets/js/score-rail.js";
+      import { countUp } from "./assets/js/number-counter.js";
+      import { markActiveNav } from "./assets/js/nav.js";
+
+      markActiveNav("credit");
+
+      const data = await loadData();
+
+      paintLineChart(document.getElementById("credit-history"), data.scoreHistory, {
+        label: "12-month VantageScore history",
+        width: 720,
+        height: 280,
+        yMin: 640,
+        yMax: 750,
+        yTicks: [640, 695, 750],
+      });
+
+      const fill = document.querySelector(".vs-rail__fill");
+      paintScoreRail(document.getElementById("score-rail"), parseInt(fill.dataset.railValue, 10));
+
+      const num = document.querySelector("[data-count-up]");
+      countUp(num, parseInt(num.dataset.countUp, 10));
+
+      const factorHref = {
+        payment_history: "report.html#accounts",
+        credit_utilization: "optimal-path.html",
+        credit_age: "report.html#accounts",
+        recent_inquiries: "report.html#inquiries",
+        credit_mix: "report.html#accounts",
+      };
+      const factorEl = document.getElementById("factors");
+      factorEl.innerHTML = data.factors.map((f) => {
+        const href = factorHref[f.key] || "report.html";
+        return `
+          <a class="factor factor--link" href="${href}">
+            <p class="vs-eyebrow">${f.impact} impact</p>
+            <h3 class="factor__title">${f.label}</h3>
+            <span class="vs-chip vs-chip--${f.status}"><span class="vs-chip__dot" aria-hidden="true"></span>${statusLabel(f.status)}</span>
+            <p class="factor__summary">${f.summary}</p>
+            <span class="factor__hint">View details<span class="factor__arrow" aria-hidden="true">&rarr;</span></span>
+          </a>
+        `;
+      }).join("");
+    </script>
+  </body>
+</html>

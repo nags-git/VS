@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Veteran Strong — Veterans Journal</title>
+    <meta name="description" content="Insights, strategies, and stories to help Veteran families build financial strength, stability, and opportunity at every stage of life." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="assets/css/marketing.css" />
+  </head>
+  <body class="vs-mkt-page">
+    <a href="#main" class="vs-skip">Skip to content</a>
+
+    <div class="mkt-nav-wrap">
+      <nav class="mkt-nav" aria-label="Primary">
+        <div class="mkt-nav__left">
+          <a class="mkt-nav__link" href="services.html">Services</a>
+          <a class="mkt-nav__link" href="about.html">About Us</a>
+          <a class="mkt-nav__link mkt-nav__link--active" href="journal.html" aria-current="page">Blog</a>
+          <a class="mkt-nav__link" href="contact.html">Contact</a>
+        </div>
+
+        <a class="mkt-nav__brand" href="home.html" aria-label="Veteran Strong home">
+          <span class="mkt-nav__brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 67 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M44.3561 21.6433L33.1255 38.6858L11.5864 6.22082H19.1681L33.0682 27.2548L36.7909 21.6828L36.8026 21.6141L22.4924 0H0L33.0488 50L51.8587 21.6299L41.6796 6.22082H54.549L51.913 10.2778L55.6181 15.9019L66.1354 0H30.0935L44.3561 21.6433Z" fill="currentColor"/>
+            </svg>
+          </span>
+          <span class="mkt-nav__brand-word">Veteran Strong</span>
+        </a>
+
+        <div class="mkt-nav__right">
+          <a class="mkt-btn mkt-btn--ghost" href="login.html">
+            <span class="mkt-btn__icon" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none" width="16" height="16">
+                <circle cx="8" cy="6" r="3" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M2 14 C2 11 4.5 9.5 8 9.5 C11.5 9.5 14 11 14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </span>
+            Login
+          </a>
+          <a class="mkt-btn mkt-btn--primary" href="signup.html">Sign Up</a>
+        </div>
+      </nav>
+    </div>
+
+    <main id="main" class="vs-main">
+      <!-- Hero — eyebrow + Veterans Journal + lead -->
+      <section class="mkt-jp-hero" aria-labelledby="jp-hero-title">
+        <div class="mkt-jp-hero__inner">
+          <p class="mkt-jp-hero__eyebrow">Our blog</p>
+          <h1 id="jp-hero-title" class="mkt-jp-hero__title">Veterans Journal</h1>
+          <p class="mkt-jp-hero__lead">
+            Insights, strategies, and stories to help Veteran families build financial
+            strength, stability, and opportunity at every stage of life. Because strength
+            shouldn&rsquo;t end with service.
+          </p>
+        </div>
+      </section>
+
+      <!-- Filter — single-select topic dropdown -->
+      <section class="mkt-jp-filter" aria-label="Filter articles by topic">
+        <p class="mkt-jp-filter__label" id="jp-filter-label">Filter by:</p>
+        <div class="mkt-jp-filter__select" data-jp-filter>
+          <button
+            type="button"
+            class="mkt-jp-filter__button"
+            id="jp-filter-button"
+            aria-haspopup="listbox"
+            aria-expanded="false"
+            aria-labelledby="jp-filter-label jp-filter-current"
+          >
+            <span class="mkt-jp-filter__current" id="jp-filter-current">All Topics</span>
+            <span class="mkt-jp-filter__chev" aria-hidden="true">
+              <svg viewBox="0 0 20 10" width="20" height="10" fill="none">
+                <path d="M1 1 L10 9 L19 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </button>
+          <ul
+            class="mkt-jp-filter__menu"
+            role="listbox"
+            aria-labelledby="jp-filter-label"
+            tabindex="-1"
+            hidden
+          >
+            <li role="option" data-topic="all" aria-selected="true">All Topics</li>
+            <li role="option" data-topic="financial-health" aria-selected="false">Financial Health</li>
+            <li role="option" data-topic="automotive" aria-selected="false">Automotive</li>
+            <li role="option" data-topic="home-family" aria-selected="false">Home &amp; Family</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Article grid — 3×2 with inline CTA at slot 3 -->
+      <section class="mkt-jp-feed" aria-label="Articles">
+        <ul class="mkt-jp-grid" role="list" id="jp-grid">
+          <li class="mkt-jp-grid__cell" data-topic="financial-health">
+            <article class="mkt-jp-card">
+              <a class="mkt-jp-card__link" href="journal-article.html">
+                <div class="mkt-jp-card__media">
+                  <img src="assets/img/about/journal-1.png" alt="" loading="lazy">
+                </div>
+                <div class="mkt-jp-card__body">
+                  <div class="mkt-jp-card__meta">
+                    <div class="mkt-jp-card__author">
+                      <span class="mkt-jp-card__avatar" aria-hidden="true">
+                        <img src="assets/img/about/author-john.png" alt="">
+                      </span>
+                      <div class="mkt-jp-card__byline">
+                        <p class="mkt-jp-card__name">John S</p>
+                        <p class="mkt-jp-card__date">Aug 12, 2026</p>
+                      </div>
+                    </div>
+                    <span class="mkt-jp-card__tag">Financial Health</span>
+                  </div>
+                  <h2 class="mkt-jp-card__title">Boost Your Credit Score</h2>
+                  <p class="mkt-jp-card__excerpt">
+                    Strengthen your financial foundation with Equifax&reg; credit monitoring and
+                    identity theft alerts.
+                  </p>
+                </div>
+                <span class="mkt-jp-card__cta">Read full Article</span>
+              </a>
+            </article>
+          </li>
+
+          <li class="mkt-jp-grid__cell" data-topic="automotive">
+            <article class="mkt-jp-card">
+              <a class="mkt-jp-card__link" href="journal-article.html">
+                <div class="mkt-jp-card__media">
+                  <img src="assets/img/about/journal-3.png" alt="" loading="lazy">
+                </div>
+                <div class="mkt-jp-card__body">
+                  <div class="mkt-jp-card__meta">
+                    <div class="mkt-jp-card__author">
+                      <span class="mkt-jp-card__avatar" aria-hidden="true">
+                        <img src="assets/img/about/author-john.png" alt="">
+                      </span>
+                      <div class="mkt-jp-card__byline">
+                        <p class="mkt-jp-card__name">John S</p>
+                        <p class="mkt-jp-card__date">Aug 12, 2026</p>
+                      </div>
+                    </div>
+                    <span class="mkt-jp-card__tag">Automotive</span>
+                  </div>
+                  <h2 class="mkt-jp-card__title">Ready for the Road</h2>
+                  <p class="mkt-jp-card__excerpt">
+                    From 24/7 emergency roadside help to exclusive savings on your next
+                    vehicle at AutoNation, we keep you moving forward.
+                  </p>
+                </div>
+                <span class="mkt-jp-card__cta">Read full Article</span>
+              </a>
+            </article>
+          </li>
+
+          <li class="mkt-jp-grid__cell mkt-jp-grid__cell--cta" data-cta="true">
+            <aside class="mkt-jp-cta" aria-label="Newsletter signup">
+              <div class="mkt-jp-cta__head">
+                <h2 class="mkt-jp-cta__title">Stay Connected</h2>
+                <p class="mkt-jp-cta__body">
+                  Get Our Veteran Strong Journal delivered straight to your inbox for the
+                  latest updates, financial tips, and community news.
+                </p>
+              </div>
+              <form class="mkt-jp-cta__form" action="#" method="post" novalidate data-newsletter>
+                <label class="mkt-sr-only" for="jp-cta-email">Email address</label>
+                <input
+                  id="jp-cta-email"
+                  class="mkt-jp-cta__input"
+                  type="email"
+                  placeholder="Enter email address"
+                  autocomplete="email"
+                  required
+                >
+                <button type="submit" class="mkt-jp-cta__btn">Subscribe</button>
+              </form>
+            </aside>
+          </li>
+
+          <li class="mkt-jp-grid__cell" data-topic="financial-health">
+            <article class="mkt-jp-card">
+              <a class="mkt-jp-card__link" href="journal-article.html">
+                <div class="mkt-jp-card__media">
+                  <img src="assets/img/journal/article-tax.jpg" alt="" loading="lazy">
+                </div>
+                <div class="mkt-jp-card__body">
+                  <div class="mkt-jp-card__meta">
+                    <div class="mkt-jp-card__author">
+                      <span class="mkt-jp-card__avatar" aria-hidden="true">
+                        <img src="assets/img/about/author-john.png" alt="">
+                      </span>
+                      <div class="mkt-jp-card__byline">
+                        <p class="mkt-jp-card__name">John S</p>
+                        <p class="mkt-jp-card__date">Aug 12, 2026</p>
+                      </div>
+                    </div>
+                    <span class="mkt-jp-card__tag">Financial Health</span>
+                  </div>
+                  <h2 class="mkt-jp-card__title">Maximizing Your Tax Returns</h2>
+                  <p class="mkt-jp-card__excerpt">
+                    Maximize your returns with expert tax professionals who understand
+                    military pay, retirement, and Veteran-specific deductions.
+                  </p>
+                </div>
+                <span class="mkt-jp-card__cta">Read full Article</span>
+              </a>
+            </article>
+          </li>
+
+          <li class="mkt-jp-grid__cell" data-topic="home-family">
+            <article class="mkt-jp-card">
+              <a class="mkt-jp-card__link" href="journal-article.html">
+                <div class="mkt-jp-card__media">
+                  <img src="assets/img/about/journal-2.png" alt="" loading="lazy">
+                </div>
+                <div class="mkt-jp-card__body">
+                  <div class="mkt-jp-card__meta">
+                    <div class="mkt-jp-card__author">
+                      <span class="mkt-jp-card__avatar" aria-hidden="true">
+                        <img src="assets/img/about/author-john.png" alt="">
+                      </span>
+                      <div class="mkt-jp-card__byline">
+                        <p class="mkt-jp-card__name">John S</p>
+                        <p class="mkt-jp-card__date">Aug 12, 2026</p>
+                      </div>
+                    </div>
+                    <span class="mkt-jp-card__tag">Home &amp; Family</span>
+                  </div>
+                  <h2 class="mkt-jp-card__title">Protecting Your Home</h2>
+                  <p class="mkt-jp-card__excerpt">
+                    Get smart strategies to help safeguard your home, your property, and
+                    your peace of mind.
+                  </p>
+                </div>
+                <span class="mkt-jp-card__cta">Read full Article</span>
+              </a>
+            </article>
+          </li>
+
+          <li class="mkt-jp-grid__cell" data-topic="home-family">
+            <article class="mkt-jp-card">
+              <a class="mkt-jp-card__link" href="journal-article.html">
+                <div class="mkt-jp-card__media">
+                  <img src="assets/img/journal/article-spending.jpg" alt="" loading="lazy">
+                </div>
+                <div class="mkt-jp-card__body">
+                  <div class="mkt-jp-card__meta">
+                    <div class="mkt-jp-card__author">
+                      <span class="mkt-jp-card__avatar" aria-hidden="true">
+                        <img src="assets/img/about/author-john.png" alt="">
+                      </span>
+                      <div class="mkt-jp-card__byline">
+                        <p class="mkt-jp-card__name">John S</p>
+                        <p class="mkt-jp-card__date">Aug 12, 2026</p>
+                      </div>
+                    </div>
+                    <span class="mkt-jp-card__tag">Home &amp; Family</span>
+                  </div>
+                  <h2 class="mkt-jp-card__title">Control Your Everyday Spending</h2>
+                  <p class="mkt-jp-card__excerpt">
+                    Access everyday savings on the brands you already love. Learn how to
+                    maximize your purchases with your exclusive debit card.
+                  </p>
+                </div>
+                <span class="mkt-jp-card__cta">Read full Article</span>
+              </a>
+            </article>
+          </li>
+        </ul>
+
+        <p class="mkt-jp-feed__empty" id="jp-empty" hidden>
+          No articles match this topic yet. Try a different filter.
+        </p>
+
+        <div class="mkt-jp-feed__more">
+          <button type="button" class="mkt-jp-load">
+            <span class="mkt-jp-load__plus" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="32" height="32" fill="none">
+                <path d="M16 7 V25 M7 16 H25" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="mkt-jp-load__label">Load more</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Stay Connected — full-width hero band over warm photo -->
+      <section class="mkt-jp-stay" aria-labelledby="jp-stay-title">
+        <div class="mkt-jp-stay__inner">
+          <div class="mkt-jp-stay__bg" aria-hidden="true">
+            <img src="assets/img/journal/stay-bg.jpg" alt="">
+            <span class="mkt-jp-stay__veil"></span>
+          </div>
+          <div class="mkt-jp-stay__copy">
+            <p class="mkt-jp-stay__eyebrow">Veteran Strong Journal</p>
+            <h2 id="jp-stay-title" class="mkt-jp-stay__title">Stay Connected</h2>
+            <p class="mkt-jp-stay__lead">
+              Get Our Veteran Strong Journal delivered straight to your inbox for the
+              latest updates, financial tips, and community news.
+            </p>
+            <form class="mkt-jp-stay__form" action="#" method="post" novalidate data-newsletter>
+              <label class="mkt-sr-only" for="jp-stay-email">Email address</label>
+              <input
+                id="jp-stay-email"
+                class="mkt-jp-stay__input"
+                type="email"
+                placeholder="Enter email address"
+                autocomplete="email"
+                required
+              >
+              <button type="submit" class="mkt-jp-stay__btn">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Follow us -->
+      <section class="mkt-jp-follow" aria-labelledby="jp-follow-title">
+        <div class="mkt-jp-follow__inner">
+          <h2 id="jp-follow-title" class="mkt-jp-follow__title">Follow us</h2>
+          <p class="mkt-jp-follow__lead">
+            Connect with our online community to stay up to date on your benefits,
+            financial strategies, and military news.
+          </p>
+          <ul class="mkt-jp-follow__icons" role="list">
+            <li>
+              <a href="#" class="mkt-jp-follow__icon" aria-label="Veteran Strong on Facebook">
+                <svg viewBox="0 0 14 26" width="14" height="26" fill="none" aria-hidden="true">
+                  <path d="M9 26 V14 H13 L13.6 9 H9 V6 C9 4.6 9.4 3.6 11.4 3.6 H14 V0.2 C13.5 0.1 11.7 0 9.7 0 C5.5 0 2.6 2.6 2.6 7.4 V9 H-1.5 V14 H2.6 V26 Z" fill="currentColor" transform="translate(1.5 0)"/>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="mkt-jp-follow__icon" aria-label="Veteran Strong on X">
+                <svg viewBox="0 0 26 26" width="26" height="26" fill="none" aria-hidden="true">
+                  <path d="M19.5 1H23.7L14.6 11.4L25.3 25H17L10.4 16.5L2.9 25H-1.3L8.4 13.9L-1.7 1H6.8L12.7 8.7L19.5 1ZM18 22.5H20.3L5.7 3.4H3.2L18 22.5Z" fill="currentColor"/>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="mkt-jp-follow__icon" aria-label="Veteran Strong on Instagram">
+                <svg viewBox="0 0 26 26" width="26" height="26" fill="none" aria-hidden="true">
+                  <rect x="1" y="1" width="24" height="24" rx="6" stroke="currentColor" stroke-width="2"/>
+                  <circle cx="13" cy="13" r="5" stroke="currentColor" stroke-width="2"/>
+                  <circle cx="20" cy="6" r="1.4" fill="currentColor"/>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="mkt-jp-follow__icon" aria-label="Veteran Strong on LinkedIn">
+                <svg viewBox="0 0 27 26" width="27" height="26" fill="none" aria-hidden="true">
+                  <path d="M5.6 26V8.6H0V26H5.6ZM2.8 6.3C4.7 6.3 5.9 5 5.9 3.4C5.9 1.7 4.7 0.5 2.8 0.5C1 0.5 -0.2 1.7 -0.2 3.4C-0.2 5 1 6.3 2.8 6.3ZM27 26V16C27 11.4 24.7 8.2 19.9 8.2C16.6 8.2 15.2 9.9 14.5 11.1V8.6H8.9V26H14.5V16.4C14.5 14.2 14.9 13 16.6 13C18.3 13 19.4 14.4 19.4 16.4V26H27Z" fill="currentColor" transform="translate(0.2 0)"/>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="mkt-jp-follow__icon" aria-label="Veteran Strong on YouTube">
+                <svg viewBox="0 0 32 23" width="32" height="23" fill="none" aria-hidden="true">
+                  <path d="M31 3.5C30.6 2 29.5 0.9 28 0.5C25.3 0 16 0 16 0C16 0 6.7 0 4 0.5C2.5 0.9 1.4 2 1 3.5C0.5 6.2 0.5 11.5 0.5 11.5C0.5 11.5 0.5 16.8 1 19.5C1.4 21 2.5 22.1 4 22.5C6.7 23 16 23 16 23C16 23 25.3 23 28 22.5C29.5 22.1 30.6 21 31 19.5C31.5 16.8 31.5 11.5 31.5 11.5C31.5 11.5 31.5 6.2 31 3.5Z" fill="currentColor"/>
+                  <path d="M13 16.5L20.5 11.5L13 6.5V16.5Z" fill="#000"/>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer — reused from home.html -->
+    <footer class="mkt-footer">
+      <div class="mkt-footer__inner">
+        <div class="mkt-footer__top">
+          <form class="mkt-footer__newsletter" action="#" method="post" novalidate data-newsletter>
+            <div class="mkt-footer__newsletter-head">
+              <p class="mkt-footer__newsletter-title">Stay Connected</p>
+              <p class="mkt-footer__newsletter-sub">Get Our Veteran Strong Journal</p>
+            </div>
+            <div class="mkt-footer__newsletter-row">
+              <label class="mkt-sr-only" for="footer-email">Email address</label>
+              <input id="footer-email" class="mkt-footer__input" type="email" placeholder="Enter email address" required>
+              <button type="submit" class="mkt-footer__subscribe">Subscribe</button>
+            </div>
+          </form>
+
+          <div class="mkt-footer__cols">
+            <div class="mkt-footer__col">
+              <p class="mkt-footer__col-title">Sitemap</p>
+              <ul role="list" class="mkt-footer__col-list">
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="journal.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+              </ul>
+            </div>
+
+            <div class="mkt-footer__col mkt-footer__col--contact">
+              <p class="mkt-footer__col-title">Contact</p>
+              <div class="mkt-footer__contact">
+                <p class="mkt-footer__address">
+                  Lorem Ipsum, 1234 Consectetur Avenue<br>
+                  Suite 567, Adipiscing, ST 98765
+                </p>
+                <a class="mkt-footer__contact-link" href="tel:18885382217">
+                  <img src="assets/img/home/footer-phone.svg" alt="" aria-hidden="true">
+                  <span>888-538-2217</span>
+                </a>
+                <a class="mkt-footer__contact-link" href="mailto:info@veteranstrong.com">
+                  <img src="assets/img/home/footer-envelope.svg" alt="" aria-hidden="true">
+                  <span>info@veteranstrong.com</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="mkt-footer__col">
+              <p class="mkt-footer__col-title">Social</p>
+              <ul role="list" class="mkt-footer__social">
+                <li><a href="#" aria-label="Veteran Strong on Facebook"><img src="assets/img/home/footer-social-fb.svg" alt=""></a></li>
+                <li><a href="#" aria-label="Veteran Strong on X"><img src="assets/img/home/footer-social-x.svg" alt=""></a></li>
+                <li><a href="#" aria-label="Veteran Strong on Instagram"><img src="assets/img/home/footer-social-ig.svg" alt=""></a></li>
+                <li><a href="#" aria-label="Veteran Strong on LinkedIn"><img src="assets/img/home/footer-social-li.svg" alt=""></a></li>
+                <li><a href="#" aria-label="Veteran Strong on YouTube"><img src="assets/img/home/footer-social-yt.svg" alt=""></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <p class="mkt-footer__ghost" aria-hidden="true">VETERAN STRONG</p>
+
+        <div class="mkt-footer__bottom">
+          <p class="mkt-footer__legal">&copy; 2026 Veteran Strong</p>
+          <ul class="mkt-footer__legal-links" role="list">
+            <li><a href="#">Privacy policy</a></li>
+            <li><a href="#">Terms of use</a></li>
+            <li><a href="#">Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Topic filter — single-select dropdown wired to grid cell `data-topic`.
+      (() => {
+        const root = document.querySelector('[data-jp-filter]');
+        if (!root) return;
+        const button = root.querySelector('.mkt-jp-filter__button');
+        const menu = root.querySelector('.mkt-jp-filter__menu');
+        const current = root.querySelector('.mkt-jp-filter__current');
+        const options = Array.from(menu.querySelectorAll('[role="option"]'));
+        const grid = document.getElementById('jp-grid');
+        const empty = document.getElementById('jp-empty');
+
+        const close = () => {
+          if (menu.hidden) return;
+          menu.hidden = true;
+          button.setAttribute('aria-expanded', 'false');
+        };
+        const open = () => {
+          menu.hidden = false;
+          button.setAttribute('aria-expanded', 'true');
+          const selected = menu.querySelector('[aria-selected="true"]');
+          (selected || options[0]).focus();
+        };
+
+        const applyTopic = (topic) => {
+          const cells = grid.querySelectorAll('.mkt-jp-grid__cell');
+          let visibleArticles = 0;
+          cells.forEach((cell) => {
+            if (cell.dataset.cta === 'true') {
+              cell.hidden = topic !== 'all';
+              return;
+            }
+            const match = topic === 'all' || cell.dataset.topic === topic;
+            cell.hidden = !match;
+            if (match) visibleArticles += 1;
+          });
+          empty.hidden = visibleArticles > 0;
+        };
+
+        const select = (option) => {
+          options.forEach((o) => o.setAttribute('aria-selected', String(o === option)));
+          current.textContent = option.textContent;
+          applyTopic(option.dataset.topic);
+          close();
+          button.focus();
+        };
+
+        button.addEventListener('click', () => {
+          if (menu.hidden) open(); else close();
+        });
+
+        options.forEach((option) => {
+          option.tabIndex = 0;
+          option.addEventListener('click', () => select(option));
+          option.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              select(option);
+            } else if (e.key === 'ArrowDown') {
+              e.preventDefault();
+              const next = options[(options.indexOf(option) + 1) % options.length];
+              next.focus();
+            } else if (e.key === 'ArrowUp') {
+              e.preventDefault();
+              const prev = options[(options.indexOf(option) - 1 + options.length) % options.length];
+              prev.focus();
+            } else if (e.key === 'Escape') {
+              close();
+              button.focus();
+            }
+          });
+        });
+
+        document.addEventListener('click', (e) => {
+          if (!root.contains(e.target)) close();
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') close();
+        });
+      })();
+
+      // Newsletter forms — prevent default in v1, leave a confirmation hint.
+      document.querySelectorAll('form[data-newsletter]').forEach((form) => {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const input = form.querySelector('input[type="email"]');
+          const btn = form.querySelector('button[type="submit"]');
+          if (!input || !btn || !input.value) return;
+          const original = btn.textContent;
+          btn.textContent = 'Subscribed';
+          btn.disabled = true;
+          input.value = '';
+          setTimeout(() => {
+            btn.textContent = original;
+            btn.disabled = false;
+          }, 2400);
+        });
+      });
+
+      // Load More — placeholder until pagination arrives.
+      const load = document.querySelector('.mkt-jp-load');
+      if (load) {
+        load.addEventListener('click', () => {
+          load.disabled = true;
+          load.querySelector('.mkt-jp-load__label').textContent = 'No more articles';
+        });
+      }
+    </script>
+  </body>
+</html>

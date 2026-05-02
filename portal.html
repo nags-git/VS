@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dashboard — Veteran Strong</title>
+    <meta name="description" content="Your Veteran Strong member dashboard — set up your profile, explore benefits, and refer fellow Veterans." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+  </head>
+  <body class="portal-body">
+    <a href="#main" class="vs-skip">Skip to content</a>
+
+    <header data-portal-nav data-current="portal"></header>
+
+    <main id="main" class="portal">
+      <div class="portal__inner">
+
+        <!-- Complete Your Profile -->
+        <section class="portal-section" aria-labelledby="cyp-title">
+          <header class="portal-section__head">
+            <h2 id="cyp-title" class="portal-section__title">Complete Your Profile</h2>
+            <span class="portal-section__rule" aria-hidden="true"></span>
+          </header>
+
+          <div class="portal-concierge" aria-label="Account concierge">
+            <div class="portal-concierge__person">
+              <img class="portal-concierge__avatar" src="assets/img/portal/concierge-avatar.png" alt="">
+              <div class="portal-concierge__id">
+                <p class="portal-concierge__name">Robert Miller</p>
+                <p class="portal-concierge__role">Your Account Concierge</p>
+              </div>
+            </div>
+            <div class="portal-concierge__bubble">
+              <p class="portal-concierge__msg">Welcome to Veteran Strong! Let&rsquo;s get your profile set up so you can start using your benefits. Complete the simple steps below, or schedule a call with me for guided support.</p>
+              <a href="#" class="portal-btn portal-btn--primary">Schedule a call</a>
+            </div>
+          </div>
+
+          <div class="portal-verify-wrap" data-verify-wrap>
+            <ul class="portal-tiles portal-tiles--tabs" role="tablist" data-verify-tabs>
+              <li role="presentation">
+                <button class="portal-tile portal-tile--tab" type="button" role="tab" data-verify-tab="account" aria-selected="false">
+                  <span class="portal-tile__check" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                      <circle cx="12" cy="12" r="10" fill="currentColor"/>
+                      <path d="M7 12 L11 16 L17 9" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                  <span class="portal-tile__icon" aria-hidden="true">
+                    <svg viewBox="0 0 56 56" width="40" height="40" fill="none">
+                      <circle cx="28" cy="20" r="10" stroke="currentColor" stroke-width="2.5"/>
+                      <path d="M8 50 C8 38 17 32 28 32 C39 32 48 38 48 50" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                    </svg>
+                  </span>
+                  <span class="portal-tile__label">Account Verification</span>
+                </button>
+              </li>
+              <li role="presentation">
+                <button class="portal-tile portal-tile--tab" type="button" role="tab" data-verify-tab="military" aria-selected="false">
+                  <span class="portal-tile__check" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                      <circle cx="12" cy="12" r="10" fill="currentColor"/>
+                      <path d="M7 12 L11 16 L17 9" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                  <span class="portal-tile__icon" aria-hidden="true">
+                    <svg viewBox="0 0 64 56" width="48" height="40" fill="none">
+                      <rect x="3" y="6" width="58" height="44" rx="5" stroke="currentColor" stroke-width="2.5"/>
+                      <circle cx="18" cy="22" r="5" stroke="currentColor" stroke-width="2.4"/>
+                      <path d="M9 38 C9 33 13 30 18 30 C23 30 27 33 27 38" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+                      <path d="M34 18 H54" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+                      <path d="M34 26 H54" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+                      <path d="M34 34 H48" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+                    </svg>
+                  </span>
+                  <span class="portal-tile__label">Military ID Validation</span>
+                </button>
+              </li>
+              <li role="presentation">
+                <button class="portal-tile portal-tile--tab" type="button" role="tab" data-verify-tab="concierge" aria-selected="false">
+                  <span class="portal-tile__check" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                      <circle cx="12" cy="12" r="10" fill="currentColor"/>
+                      <path d="M7 12 L11 16 L17 9" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                  <span class="portal-tile__icon" aria-hidden="true">
+                    <svg viewBox="0 0 67 50" width="48" height="36" fill="none">
+                      <path d="M44.3561 21.6433L33.1255 38.6858L11.5864 6.22082H19.1681L33.0682 27.2548L36.7909 21.6828L36.8026 21.6141L22.4924 0H0L33.0488 50L51.8587 21.6299L41.6796 6.22082H54.549L51.913 10.2778L55.6181 15.9019L66.1354 0H30.0935L44.3561 21.6433Z" fill="currentColor"/>
+                    </svg>
+                  </span>
+                  <span class="portal-tile__label">Meet your Concierge</span>
+                </button>
+              </li>
+            </ul>
+
+            <div class="portal-verify" role="tabpanel" data-verify-panel hidden>
+              <button type="button" class="portal-verify__close" data-verify-close aria-label="Close verification flow">
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true">
+                  <path d="M3 3 L13 13 M13 3 L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+                <span>Close</span>
+              </button>
+
+              <!-- Step 1: Account — Review details -->
+              <div class="portal-verify__step" data-verify-step="review" hidden>
+                <div class="portal-verify__cols">
+                  <div class="portal-verify__col">
+                    <h3 class="portal-verify__title">Please review your details</h3>
+                    <p class="portal-verify__lead">Please make sure everything looks correct. You can edit any of the details below.</p>
+
+                    <div class="portal-verify__field">
+                      <label for="va-first" class="portal-verify__label">First Name</label>
+                      <input id="va-first" type="text" class="portal-verify__input" value="James">
+                    </div>
+                    <div class="portal-verify__field">
+                      <label for="va-last" class="portal-verify__label">Last Name</label>
+                      <input id="va-last" type="text" class="portal-verify__input" value="Jones">
+                    </div>
+                    <div class="portal-verify__field">
+                      <label for="va-email" class="portal-verify__label">Email</label>
+                      <input id="va-email" type="email" class="portal-verify__input" value="james.jones@example.com">
+                    </div>
+                    <div class="portal-verify__field">
+                      <label for="va-phone" class="portal-verify__label">Phone Number</label>
+                      <input id="va-phone" type="tel" class="portal-verify__input" value="(202) 555-0156">
+                    </div>
+                  </div>
+
+                  <div class="portal-verify__col">
+                    <h3 class="portal-verify__title">Address Information</h3>
+                    <p class="portal-verify__lead">Please use the address listed on your credit file.</p>
+
+                    <div class="portal-verify__field">
+                      <label for="va-addr1" class="portal-verify__label">Address Line 1</label>
+                      <input id="va-addr1" type="text" class="portal-verify__input" placeholder="Street address, P.O box, company name, c/o">
+                    </div>
+                    <div class="portal-verify__field">
+                      <label for="va-addr2" class="portal-verify__label">Address Line 2</label>
+                      <input id="va-addr2" type="text" class="portal-verify__input" placeholder="Apartment, suite, unit, building, floor, etc.">
+                    </div>
+                    <div class="portal-verify__row">
+                      <div class="portal-verify__field">
+                        <label for="va-city" class="portal-verify__label">City</label>
+                        <input id="va-city" type="text" class="portal-verify__input" placeholder="City">
+                      </div>
+                      <div class="portal-verify__field">
+                        <label for="va-state" class="portal-verify__label">State</label>
+                        <select id="va-state" class="portal-verify__input portal-verify__input--select">
+                          <option value="">Select state</option>
+                          <option>CA</option><option>NY</option><option>TX</option><option>FL</option><option>VA</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div class="portal-verify__field">
+                      <label for="va-zip" class="portal-verify__label">ZIP / Postal Code</label>
+                      <input id="va-zip" type="text" class="portal-verify__input" placeholder="ZIP / Postal Code">
+                    </div>
+
+                    <button type="button" class="portal-btn portal-btn--primary portal-verify__submit" data-go-step="verifying">Verify my account</button>
+                    <p class="portal-verify__secured">
+                      <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true">
+                        <path d="M8 1 L14 4 V8 C14 11 11.5 14 8 15 C4.5 14 2 11 2 8 V4 Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                        <path d="M5.5 8 L7.2 9.5 L10.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                      Your information is secured
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 2: Account — Verifying -->
+              <div class="portal-verify__step portal-verify__step--center" data-verify-step="verifying" hidden>
+                <h3 class="portal-verify__title portal-verify__title--center">We are verifying your information</h3>
+                <div class="portal-verify__loader">
+                  <span class="portal-verify__spinner" aria-hidden="true"></span>
+                  <p class="portal-verify__loader-title">Sending your data</p>
+                  <p class="portal-verify__loader-sub">This usually takes a few moments</p>
+                </div>
+              </div>
+
+              <!-- Step 3: Account — SMS verification -->
+              <div class="portal-verify__step portal-verify__step--center" data-verify-step="sms" hidden>
+                <h3 class="portal-verify__title portal-verify__title--center">We have sent you an SMS</h3>
+                <p class="portal-verify__lead portal-verify__lead--center">Please click on the link on your mobile phone.</p>
+                <div class="portal-verify__success">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                    <path d="M7 12 L11 16 L17 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <span>Phone number verified</span>
+                </div>
+                <button type="button" class="portal-btn portal-btn--primary portal-verify__continue" data-go-step="account-success">Continue</button>
+              </div>
+
+              <!-- Step 4: Account — Success -->
+              <div class="portal-verify__step portal-verify__step--center" data-verify-step="account-success" hidden>
+                <h3 class="portal-verify__title portal-verify__title--center">Success!</h3>
+                <div class="portal-verify__success">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                    <path d="M7 12 L11 16 L17 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <span>Your details are verified</span>
+                </div>
+                <button type="button" class="portal-btn portal-btn--primary" data-go-tab="military">Continue to Military ID Validation</button>
+              </div>
+
+              <!-- Step 5: Military ID — Upload -->
+              <div class="portal-verify__step" data-verify-step="military-upload" hidden>
+                <div class="portal-verify__cols portal-verify__cols--media">
+                  <div class="portal-verify__col portal-verify__col--center">
+                    <h3 class="portal-verify__title portal-verify__title--center">Military ID Validation</h3>
+                    <p class="portal-verify__lead portal-verify__lead--center">Please upload a clear photo of your Military ID. Make sure your name, branch, and dates of service are clearly visible.</p>
+
+                    <label class="portal-verify__dropzone" for="va-file">
+                      <input id="va-file" type="file" accept="image/*,application/pdf" hidden>
+                      <span class="portal-verify__dropzone-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                          <path d="M12 17 V5 M12 5 L7 10 M12 5 L17 10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                          <path d="M4 19 H20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                        </svg>
+                      </span>
+                      <span class="portal-verify__dropzone-text">Upload or drop here your Military ID Card</span>
+                    </label>
+
+                    <button type="button" class="portal-btn portal-btn--primary portal-verify__submit" data-go-step="military-success">Upload Military ID Card</button>
+                    <p class="portal-verify__secured">
+                      <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true">
+                        <path d="M8 1 L14 4 V8 C14 11 11.5 14 8 15 C4.5 14 2 11 2 8 V4 Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                        <path d="M5.5 8 L7.2 9.5 L10.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                      Your documents are secured
+                    </p>
+                  </div>
+
+                  <div class="portal-verify__col">
+                    <div class="portal-verify__video" role="button" tabindex="0" aria-label="Play how-to video">
+                      <span class="portal-verify__video-play" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="white">
+                          <path d="M8 5 V19 L20 12 Z"/>
+                        </svg>
+                      </span>
+                      <span class="portal-verify__video-caption">How to upload your military ID</span>
+                      <span class="portal-verify__video-time">01:52</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 6: Military ID — Success -->
+              <div class="portal-verify__step" data-verify-step="military-success" hidden>
+                <div class="portal-verify__cols portal-verify__cols--media">
+                  <div class="portal-verify__col portal-verify__col--center">
+                    <h3 class="portal-verify__title portal-verify__title--center">Military ID Validation</h3>
+                    <p class="portal-verify__lead portal-verify__lead--center">Please upload a clear photo of your Military ID. Make sure your name, branch, and dates of service are clearly visible.</p>
+
+                    <div class="portal-verify__success">
+                      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                        <path d="M7 12 L11 16 L17 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                      <span>Your Military ID Card was successfully submitted</span>
+                    </div>
+
+                    <button type="button" class="portal-btn portal-btn--primary" data-go-tab="concierge">Continue</button>
+                    <button type="button" class="portal-verify__textbtn" data-go-step="military-upload">Upload another document</button>
+                    <p class="portal-verify__secured">
+                      <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true">
+                        <path d="M8 1 L14 4 V8 C14 11 11.5 14 8 15 C4.5 14 2 11 2 8 V4 Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                        <path d="M5.5 8 L7.2 9.5 L10.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                      Your documents are secured
+                    </p>
+                  </div>
+
+                  <div class="portal-verify__col">
+                    <div class="portal-verify__video" role="button" tabindex="0" aria-label="Play how-to video">
+                      <span class="portal-verify__video-play" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="white">
+                          <path d="M8 5 V19 L20 12 Z"/>
+                        </svg>
+                      </span>
+                      <span class="portal-verify__video-caption">How to upload your military ID</span>
+                      <span class="portal-verify__video-time">01:52</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 7: Meet Concierge -->
+              <div class="portal-verify__step" data-verify-step="concierge" hidden>
+                <div class="portal-verify__cols">
+                  <div class="portal-verify__col">
+                    <div class="portal-verify__concierge-card">
+                      <h3 class="portal-verify__title">Meet your Concierge</h3>
+                      <div class="portal-verify__concierge-person">
+                        <img class="portal-verify__concierge-avatar" src="assets/img/portal/concierge-avatar.png" alt="">
+                        <div>
+                          <p class="portal-verify__concierge-name">James Jones</p>
+                          <p class="portal-verify__concierge-role">Your Account Concierge</p>
+                        </div>
+                      </div>
+                      <p class="portal-verify__concierge-body">Your dedicated account concierge is part of your free benefits. Schedule an introductory meeting designed to learn about your unique goals and ensure you feel completely confident navigating our platform.</p>
+                      <p class="portal-verify__concierge-body">Please use the calendar to select a convenient date and time for our call.</p>
+                    </div>
+                  </div>
+                  <div class="portal-verify__col">
+                    <div class="portal-verify__cal-head">
+                      <select class="portal-verify__input portal-verify__input--select">
+                        <option>December</option><option>January</option><option>February</option>
+                      </select>
+                      <select class="portal-verify__input portal-verify__input--select">
+                        <option>2025</option><option>2026</option>
+                      </select>
+                    </div>
+                    <div class="portal-verify__cal" data-cal-grid>
+                      <span class="portal-verify__cal-dow">Mo</span>
+                      <span class="portal-verify__cal-dow">Tu</span>
+                      <span class="portal-verify__cal-dow">We</span>
+                      <span class="portal-verify__cal-dow">Th</span>
+                      <span class="portal-verify__cal-dow">Fr</span>
+                      <span class="portal-verify__cal-dow">Sa</span>
+                      <span class="portal-verify__cal-dow">Su</span>
+                      <span class="portal-verify__cal-day portal-verify__cal-day--empty"></span>
+                      <span class="portal-verify__cal-day portal-verify__cal-day--empty"></span>
+                      <span class="portal-verify__cal-day portal-verify__cal-day--empty"></span>
+                      <span class="portal-verify__cal-day portal-verify__cal-day--empty"></span>
+                      <button type="button" class="portal-verify__cal-day">1</button>
+                      <button type="button" class="portal-verify__cal-day">2</button>
+                      <button type="button" class="portal-verify__cal-day">3</button>
+                      <button type="button" class="portal-verify__cal-day">4</button>
+                      <button type="button" class="portal-verify__cal-day">5</button>
+                      <button type="button" class="portal-verify__cal-day">6</button>
+                      <button type="button" class="portal-verify__cal-day">7</button>
+                      <button type="button" class="portal-verify__cal-day">8</button>
+                      <button type="button" class="portal-verify__cal-day">9</button>
+                      <button type="button" class="portal-verify__cal-day">10</button>
+                      <button type="button" class="portal-verify__cal-day">11</button>
+                      <button type="button" class="portal-verify__cal-day">12</button>
+                      <button type="button" class="portal-verify__cal-day">13</button>
+                      <button type="button" class="portal-verify__cal-day">14</button>
+                      <button type="button" class="portal-verify__cal-day">15</button>
+                      <button type="button" class="portal-verify__cal-day">16</button>
+                      <button type="button" class="portal-verify__cal-day portal-verify__cal-day--active" aria-pressed="true">17</button>
+                      <button type="button" class="portal-verify__cal-day">18</button>
+                      <button type="button" class="portal-verify__cal-day">19</button>
+                      <button type="button" class="portal-verify__cal-day">20</button>
+                      <button type="button" class="portal-verify__cal-day">21</button>
+                      <button type="button" class="portal-verify__cal-day">22</button>
+                      <button type="button" class="portal-verify__cal-day">23</button>
+                      <button type="button" class="portal-verify__cal-day">24</button>
+                      <button type="button" class="portal-verify__cal-day">25</button>
+                      <button type="button" class="portal-verify__cal-day">26</button>
+                      <button type="button" class="portal-verify__cal-day">27</button>
+                      <button type="button" class="portal-verify__cal-day">28</button>
+                      <button type="button" class="portal-verify__cal-day">29</button>
+                      <button type="button" class="portal-verify__cal-day">30</button>
+                    </div>
+                    <select class="portal-verify__input portal-verify__input--select">
+                      <option>10:30 AM</option>
+                      <option>11:00 AM</option>
+                      <option>1:00 PM</option>
+                      <option>2:30 PM</option>
+                      <option>4:00 PM</option>
+                    </select>
+                    <button type="button" class="portal-btn portal-btn--primary" data-go-step="concierge-done">Schedule a call</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 8: Concierge — Done -->
+              <div class="portal-verify__step portal-verify__step--center" data-verify-step="concierge-done" hidden>
+                <h3 class="portal-verify__title portal-verify__title--center">Your call is booked</h3>
+                <div class="portal-verify__success">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                    <path d="M7 12 L11 16 L17 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <span>James Jones will meet with you on the scheduled time.</span>
+                </div>
+                <button type="button" class="portal-btn portal-btn--primary" data-verify-close>Close</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- No-Cost Benefits -->
+        <section class="portal-section" aria-labelledby="ncb-title">
+          <header class="portal-section__head">
+            <h2 id="ncb-title" class="portal-section__title">No-Cost Benefits</h2>
+            <span class="portal-section__rule" aria-hidden="true"></span>
+            <a href="all-benefits.html" class="portal-section__cta">
+              Explore all Benefits
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+                <path d="M4 12 H20 M14 6 L20 12 L14 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </header>
+
+          <ul class="portal-benefits" role="list">
+            <li class="portal-benefit">
+              <div class="portal-benefit__visual">
+                <img class="portal-benefit__bg" src="assets/img/home/card-base-1.png" alt="" aria-hidden="true">
+                <img class="portal-benefit__logo" src="assets/img/home/card-equifax.png" alt="Equifax">
+              </div>
+              <div class="portal-benefit__body">
+                <h3 class="portal-benefit__title">Credit and ID Theft Protection</h3>
+                <ul class="portal-benefit__list" role="list">
+                  <li>Free Equifax credit monitoring &amp; alerts</li>
+                  <li>Dark web/SSN/address-change watch</li>
+                  <li>Up to $1M identity theft insurance</li>
+                </ul>
+                <a href="dashboard.html" class="portal-btn portal-btn--ghost">View details</a>
+              </div>
+            </li>
+
+            <li class="portal-benefit">
+              <div class="portal-benefit__visual">
+                <img class="portal-benefit__bg" src="assets/img/home/card-base-2.png" alt="" aria-hidden="true">
+                <img class="portal-benefit__logo" src="assets/img/home/card-turbotax-logo.svg" alt="TurboTax">
+              </div>
+              <div class="portal-benefit__body">
+                <h3 class="portal-benefit__title">Turbotax Tax Preparation</h3>
+                <ul class="portal-benefit__list" role="list">
+                  <li>Military-specific deductions for combat pay</li>
+                  <li>Free federal filing for simple returns</li>
+                  <li>Year-round advice and audit support</li>
+                </ul>
+                <a href="#" class="portal-btn portal-btn--ghost">View details</a>
+              </div>
+            </li>
+
+            <li class="portal-benefit">
+              <div class="portal-benefit__visual">
+                <img class="portal-benefit__bg" src="assets/img/home/card-base-3.png" alt="" aria-hidden="true">
+                <img class="portal-benefit__logo" src="assets/img/home/card-fox.png" alt="Fox Nation">
+              </div>
+              <div class="portal-benefit__body">
+                <h3 class="portal-benefit__title">Fox Nation Subscription</h3>
+                <ul class="portal-benefit__list" role="list">
+                  <li>Stream original Veteran-led documentaries and series</li>
+                  <li>Live events, history specials, patriotic programming</li>
+                  <li>Watch on web, mobile, smart TV, and streaming devices</li>
+                </ul>
+                <a href="#" class="portal-btn portal-btn--ghost">View details</a>
+              </div>
+            </li>
+
+            <li class="portal-benefit">
+              <div class="portal-benefit__visual">
+                <img class="portal-benefit__bg" src="assets/img/home/card-base-4.png" alt="" aria-hidden="true">
+                <img class="portal-benefit__logo" src="assets/img/home/card-statefarm-logo.png" alt="State Farm">
+              </div>
+              <div class="portal-benefit__body">
+                <h3 class="portal-benefit__title">State Farm Roadside Assistance</h3>
+                <ul class="portal-benefit__list" role="list">
+                  <li>24/7 towing, jump starts, lockouts, tire change, fuel delivery</li>
+                  <li>Nationwide coverage for your registered vehicles</li>
+                  <li>Easy claims and status in the app</li>
+                </ul>
+                <a href="#" class="portal-btn portal-btn--ghost">View details</a>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Get to know you better -->
+        <section class="portal-section" aria-labelledby="gtky-title">
+          <header class="portal-section__head">
+            <h2 id="gtky-title" class="portal-section__title">Get to know you better</h2>
+            <span class="portal-section__rule" aria-hidden="true"></span>
+          </header>
+
+          <div class="portal-concierge" aria-label="Account concierge">
+            <div class="portal-concierge__person">
+              <img class="portal-concierge__avatar" src="assets/img/portal/concierge-avatar.png" alt="">
+              <div class="portal-concierge__id">
+                <p class="portal-concierge__name">Robert Miller</p>
+                <p class="portal-concierge__role">Your Account Concierge</p>
+              </div>
+            </div>
+            <div class="portal-concierge__bubble">
+              <p class="portal-concierge__msg">Tell us a bit about your service, finances, and household so we can recommend the benefits that matter most to you.</p>
+              <a href="#" class="portal-btn portal-btn--primary">Schedule a call</a>
+            </div>
+          </div>
+
+          <ul class="portal-tiles" role="list">
+            <li class="portal-tile portal-tile--done" aria-label="Tell Us About Your Service — done">
+              <span class="portal-tile__check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                  <circle cx="12" cy="12" r="10" fill="currentColor"/>
+                  <path d="M7 12 L11 16 L17 9" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span class="portal-tile__icon" aria-hidden="true">
+                <svg viewBox="0 0 56 56" width="40" height="40" fill="none">
+                  <path d="M28 4 L46 12 V26 C46 38 38 47 28 52 C18 47 10 38 10 26 V12 Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+                  <path d="M20 26 L26 32 L36 22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span class="portal-tile__label">Tell Us About Your Service</span>
+            </li>
+            <li class="portal-tile">
+              <span class="portal-tile__icon" aria-hidden="true">
+                <svg viewBox="0 0 56 56" width="42" height="42" fill="none">
+                  <path d="M6 46 L18 30 L26 36 L40 18 L50 26" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M40 18 L50 18 L50 28" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span class="portal-tile__label">Shape Your Financial Profile</span>
+            </li>
+            <li class="portal-tile">
+              <span class="portal-tile__icon" aria-hidden="true">
+                <svg viewBox="0 0 56 56" width="42" height="42" fill="none">
+                  <circle cx="28" cy="28" r="10" stroke="currentColor" stroke-width="2.5"/>
+                  <path d="M28 4 V12 M28 44 V52 M4 28 H12 M44 28 H52 M11 11 L16 16 M40 40 L45 45 M11 45 L16 40 M40 16 L45 11" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <span class="portal-tile__label">Personalize Your Household</span>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Referral Program -->
+        <section class="portal-section" aria-labelledby="ref-title">
+          <header class="portal-section__head">
+            <h2 id="ref-title" class="portal-section__title">Referral Program</h2>
+            <span class="portal-section__rule" aria-hidden="true"></span>
+          </header>
+
+          <article class="portal-referral">
+            <div class="portal-referral__media" aria-hidden="true">
+              <img src="assets/img/portal/referral-hero.png" alt="">
+            </div>
+            <div class="portal-referral__copy">
+              <p class="portal-referral__eyebrow">Stronger Together</p>
+              <h3 class="portal-referral__title">
+                <span class="portal-referral__title-line">Grow the Community,</span>
+                <span class="portal-referral__title-line portal-referral__title-line--strong">Double Your Discounts</span>
+              </h3>
+              <p class="portal-referral__body">Our collective buying power grows with every new member. Invite 3 Veterans to join the platform, and we&rsquo;ll thank you with a free year of Veteran Strong Plus to maximize your everyday savings.</p>
+              <a href="#" class="portal-btn portal-btn--primary">
+                Refer a veteran friend
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+                  <path d="M4 12 H20 M14 6 L20 12 L14 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </section>
+
+      </div>
+    </main>
+
+    <footer data-portal-footer></footer>
+
+    <script src="assets/js/portal-chrome.js"></script>
+    <script src="assets/js/portal-verify.js"></script>
+  </body>
+</html>

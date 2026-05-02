@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Identity protection — Veteran Strong</title>
+    <meta name="description" content="Monitor sensitive identifiers, review dark web findings, and request specialist-assisted restoration." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+  </head>
+  <body class="portal-body--credit">
+    <a href="#main" class="vs-skip">Skip to content</a>
+
+    <div class="vs-page">
+      <header data-portal-nav data-current="credit"></header>
+      <nav data-portal-subnav data-current="protection"></nav>
+
+      <main id="main" class="vs-main vs-container">
+        <section class="vs-hero" aria-labelledby="prot-title">
+          <p class="vs-hero__eyebrow">Identity protection</p>
+          <h1 id="prot-title" class="vs-hero__title">Protect more than your score.</h1>
+          <p class="vs-hero__lead">Monitor sensitive identifiers, review dark web findings, and request specialist-assisted restoration support — all from the same member portal.</p>
+          <a class="vs-btn" href="#">Start restoration request</a>
+        </section>
+
+        <section class="vs-section" aria-label="Protection summary">
+          <div class="dash-stats">
+            <article class="vs-stat">
+              <div>
+                <p class="vs-stat__label">Dark web monitoring</p>
+                <p class="vs-stat__value">Active</p>
+                <p class="vs-stat__sub">Email, SSN and phone monitored</p>
+              </div>
+              <span class="vs-stat__glyph" aria-hidden="true">D</span>
+            </article>
+            <article class="vs-stat">
+              <div>
+                <p class="vs-stat__label">Insurance coverage</p>
+                <p class="vs-stat__value">$1M</p>
+                <p class="vs-stat__sub">$0 deductible, 12-month aggregate</p>
+              </div>
+              <span class="vs-stat__glyph" aria-hidden="true">I</span>
+            </article>
+            <article class="vs-stat">
+              <div>
+                <p class="vs-stat__label">Restoration support</p>
+                <p class="vs-stat__value">Ready</p>
+                <p class="vs-stat__sub">Certified specialists, 24 / 7 / 365</p>
+              </div>
+              <span class="vs-stat__glyph" aria-hidden="true">R</span>
+            </article>
+          </div>
+        </section>
+
+        <section class="vs-section dash-row" aria-label="Identifiers and restoration journey">
+          <article class="vs-card vs-card--lg">
+            <h2 class="vs-h3">Monitored identifiers</h2>
+            <p class="vs-card__sub vs-mt-3">We watch the personal details thieves use most. Add the optional ones for fuller coverage.</p>
+
+            <div class="vs-mt-6" id="ids"></div>
+          </article>
+
+          <article class="vs-card vs-card--lg">
+            <h2 class="vs-h3">Restoration journey</h2>
+            <p class="vs-card__sub vs-mt-3">If something is wrong, here's the path you and a specialist will walk together.</p>
+
+            <ol class="vs-steps vs-mt-6" id="journey"></ol>
+          </article>
+        </section>
+
+        <section class="vs-section" aria-label="What's covered">
+          <article class="vs-card vs-card--bone vs-card--lg">
+            <h2 class="vs-h3">Identity theft costs are real.</h2>
+            <p class="vs-card__sub vs-mt-3">Insurance reimbursement covers up to <strong>$1,000,000</strong> in expenses associated with identity recovery. <strong>$0 deductible.</strong></p>
+            <ul class="vs-bare-list vs-mt-6">
+              <li>Lost wages, attorney and legal fees</li>
+              <li>Loan refiling expenses for loans, grants, and lines of credit</li>
+              <li>Childcare and elderly care incurred during restoration</li>
+              <li>Unauthorized electronic funds transfers</li>
+              <li>Privacy investigator costs</li>
+            </ul>
+          </article>
+        </section>
+      </main>
+
+      <footer data-portal-footer></footer>
+    </div>
+
+    <script src="assets/js/portal-chrome.js"></script>
+
+    <script type="module">
+      import { loadData, statusLabel } from "./assets/js/data.js";
+      import { markActiveNav } from "./assets/js/nav.js";
+
+      markActiveNav("protection");
+      const data = await loadData();
+      const id = data.identity;
+
+      const labels = { email: "Email address", ssn: "Social Security number", phone: "Phone number", bank: "Bank account", medical: "Medical ID", passport: "Passport" };
+
+      const ids = document.getElementById("ids");
+      ids.innerHTML = id.identifiers.map((r) => `
+        <div class="id-row">
+          <div>
+            <p class="id-row__label">${labels[r.kind] || r.kind}</p>
+            <p class="id-row__value">${r.value}</p>
+            ${r.lastChecked ? `<p class="id-row__sub">Checked ${r.lastChecked.toLowerCase()}</p>` : ""}
+          </div>
+          <span class="vs-chip vs-chip--${r.monitoring ? "monitoring" : "optional"}">${r.monitoring ? "Monitoring" : "Optional"}</span>
+        </div>
+      `).join("");
+
+      const journey = document.getElementById("journey");
+      journey.innerHTML = id.journey.map((s) => `
+        <li>
+          <span class="vs-steps__num">${s.step}</span>
+          <div class="vs-steps__body">
+            <strong>${s.label}</strong>
+            <span>${s.body}</span>
+          </div>
+          <span class="vs-chip vs-chip--${s.status}">${statusLabel(s.status)}</span>
+        </li>
+      `).join("");
+    </script>
+  </body>
+</html>

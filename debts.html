@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Debts — Veteran Strong</title>
+    <meta name="description" content="A calm view of what you owe, what it's costing each month, and where to get help." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+  </head>
+  <body class="portal-body--credit">
+    <a href="#main" class="vs-skip">Skip to content</a>
+
+    <div class="vs-page">
+      <header data-portal-nav data-current="debts"></header>
+      <nav data-portal-subnav data-current="debts"></nav>
+
+      <main id="main" class="vs-main vs-container">
+        <section class="vs-section vs-text-center" aria-labelledby="debts-title">
+          <p class="vs-eyebrow">Debts</p>
+          <h1 id="debts-title" class="vs-h1 vs-mt-3">What you owe, plain and simple.</h1>
+          <p class="vs-lead vs-mt-3 vs-measure-narrow vs-mx-auto">A calm view of your total balance, an estimate of what it's costing each month, and where to get help. Estimates use typical-market interest rates — your real numbers may differ.</p>
+        </section>
+
+        <section class="vs-section" aria-label="Totals at a glance">
+          <div class="dash-stats">
+            <a class="vs-stat vs-stat--link" href="report.html#accounts">
+              <div>
+                <p class="vs-stat__label">Total balance</p>
+                <p class="vs-stat__value" id="d-total">$0</p>
+                <p class="vs-stat__sub" id="d-month">—</p>
+              </div>
+              <span class="vs-stat__glyph" aria-hidden="true">T</span>
+              <span class="vs-stat__hint">View details<span class="vs-stat__arrow" aria-hidden="true">&rarr;</span></span>
+            </a>
+            <a class="vs-stat vs-stat--link" href="report.html#accounts">
+              <div>
+                <p class="vs-stat__label">Credit cards</p>
+                <p class="vs-stat__value" id="d-revolving">$0</p>
+                <p class="vs-stat__sub" id="d-revolving-count">—</p>
+              </div>
+              <span class="vs-stat__glyph" aria-hidden="true">C</span>
+              <span class="vs-stat__hint">View details<span class="vs-stat__arrow" aria-hidden="true">&rarr;</span></span>
+            </a>
+            <a class="vs-stat vs-stat--link" href="report.html#accounts">
+              <div>
+                <p class="vs-stat__label">Auto &amp; personal</p>
+                <p class="vs-stat__value" id="d-installment">$0</p>
+                <p class="vs-stat__sub" id="d-installment-count">—</p>
+              </div>
+              <span class="vs-stat__glyph" aria-hidden="true">A</span>
+              <span class="vs-stat__hint">View details<span class="vs-stat__arrow" aria-hidden="true">&rarr;</span></span>
+            </a>
+            <a class="vs-stat vs-stat--link" href="report.html#accounts">
+              <div>
+                <p class="vs-stat__label">Home mortgage</p>
+                <p class="vs-stat__value" id="d-mortgage">$0</p>
+                <p class="vs-stat__sub" id="d-mortgage-count">—</p>
+              </div>
+              <span class="vs-stat__glyph" aria-hidden="true">H</span>
+              <span class="vs-stat__hint">View details<span class="vs-stat__arrow" aria-hidden="true">&rarr;</span></span>
+            </a>
+          </div>
+        </section>
+
+        <section class="vs-section" aria-label="Cost of carrying">
+          <article class="cost-of-carry" aria-labelledby="coc-lead">
+            <div>
+              <p class="vs-eyebrow vs-eyebrow--on-dark">Estimated cost of carrying</p>
+              <p id="coc-lead" class="cost-of-carry__lead vs-mt-3">Right now, your debts are costing you about</p>
+              <p class="cost-of-carry__amount vs-mt-3" id="coc-total">$0</p>
+              <p class="cost-of-carry__note">per month in interest, before any new charges.</p>
+            </div>
+            <div class="cost-of-carry__split" id="coc-split"></div>
+          </article>
+        </section>
+
+        <section class="vs-section" aria-label="By category">
+          <h2 class="vs-h3">By category</h2>
+          <p class="vs-card__sub vs-mt-3">A short note on each kind of debt. Tap any account in the list below for the underlying details.</p>
+          <div class="vs-grid vs-grid--3 vs-mt-6" id="cats"></div>
+        </section>
+
+        <section class="vs-section" aria-label="Top monthly interest">
+          <article class="vs-card vs-card--lg">
+            <h2 class="vs-h3">Top monthly interest costs</h2>
+            <p class="vs-card__sub vs-mt-3">The two accounts costing you the most each month right now.</p>
+
+            <ol class="top-interest vs-mt-6" id="top-interest"></ol>
+
+            <div class="top-interest__footer vs-mt-6">
+              <a class="vs-btn" href="report.html#accounts">View account details &rarr;</a>
+              <p class="vs-caption">APR estimates are typical-market values — actual rates depend on your statements. Estimates don't include principal payments or fees.</p>
+            </div>
+          </article>
+        </section>
+
+        <section class="vs-section" aria-label="Veteran protections">
+          <article class="vs-card vs-card--lg">
+            <h2 class="vs-h3">Veteran-specific protections &amp; resources</h2>
+            <p class="vs-card__sub vs-mt-3">Veterans are heavily targeted by debt-relief and "VA-affiliated" scams. These are real protections you can use today, free.</p>
+
+            <div class="vs-mt-6" id="protections"></div>
+          </article>
+        </section>
+
+        <section class="vs-section" aria-label="NewDay Home consolidation">
+          <article class="partner-card" id="newday"></article>
+        </section>
+      </main>
+
+      <footer data-portal-footer></footer>
+    </div>
+
+    <script src="assets/js/portal-chrome.js"></script>
+
+    <script type="module">
+      import { loadData, fmt } from "./assets/js/data.js";
+      import { markActiveNav } from "./assets/js/nav.js";
+
+      markActiveNav("debts");
+      const data = await loadData();
+      const tradelines = data.report.tradelines;
+      const dt = data.debts;
+
+      const monthlyInterest = (t) => (t.balance * t.apr) / 12;
+
+      const byType = (type) => tradelines.filter((t) => t.type === type);
+      const sumBalance = (rows) => rows.reduce((s, r) => s + r.balance, 0);
+      const sumInterest = (rows) => rows.reduce((s, r) => s + monthlyInterest(r), 0);
+
+      const revolving = byType("Revolving");
+      const installment = byType("Installment");
+      const mortgage = byType("Mortgage");
+
+      const totalBalance = sumBalance(tradelines);
+      const totalInterest = sumInterest(tradelines);
+
+      // Stat tiles
+      const $ = (id) => document.getElementById(id);
+      $("d-total").textContent = fmt.money(totalBalance);
+      const monthDelta = dt.monthChange;
+      const arrow = monthDelta < 0 ? "down" : "up";
+      $("d-month").textContent = `${arrow} ${fmt.money(Math.abs(monthDelta))} since last month`;
+
+      $("d-revolving").textContent = fmt.money(sumBalance(revolving));
+      $("d-revolving-count").textContent = `${revolving.length} card${revolving.length === 1 ? "" : "s"} on file`;
+      $("d-installment").textContent = fmt.money(sumBalance(installment));
+      $("d-installment-count").textContent = `${installment.length} loan${installment.length === 1 ? "" : "s"}`;
+      $("d-mortgage").textContent = fmt.money(sumBalance(mortgage));
+      $("d-mortgage-count").textContent = mortgage.length ? `1 mortgage on file` : "No mortgage on file";
+
+      // Cost of carrying
+      $("coc-total").textContent = fmt.money(Math.round(totalInterest));
+      const split = [
+        { label: "Credit cards", amount: sumInterest(revolving) },
+        { label: "Auto & personal", amount: sumInterest(installment) },
+        { label: "Home mortgage", amount: sumInterest(mortgage) },
+      ];
+      $("coc-split").innerHTML = split.map((s) => {
+        const pct = totalInterest > 0 ? Math.round((s.amount / totalInterest) * 100) : 0;
+        return `
+          <div class="cost-of-carry__row">
+            <span>${s.label}</span>
+            <span>${pct}%</span>
+            <strong>${fmt.money(Math.round(s.amount))}/mo</strong>
+          </div>
+        `;
+      }).join("");
+
+      // Category cards
+      const cats = $("cats");
+      const balByCat = {
+        revolving: { sum: sumBalance(revolving), interest: sumInterest(revolving) },
+        installment: { sum: sumBalance(installment), interest: sumInterest(installment) },
+        mortgage: { sum: sumBalance(mortgage), interest: sumInterest(mortgage) },
+      };
+      const maxCat = Math.max(...Object.values(balByCat).map((b) => b.sum));
+      cats.innerHTML = dt.categories.map((c) => {
+        const b = balByCat[c.key];
+        const pct = maxCat > 0 ? Math.round((b.sum / maxCat) * 100) : 0;
+        return `
+          <a class="debt-cat debt-cat--link" href="report.html#accounts">
+            <div class="debt-cat__head">
+              <h3 class="debt-cat__label">${c.label}</h3>
+              <span class="debt-cat__balance">${fmt.money(b.sum)}</span>
+            </div>
+            <div class="debt-cat__rail" role="img" aria-label="${c.label} balance is ${pct}% of your largest category">
+              <div class="debt-cat__rail-fill debt-cat__rail-fill--${c.key}" data-pct="${pct}"></div>
+            </div>
+            <div class="debt-cat__meta">
+              <span>About ${fmt.money(Math.round(b.interest))}/mo in interest</span>
+            </div>
+            <p class="debt-cat__summary">${c.summary}</p>
+            <span class="debt-cat__hint">View accounts<span class="debt-cat__arrow" aria-hidden="true">&rarr;</span></span>
+          </a>
+        `;
+      }).join("");
+
+      requestAnimationFrame(() => {
+        cats.querySelectorAll(".debt-cat__rail-fill").forEach((el) => {
+          el.style.width = el.dataset.pct + "%";
+        });
+      });
+
+      // Top monthly interest — short list (top 2), with View account details CTA
+      const topList = document.getElementById("top-interest");
+      const sorted = [...tradelines].sort((a, b) => monthlyInterest(b) - monthlyInterest(a)).slice(0, 2);
+      topList.innerHTML = sorted.map((t) => `
+        <li class="top-interest__row">
+          <div>
+            <p class="top-interest__creditor">${t.creditor} <span class="vs-caption">*${t.mask}</span></p>
+            <p class="top-interest__meta">${t.type} · ${(t.apr * 100).toFixed(1)}% APR · ${fmt.money(t.balance)} balance</p>
+          </div>
+          <p class="top-interest__amt"><strong>${fmt.money(Math.round(monthlyInterest(t)))}</strong> <span class="vs-caption">/ month</span></p>
+        </li>
+      `).join("");
+
+      // Protections
+      $("protections").innerHTML = dt.protections.map((p) => `
+        <div class="protection-item">
+          <h3 class="protection-item__title">${p.title}</h3>
+          <p class="protection-item__body">${p.body}</p>
+          <div><a class="vs-btn vs-btn--ghost vs-btn--sm" href="${p.ctaHref}">${p.ctaLabel}</a></div>
+        </div>
+      `).join("");
+
+      // NewDay Home partner card
+      const nd = dt.newDay;
+      $("newday").innerHTML = `
+        <div>
+          <p class="partner-card__tag">${nd.tagline}</p>
+          <h2 class="partner-card__head">${nd.headline}</h2>
+          <p class="partner-card__body">${nd.body}</p>
+        </div>
+        <div>
+          <a class="vs-btn" href="${nd.ctaHref}">${nd.ctaLabel}</a>
+        </div>
+      `;
+    </script>
+  </body>
+</html>

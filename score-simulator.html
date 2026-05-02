@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Score simulator — Veteran Strong</title>
+    <meta name="description" content="See how everyday decisions could move your score." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+  </head>
+  <body class="portal-body--credit">
+    <a href="#main" class="vs-skip">Skip to content</a>
+
+    <div class="vs-page">
+      <header data-portal-nav data-current="credit"></header>
+      <nav data-portal-subnav data-current="credit"></nav>
+
+      <main id="main" class="vs-main vs-container">
+        <section class="vs-section vs-text-center" aria-labelledby="sim-title">
+          <p class="vs-eyebrow">Score simulator</p>
+          <h1 id="sim-title" class="vs-h1 vs-mt-3">See how a choice could move your score.</h1>
+          <p class="vs-lead vs-mt-3 vs-measure-narrow vs-mx-auto">Pick a scenario below. We'll show a directional estimate based on your current credit profile. Estimates only — your actual change depends on your full file.</p>
+        </section>
+
+        <section class="vs-section" aria-label="Current and projected score">
+          <article class="sim-rail" id="sim-rail">
+            <div class="sim-rail__indicator" id="sim-indicator">
+              <span class="sim-rail__indicator-num" id="sim-num">724</span>
+              <span class="vs-caption" id="sim-explain">Your current VantageScore 3.0</span>
+              <span class="sim-rail__indicator-arrow" aria-hidden="true"></span>
+            </div>
+            <div class="sim-rail__bands" aria-hidden="true">
+              <div class="sim-rail__band sim-rail__band--vp"></div>
+              <div class="sim-rail__band sim-rail__band--p"></div>
+              <div class="sim-rail__band sim-rail__band--f"></div>
+              <div class="sim-rail__band sim-rail__band--g"></div>
+              <div class="sim-rail__band sim-rail__band--e"></div>
+            </div>
+            <div class="sim-rail__legend">
+              <span>Very poor<br/>300–499</span>
+              <span>Poor<br/>500–600</span>
+              <span>Fair<br/>601–660</span>
+              <span>Good<br/>661–780</span>
+              <span>Excellent<br/>781–850</span>
+            </div>
+          </article>
+        </section>
+
+        <section class="vs-section" aria-label="Scenarios">
+          <h2 class="vs-h3">Scenarios</h2>
+          <p class="vs-card__sub vs-mt-3">Tap any scenario to see the estimated change. Click again to reset.</p>
+          <div class="vs-grid vs-grid--3 vs-mt-6" id="scenarios"></div>
+        </section>
+      </main>
+
+      <footer data-portal-footer></footer>
+    </div>
+
+    <script src="assets/js/portal-chrome.js"></script>
+
+    <script type="module">
+      import { loadData, fmt } from "./assets/js/data.js";
+      import { markActiveNav } from "./assets/js/nav.js";
+
+      markActiveNav("score-simulator");
+      const data = await loadData();
+      const sim = data.simulator;
+
+      const min = 300, max = 850;
+      const indicator = document.getElementById("sim-indicator");
+      const numEl = document.getElementById("sim-num");
+      const explainEl = document.getElementById("sim-explain");
+
+      function place(value) {
+        const clamped = Math.max(min, Math.min(max, value));
+        const pct = ((clamped - min) / (max - min)) * 100;
+        indicator.style.left = pct.toFixed(2) + "%";
+        numEl.textContent = String(clamped);
+      }
+
+      place(sim.current);
+
+      const scenariosEl = document.getElementById("scenarios");
+      scenariosEl.innerHTML = sim.scenarios.map((s) => {
+        const cls = s.delta > 0 ? "scenario__delta--up" : s.delta < 0 ? "scenario__delta--down" : "scenario__delta--zero";
+        return `
+          <button type="button" class="scenario" data-key="${s.key}" data-delta="${s.delta}" aria-pressed="false">
+            <div class="scenario__head">
+              <h3 class="scenario__label">${s.label}</h3>
+              <span class="scenario__delta ${cls}">${fmt.delta(s.delta)}</span>
+            </div>
+            <p class="scenario__body">${s.body}</p>
+          </button>
+        `;
+      }).join("");
+
+      let active = null;
+      scenariosEl.addEventListener("click", (e) => {
+        const btn = e.target.closest(".scenario");
+        if (!btn) return;
+        const same = active === btn;
+        scenariosEl.querySelectorAll(".scenario").forEach((b) => b.setAttribute("aria-pressed", "false"));
+        if (same) {
+          active = null;
+          place(sim.current);
+          explainEl.textContent = "Your current VantageScore 3.0";
+          return;
+        }
+        active = btn;
+        btn.setAttribute("aria-pressed", "true");
+        const delta = parseInt(btn.dataset.delta, 10);
+        const next = sim.current + delta;
+        place(next);
+        const verb = delta > 0 ? "could rise to" : delta < 0 ? "could fall to" : "would stay near";
+        explainEl.textContent = `Estimated: your score ${verb} ${next}.`;
+      });
+    </script>
+  </body>
+</html>

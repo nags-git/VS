@@ -1,0 +1,568 @@
+{
+  "member": {
+    "firstName": "Donald",
+    "lastInitial": "B",
+    "memberId": "VS-7141-0421",
+    "enrolledAt": "2025-02-04",
+    "enrollmentId": "1018",
+    "subjectId": "8b9ad1bf-820b-417a-92f5-50ea7364ac60",
+    "profile": {
+      "fullName": "Donald J. Brown",
+      "dobMasked": "**/**/1958",
+      "email": "donald.b@example.com",
+      "phone": "(314) 843-7876",
+      "address": {
+        "line1": "1776 FM Road",
+        "line2": null,
+        "city": "Wynona",
+        "state": "TX",
+        "zip": "75792"
+      }
+    },
+    "plan": {
+      "tier": "Veteran Strong",
+      "cost": "At no cost",
+      "since": "2025-02-04",
+      "renewsOn": null,
+      "fox": true
+    }
+  },
+  "account": {
+    "paymentMethods": [
+      { "id": "pm-1", "brand": "Visa", "last4": "4242", "expMonth": 8, "expYear": 2028, "default": true, "label": "Personal Visa" }
+    ],
+    "billing": {
+      "charges": []
+    },
+    "documents": [
+      { "kind": "report", "name": "Credit report — April 2026", "date": "2026-04-24", "size": "2.1 MB", "downloadUrl": "#" },
+      { "kind": "report", "name": "Credit report — March 2026", "date": "2026-03-24", "size": "2.0 MB", "downloadUrl": "#" },
+      { "kind": "report", "name": "Credit report — February 2026", "date": "2026-02-24", "size": "2.0 MB", "downloadUrl": "#" },
+      { "kind": "alerts", "name": "Alerts archive — Q1 2026", "date": "2026-04-01", "size": "180 KB", "downloadUrl": "#" },
+      { "kind": "restoration", "name": "Restoration case template", "date": "2026-04-24", "size": "92 KB", "downloadUrl": "#" }
+    ],
+    "linkedAccounts": [
+      { "kind": "bank", "name": "Navy Federal Credit Union", "connected": true, "lastSync": "Today" },
+      { "kind": "card", "name": "USAA Credit Card", "connected": true, "lastSync": "Yesterday" },
+      { "kind": "investment", "name": "Vanguard", "connected": false, "lastSync": null }
+    ],
+    "sessions": [
+      { "device": "Mac", "browser": "Safari", "location": "Wynona, TX", "lastActive": "Right now", "current": true },
+      { "device": "iPhone", "browser": "Safari", "location": "Wynona, TX", "lastActive": "About 2 hours ago", "current": false },
+      { "device": "iPad", "browser": "Safari", "location": "Wynona, TX", "lastActive": "Yesterday", "current": false }
+    ]
+  },
+  "status": {
+    "identityVerified": true,
+    "consumerEnrolled": true,
+    "featuresAssigned": true,
+    "fulfillmentReady": true
+  },
+  "features": [
+    { "code": "ONE_B_REPORT", "label": "Equifax credit report", "active": true },
+    { "code": "ONE_B_SCORE", "label": "Equifax credit score (monthly)", "active": true },
+    { "code": "ONE_B_CREDIT_MONITORING", "label": "Equifax credit monitoring", "active": true },
+    { "code": "ONE_B_REAL_TIME_CREDIT_MONITORING", "label": "Accelerated alerts", "active": true },
+    { "code": "SCORE_FLASHBACK", "label": "12-month score history", "active": true },
+    { "code": "OPTIMAL_PATH", "label": "Score goal & roadmap", "active": true },
+    { "code": "DARK_WEB_MONITORING", "label": "Dark web monitoring", "active": true },
+    { "code": "FULL_SERVICE_RESTORATION", "label": "Full-service identity restoration", "active": true }
+  ],
+  "score": {
+    "provider": "VantageScore 3.0",
+    "bureau": "Equifax",
+    "value": 724,
+    "delta": 5,
+    "asOf": "2026-04-24",
+    "nextRefresh": "2026-05-24",
+    "band": "Good",
+    "min": 300,
+    "max": 850
+  },
+  "scoreHistory": [
+    { "month": "May", "value": 660 },
+    { "month": "Jun", "value": 664 },
+    { "month": "Jul", "value": 666 },
+    { "month": "Aug", "value": 678 },
+    { "month": "Sep", "value": 671 },
+    { "month": "Oct", "value": 686 },
+    { "month": "Nov", "value": 698 },
+    { "month": "Dec", "value": 702 },
+    { "month": "Jan", "value": 706 },
+    { "month": "Feb", "value": 712 },
+    { "month": "Mar", "value": 719 },
+    { "month": "Apr", "value": 724 }
+  ],
+  "factors": [
+    {
+      "key": "payment_history",
+      "label": "Payment history",
+      "impact": "high",
+      "status": "strong",
+      "summary": "No late payment reported in the last 12 months."
+    },
+    {
+      "key": "credit_utilization",
+      "label": "Credit utilization",
+      "impact": "high",
+      "status": "needs-attention",
+      "summary": "Revolving utilization is above the ideal target range."
+    },
+    {
+      "key": "credit_age",
+      "label": "Credit age",
+      "impact": "medium",
+      "status": "strong",
+      "summary": "Oldest account is more than 10 years old."
+    },
+    {
+      "key": "recent_inquiries",
+      "label": "Recent inquiries",
+      "impact": "low",
+      "status": "watch",
+      "summary": "One hard inquiry was added this month."
+    },
+    {
+      "key": "credit_mix",
+      "label": "Credit mix",
+      "impact": "low",
+      "status": "good",
+      "summary": "Revolving, installment, and mortgage accounts are present."
+    }
+  ],
+  "report": {
+    "summary": {
+      "accounts": 18,
+      "inquiries": 4,
+      "personalInfo": 6,
+      "publicRecords": 0,
+      "collections": 0
+    },
+    "tradelines": [
+      {
+        "creditor": "Navy Federal Credit Card",
+        "mask": "1550",
+        "type": "Revolving",
+        "balance": 3480,
+        "limit": 8500,
+        "utilization": 0.41,
+        "apr": 0.224,
+        "minPayment": 105,
+        "status": "Pays as agreed",
+        "opened": "2014-08-01",
+        "lastReported": "2026-04-22",
+        "holderType": "individual",
+        "pastDue": 0,
+        "highBalance": 5840,
+        "paymentHistory": [
+          { "month": "2024-05", "code": "ok" },
+          { "month": "2024-06", "code": "ok" },
+          { "month": "2024-07", "code": "ok" },
+          { "month": "2024-08", "code": "ok" },
+          { "month": "2024-09", "code": "ok" },
+          { "month": "2024-10", "code": "ok" },
+          { "month": "2024-11", "code": "ok" },
+          { "month": "2024-12", "code": "ok" },
+          { "month": "2025-01", "code": "ok" },
+          { "month": "2025-02", "code": "ok" },
+          { "month": "2025-03", "code": "ok" },
+          { "month": "2025-04", "code": "ok" },
+          { "month": "2025-05", "code": "ok" },
+          { "month": "2025-06", "code": "ok" },
+          { "month": "2025-07", "code": "ok" },
+          { "month": "2025-08", "code": "ok" },
+          { "month": "2025-09", "code": "late30" },
+          { "month": "2025-10", "code": "ok" },
+          { "month": "2025-11", "code": "ok" },
+          { "month": "2025-12", "code": "ok" },
+          { "month": "2026-01", "code": "ok" },
+          { "month": "2026-02", "code": "ok" },
+          { "month": "2026-03", "code": "ok" },
+          { "month": "2026-04", "code": "ok" }
+        ]
+      },
+      {
+        "creditor": "USAA Rewards Card",
+        "mask": "1899",
+        "type": "Revolving",
+        "balance": 920,
+        "limit": 5000,
+        "utilization": 0.18,
+        "apr": 0.219,
+        "minPayment": 35,
+        "status": "Pays as agreed",
+        "opened": "2018-02-12",
+        "lastReported": "2026-04-19",
+        "holderType": "joint",
+        "pastDue": 0,
+        "highBalance": 2410,
+        "paymentHistory": [
+          { "month": "2024-05", "code": "ok" },
+          { "month": "2024-06", "code": "ok" },
+          { "month": "2024-07", "code": "ok" },
+          { "month": "2024-08", "code": "ok" },
+          { "month": "2024-09", "code": "ok" },
+          { "month": "2024-10", "code": "ok" },
+          { "month": "2024-11", "code": "ok" },
+          { "month": "2024-12", "code": "ok" },
+          { "month": "2025-01", "code": "ok" },
+          { "month": "2025-02", "code": "ok" },
+          { "month": "2025-03", "code": "ok" },
+          { "month": "2025-04", "code": "ok" },
+          { "month": "2025-05", "code": "ok" },
+          { "month": "2025-06", "code": "ok" },
+          { "month": "2025-07", "code": "ok" },
+          { "month": "2025-08", "code": "ok" },
+          { "month": "2025-09", "code": "ok" },
+          { "month": "2025-10", "code": "ok" },
+          { "month": "2025-11", "code": "ok" },
+          { "month": "2025-12", "code": "ok" },
+          { "month": "2026-01", "code": "ok" },
+          { "month": "2026-02", "code": "ok" },
+          { "month": "2026-03", "code": "ok" },
+          { "month": "2026-04", "code": "ok" }
+        ]
+      },
+      {
+        "creditor": "Auto Loan",
+        "mask": "3342",
+        "type": "Installment",
+        "balance": 14870,
+        "limit": null,
+        "utilization": null,
+        "apr": 0.089,
+        "minPayment": 312,
+        "status": "Current",
+        "opened": "2022-06-10",
+        "lastReported": "2026-04-15",
+        "holderType": "individual",
+        "pastDue": 0,
+        "originalAmount": 22000,
+        "originalTermMonths": 60,
+        "remainingTermMonths": 26,
+        "paymentHistory": [
+          { "month": "2024-05", "code": "ok" },
+          { "month": "2024-06", "code": "ok" },
+          { "month": "2024-07", "code": "ok" },
+          { "month": "2024-08", "code": "ok" },
+          { "month": "2024-09", "code": "ok" },
+          { "month": "2024-10", "code": "ok" },
+          { "month": "2024-11", "code": "ok" },
+          { "month": "2024-12", "code": "ok" },
+          { "month": "2025-01", "code": "ok" },
+          { "month": "2025-02", "code": "ok" },
+          { "month": "2025-03", "code": "ok" },
+          { "month": "2025-04", "code": "ok" },
+          { "month": "2025-05", "code": "ok" },
+          { "month": "2025-06", "code": "ok" },
+          { "month": "2025-07", "code": "ok" },
+          { "month": "2025-08", "code": "ok" },
+          { "month": "2025-09", "code": "ok" },
+          { "month": "2025-10", "code": "ok" },
+          { "month": "2025-11", "code": "ok" },
+          { "month": "2025-12", "code": "ok" },
+          { "month": "2026-01", "code": "ok" },
+          { "month": "2026-02", "code": "ok" },
+          { "month": "2026-03", "code": "ok" },
+          { "month": "2026-04", "code": "ok" }
+        ]
+      },
+      {
+        "creditor": "Mortgage Account",
+        "mask": "5723",
+        "type": "Mortgage",
+        "balance": 286410,
+        "limit": null,
+        "utilization": null,
+        "apr": 0.065,
+        "minPayment": 2154,
+        "status": "Current",
+        "opened": "2010-11-04",
+        "lastReported": "2026-04-10",
+        "holderType": "joint",
+        "pastDue": 0,
+        "originalAmount": 360000,
+        "originalTermMonths": 360,
+        "remainingTermMonths": 176,
+        "paymentHistory": [
+          { "month": "2024-05", "code": "ok" },
+          { "month": "2024-06", "code": "ok" },
+          { "month": "2024-07", "code": "ok" },
+          { "month": "2024-08", "code": "ok" },
+          { "month": "2024-09", "code": "ok" },
+          { "month": "2024-10", "code": "ok" },
+          { "month": "2024-11", "code": "ok" },
+          { "month": "2024-12", "code": "ok" },
+          { "month": "2025-01", "code": "ok" },
+          { "month": "2025-02", "code": "ok" },
+          { "month": "2025-03", "code": "ok" },
+          { "month": "2025-04", "code": "ok" },
+          { "month": "2025-05", "code": "ok" },
+          { "month": "2025-06", "code": "ok" },
+          { "month": "2025-07", "code": "ok" },
+          { "month": "2025-08", "code": "ok" },
+          { "month": "2025-09", "code": "ok" },
+          { "month": "2025-10", "code": "ok" },
+          { "month": "2025-11", "code": "ok" },
+          { "month": "2025-12", "code": "ok" },
+          { "month": "2026-01", "code": "ok" },
+          { "month": "2026-02", "code": "ok" },
+          { "month": "2026-03", "code": "ok" },
+          { "month": "2026-04", "code": "ok" }
+        ]
+      }
+    ],
+    "historicalAccountsNote": "+14 historical accounts in good standing — included in your full report.",
+    "inquiries": [
+      {
+        "creditor": "Atlantic Auto Finance",
+        "type": "hard",
+        "date": "2026-04-22",
+        "purpose": "Auto loan application",
+        "expiresOn": "2028-04-22"
+      },
+      {
+        "creditor": "USAA",
+        "type": "soft",
+        "date": "2026-04-10",
+        "purpose": "Account review",
+        "expiresOn": null
+      },
+      {
+        "creditor": "Navy Federal",
+        "type": "soft",
+        "date": "2026-03-28",
+        "purpose": "Pre-approval offer",
+        "expiresOn": null
+      },
+      {
+        "creditor": "Capital One",
+        "type": "soft",
+        "date": "2026-03-12",
+        "purpose": "Pre-approval offer",
+        "expiresOn": null
+      }
+    ],
+    "personalInfo": {
+      "names": [
+        { "value": "Donald J. Brown", "primary": true }
+      ],
+      "addresses": [
+        { "value": "1776 FM Road, Wynona, TX 75792", "current": true, "since": "2014-08" },
+        { "value": "204 Oakridge Ln, Tulsa, OK 74104", "current": false, "since": "2007-03" }
+      ],
+      "employers": [
+        { "value": "U.S. Army (retired)", "current": true }
+      ],
+      "phones": [
+        { "value": "(314) 843-7876", "current": true },
+        { "value": "(918) 555-0117", "current": false }
+      ]
+    },
+    "publicRecords": [],
+    "collections": []
+  },
+  "debts": {
+    "asOf": "2026-04-24",
+    "lastMonthTotal": 308040,
+    "monthChange": -2360,
+    "categories": [
+      { "key": "revolving", "label": "Credit cards", "summary": "Highest-cost balances. Paying these down moves your score the most." },
+      { "key": "installment", "label": "Auto and personal loans", "summary": "Predictable monthly payments. Already on track to pay off on schedule." },
+      { "key": "mortgage", "label": "Home mortgage", "summary": "Long-term, secured at a moderate rate. Treat as a planning item, not a crisis." }
+    ],
+    "protections": [
+      { "title": "Debt collector contacted you?", "body": "Federal law gives you specific rights. Ask the caller in writing for verification before paying anything.", "ctaLabel": "Read the FDCPA basics", "ctaHref": "#" },
+      { "title": "Free VA financial counseling", "body": "The VA offers no-cost help on budgeting, debt repayment, and avoiding default. Available to enrolled Veterans.", "ctaLabel": "Get connected", "ctaHref": "#" },
+      { "title": "Watch for scams", "body": "Calls claiming to be the VA asking for an upfront fee to lower your debt are not legitimate. The VA will never ask for that.", "ctaLabel": "How to spot a scam", "ctaHref": "#" }
+    ],
+    "newDay": {
+      "tagline": "Veteran Strong member benefit",
+      "headline": "Talk to a NewDay Home loan expert.",
+      "body": "If your home equity allows, a Veteran-focused refinance or consolidation may lower the rate on your highest-cost balances.",
+      "ctaLabel": "Speak with an expert",
+      "ctaHref": "newday-home.html#speak"
+    }
+  },
+  "alerts": {
+    "totals": { "total": 6, "needsReview": 2, "blocked": 1 },
+    "feed": [
+      {
+        "id": "a-1",
+        "severity": "review",
+        "title": "New inquiry",
+        "body": "A new hard inquiry was posted by Atlantic Auto Finance.",
+        "source": "Equifax",
+        "occurredAt": "2026-04-22",
+        "cta": { "label": "Review inquiry", "href": "dashboard.html#a-1" }
+      },
+      {
+        "id": "a-2",
+        "severity": "high",
+        "title": "Score change",
+        "body": "Your VantageScore 3.0 increased by 5 points since last month.",
+        "source": "Equifax",
+        "occurredAt": "2026-04-19",
+        "cta": { "label": "View score factors", "href": "credit.html" }
+      },
+      {
+        "id": "a-3",
+        "severity": "info",
+        "title": "Balance change",
+        "body": "Revolving balances decreased by $640 across reported accounts.",
+        "source": "Equifax",
+        "occurredAt": "2026-04-15",
+        "cta": { "label": "View accounts", "href": "report.html" }
+      },
+      {
+        "id": "a-4",
+        "severity": "review",
+        "title": "Address change",
+        "body": "A new address was detected on your credit file.",
+        "source": "Equifax",
+        "occurredAt": "2026-03-30",
+        "cta": { "label": "Confirm address", "href": "dashboard.html#a-4" }
+      },
+      {
+        "id": "a-5",
+        "severity": "blocked",
+        "title": "Blocked inquiry",
+        "body": "A specialty finance inquiry was blocked before it completed.",
+        "source": "Specialty finance",
+        "occurredAt": "2026-03-21",
+        "cta": { "label": "See protection details", "href": "protection.html" }
+      },
+      {
+        "id": "a-6",
+        "severity": "info",
+        "title": "Telco & utility",
+        "body": "A soft hit was reported by a utility provider.",
+        "source": "Telco / utility",
+        "occurredAt": "2026-03-15",
+        "cta": { "label": "View event", "href": "dashboard.html#a-6" }
+      }
+    ]
+  },
+  "optimalPath": {
+    "current": 724,
+    "target": 760,
+    "horizon": "12 months",
+    "utilizationTrend": [
+      { "month": "Jan", "value": 0.49 },
+      { "month": "Feb", "value": 0.45 },
+      { "month": "Mar", "value": 0.42 },
+      { "month": "Apr", "value": 0.41 }
+    ],
+    "recommendations": [
+      {
+        "key": "reduce-utilization",
+        "title": "Reduce revolving utilization by 3%",
+        "body": "Pay down Navy Federal Credit Card by about $400 before the next statement date.",
+        "estImpact": "+8 est",
+        "status": "Ongoing"
+      },
+      {
+        "key": "no-new-credit",
+        "title": "Avoid new credit applications",
+        "body": "Hold off on new cards or loans while your score goal plan is active.",
+        "estImpact": "+3 est",
+        "status": "Ongoing"
+      },
+      {
+        "key": "stay-current",
+        "title": "Keep every account current",
+        "body": "Continue making at least the minimum payment on all open accounts.",
+        "estImpact": "+5 est",
+        "status": "Ongoing"
+      },
+      {
+        "key": "keep-old-open",
+        "title": "Do not close older accounts",
+        "body": "Keep Mortgage Account 5723 and long-standing cards active if they remain in good standing.",
+        "estImpact": "+1 est",
+        "status": "Ongoing"
+      }
+    ],
+    "perTradeline": [
+      {
+        "account": "Navy Federal Credit Card 1550",
+        "action": "Pay $400 this month to reduce utilization and support score movement.",
+        "priority": "high"
+      },
+      {
+        "account": "USAA Rewards Card 1899",
+        "action": "Keep this balance low and avoid new purchases until next statement cycle.",
+        "priority": "medium"
+      },
+      {
+        "account": "Auto Loan 3342",
+        "action": "Continue scheduled payments. Installment balance changes have a lower short-term impact.",
+        "priority": "low"
+      },
+      {
+        "account": "Mortgage Account 5723",
+        "action": "Continue to keep active. Adds positive payment history depth.",
+        "priority": "keep-open"
+      }
+    ]
+  },
+  "simulator": {
+    "current": 724,
+    "scenarios": [
+      { "key": "pay-down-cards", "label": "Pay down cards", "delta": 57, "body": "I pay down all of my credit and retail card balances to $0." },
+      { "key": "debt-consolidation", "label": "Debt consolidation", "delta": 25, "body": "I consolidate my credit card debt onto a new card with a $10,000 limit." },
+      { "key": "pay-down-loans", "label": "Pay down loans", "delta": 9, "body": "I pay off all my installment loans excluding mortgage." },
+      { "key": "new-mortgage", "label": "New mortgage", "delta": 0, "body": "I open a new mortgage with a limit of $250,000." },
+      { "key": "new-installment", "label": "New installment loan", "delta": 0, "body": "I open a new installment loan with a limit of $20,000." },
+      { "key": "collections", "label": "Collections", "delta": 0, "body": "I stop paying on an installment loan and a creditor opens a collections account." },
+      { "key": "on-time", "label": "On-time payments", "delta": 0, "body": "I make every payment on time for the next 6 months." },
+      { "key": "loan-application", "label": "Loan application", "delta": -2, "body": "I apply for a loan but did not get it." },
+      { "key": "new-account", "label": "New account", "delta": -4, "body": "I accept a pre-approved credit card offer with a $5,000 limit." },
+      { "key": "late-mortgage", "label": "Late mortgage payment", "delta": -7, "body": "I miss my next payment on a mortgage loan." },
+      { "key": "foreclosure", "label": "Home foreclosure", "delta": -12, "body": "My home goes into short sale or foreclosure." },
+      { "key": "late-card", "label": "Late card payment", "delta": -18, "body": "I miss a payment on a credit card that is presently current." },
+      { "key": "max-cards", "label": "Max out all credit cards", "delta": -29, "body": "I max out every credit card on file." },
+      { "key": "bankruptcy", "label": "Bankruptcy", "delta": -71, "body": "I declare bankruptcy." }
+    ]
+  },
+  "identity": {
+    "darkWeb": { "status": "Active", "lastScan": "2026-04-24" },
+    "insurance": { "coverage": "$1M", "deductible": "$0", "carrier": "Experian-partnered" },
+    "restoration": { "status": "Ready", "phone": "833-467-1565" },
+    "identifiers": [
+      { "kind": "email", "value": "donald.b@example.com", "monitoring": true, "lastChecked": "Today" },
+      { "kind": "ssn", "value": "***-**-7141", "monitoring": true, "lastChecked": "Today" },
+      { "kind": "phone", "value": "(314) 843-7876", "monitoring": true, "lastChecked": "Today" },
+      { "kind": "bank", "value": "Not yet added", "monitoring": false, "lastChecked": null },
+      { "kind": "medical", "value": "Not yet added", "monitoring": false, "lastChecked": null },
+      { "kind": "passport", "value": "Not yet added", "monitoring": false, "lastChecked": null }
+    ],
+    "journey": [
+      { "step": 1, "label": "Report suspicious activity", "body": "Create a secure case with event notes and attachments.", "status": "ready" },
+      { "step": 2, "label": "Specialist review", "body": "A restoration specialist confirms next steps and required documents.", "status": "ready" },
+      { "step": 3, "label": "Tri-bureau support", "body": "Fraud assistance can be coordinated across Equifax, Experian, and TransUnion.", "status": "ready" },
+      { "step": 4, "label": "Recovery tracking", "body": "Member case status, next action, and case messages are kept in one place.", "status": "ready" }
+    ]
+  },
+  "preferences": {
+    "alerts": {
+      "scoreChange": true,
+      "balanceChange": true,
+      "newInquiry": true,
+      "addressChange": true,
+      "telcoUtility": false,
+      "monthlyReport": true
+    },
+    "channels": {
+      "email": true,
+      "sms": true,
+      "inPortal": true
+    },
+    "privacy": {
+      "gpc": true,
+      "dnt": true,
+      "doNotSell": true,
+      "communicationConsent": true
+    }
+  }
+}

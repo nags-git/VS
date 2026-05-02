@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Veteran Strong Plus Checkout — Veteran Strong</title>
+    <meta name="description" content="Complete your Veteran Strong Plus subscription." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+  </head>
+  <body class="portal-body">
+    <a href="#main" class="vs-skip">Skip to content</a>
+
+    <!-- Minimal nav: logo only -->
+    <header class="checkout-nav">
+      <a href="vs-plus.html" class="checkout-nav__brand" aria-label="Veteran Strong home">
+        <span class="checkout-nav__brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 67 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M44.3561 21.6433L33.1255 38.6858L11.5864 6.22082H19.1681L33.0682 27.2548L36.7909 21.6828L36.8026 21.6141L22.4924 0H0L33.0488 50L51.8587 21.6299L41.6796 6.22082H54.549L51.913 10.2778L55.6181 15.9019L66.1354 0H30.0935L44.3561 21.6433Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="checkout-nav__brand-stack">
+          <span class="checkout-nav__brand-word">Veteran Strong</span>
+          <span class="checkout-nav__brand-tag">
+            <span class="checkout-nav__brand-tag-faint">Powered by</span>
+            <span class="checkout-nav__brand-tag-strong">Fox Nation</span>
+          </span>
+        </span>
+      </a>
+    </header>
+
+    <main id="main" class="checkout">
+      <!-- ===== Form / Summary view (default + plan switching) ===== -->
+      <div class="checkout__shell" data-checkout-view="form">
+        <nav class="agero-crumbs" aria-label="Breadcrumb">
+          <ol class="agero-crumbs__list">
+            <li><a href="portal.html" class="agero-crumbs__link">Dashboard</a></li>
+            <li class="agero-crumbs__sep" aria-hidden="true">
+              <svg viewBox="0 0 6 10" width="6" height="10" fill="none">
+                <path d="M1 1 L5 5 L1 9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </li>
+            <li><a href="vs-plus.html" class="agero-crumbs__link">Veteran Strong Plus</a></li>
+            <li class="agero-crumbs__sep" aria-hidden="true">
+              <svg viewBox="0 0 6 10" width="6" height="10" fill="none">
+                <path d="M1 1 L5 5 L1 9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </li>
+            <li><span class="agero-crumbs__current">Checkout</span></li>
+          </ol>
+        </nav>
+
+        <div class="checkout__grid">
+          <!-- Left column: form -->
+          <section class="checkout-form" aria-labelledby="checkout-title">
+            <p class="checkout-form__secure">
+              <svg viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true">
+                <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.4"/>
+                <path d="M5 8 L7 10 L11 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Secure billing
+            </p>
+            <h1 id="checkout-title" class="checkout-form__title">Subscription details</h1>
+            <p class="checkout-form__body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+
+            <!-- Section: Select your plan -->
+            <section class="checkout-section checkout-section--open" data-section="plan">
+              <button type="button" class="checkout-section__head" data-section-toggle aria-expanded="true">
+                <span class="checkout-section__title">Select your plan</span>
+                <span class="checkout-section__chev" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" width="16" height="16" fill="none">
+                    <path d="M3 6 L8 11 L13 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </button>
+              <div class="checkout-section__body">
+                <p class="checkout-section__sub">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+
+                <div class="checkout-plans" role="radiogroup" aria-label="Subscription plan">
+                  <article class="checkout-plan checkout-plan--selected" data-plan="yearly">
+                    <button type="button" class="checkout-plan__radio" role="radio" aria-checked="true" data-plan-toggle="yearly" aria-label="Select yearly plan">
+                      <span class="checkout-plan__radio-dot" aria-hidden="true"></span>
+                    </button>
+                    <span class="checkout-plan__badge">Save 20%</span>
+                    <h3 class="checkout-plan__name">Yearly Access</h3>
+                    <p class="checkout-plan__price">$99 / year</p>
+                    <p class="checkout-plan__body">Save 20% on top-tier discounts, maximized savings, and premium platform features when you select a yearly subscription.</p>
+                  </article>
+
+                  <article class="checkout-plan" data-plan="monthly">
+                    <button type="button" class="checkout-plan__radio" role="radio" aria-checked="false" data-plan-toggle="monthly" aria-label="Select monthly plan">
+                      <span class="checkout-plan__radio-dot" aria-hidden="true"></span>
+                    </button>
+                    <h3 class="checkout-plan__name">Monthly Access</h3>
+                    <p class="checkout-plan__price">$9.99 / month</p>
+                    <p class="checkout-plan__body">Instantly unlock top-tier discounts, maximized savings, and premium platform features for a simple monthly subscription.</p>
+                  </article>
+                </div>
+
+                <button type="button" class="checkout-form__continue" data-section-next="plan">
+                  <span data-continue-label>Continue with yearly plan</span>
+                </button>
+              </div>
+            </section>
+
+            <!-- Section: Payment method -->
+            <section class="checkout-section" data-section="payment">
+              <button type="button" class="checkout-section__head" data-section-toggle aria-expanded="false">
+                <span class="checkout-section__title">Payment method</span>
+                <span class="checkout-section__chev" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" width="16" height="16" fill="none">
+                    <path d="M3 6 L8 11 L13 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </button>
+              <div class="checkout-section__body" hidden>
+                <div class="checkout-form__row">
+                  <div class="agero-field">
+                    <label for="cc-num" class="agero-field__label">Card number</label>
+                    <input id="cc-num" type="text" class="agero-field__input" placeholder="1234 5678 9012 3456">
+                  </div>
+                </div>
+                <div class="checkout-form__row checkout-form__row--2">
+                  <div class="agero-field">
+                    <label for="cc-exp" class="agero-field__label">Expiration</label>
+                    <input id="cc-exp" type="text" class="agero-field__input" placeholder="MM / YY">
+                  </div>
+                  <div class="agero-field">
+                    <label for="cc-cvc" class="agero-field__label">CVC</label>
+                    <input id="cc-cvc" type="text" class="agero-field__input" placeholder="123">
+                  </div>
+                </div>
+                <div class="agero-field">
+                  <label for="cc-name" class="agero-field__label">Name on card</label>
+                  <input id="cc-name" type="text" class="agero-field__input" placeholder="James Jones">
+                </div>
+                <button type="button" class="checkout-form__continue" data-section-next="payment">
+                  <span>Continue</span>
+                </button>
+              </div>
+            </section>
+
+            <!-- Section: Billing address -->
+            <section class="checkout-section" data-section="billing">
+              <button type="button" class="checkout-section__head" data-section-toggle aria-expanded="false">
+                <span class="checkout-section__title">Billing address</span>
+                <span class="checkout-section__chev" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" width="16" height="16" fill="none">
+                    <path d="M3 6 L8 11 L13 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </button>
+              <div class="checkout-section__body" hidden>
+                <div class="agero-field">
+                  <label for="bill-line1" class="agero-field__label">Address line 1</label>
+                  <input id="bill-line1" type="text" class="agero-field__input" placeholder="Street address">
+                </div>
+                <div class="checkout-form__row checkout-form__row--2">
+                  <div class="agero-field">
+                    <label for="bill-city" class="agero-field__label">City</label>
+                    <input id="bill-city" type="text" class="agero-field__input" placeholder="City">
+                  </div>
+                  <div class="agero-field">
+                    <label for="bill-zip" class="agero-field__label">ZIP code</label>
+                    <input id="bill-zip" type="text" class="agero-field__input" placeholder="12345">
+                  </div>
+                </div>
+                <button type="button" class="checkout-form__continue" data-section-next="billing">
+                  <span>Continue</span>
+                </button>
+              </div>
+            </section>
+
+            <!-- Section: Terms & conditions -->
+            <section class="checkout-section" data-section="terms">
+              <button type="button" class="checkout-section__head" data-section-toggle aria-expanded="false">
+                <span class="checkout-section__title">Terms &amp; conditions</span>
+                <span class="checkout-section__chev" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" width="16" height="16" fill="none">
+                    <path d="M3 6 L8 11 L13 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </button>
+              <div class="checkout-section__body" hidden>
+                <p class="checkout-section__sub">By completing this purchase you agree to the <a href="#">Veteran Strong Plus terms</a> and acknowledge our <a href="#">Privacy Policy</a>. Subscriptions automatically renew until canceled.</p>
+                <label class="checkout-terms__check">
+                  <input type="checkbox" id="terms-agree" />
+                  <span>I agree to the terms and authorize this subscription.</span>
+                </label>
+                <button type="button" class="checkout-form__continue" data-checkout-submit>
+                  <span>Complete purchase</span>
+                </button>
+              </div>
+            </section>
+          </section>
+
+          <!-- Right column: order summary -->
+          <aside class="checkout-summary" aria-label="Subscription summary">
+            <h2 class="checkout-summary__title">Subscription Summary</h2>
+
+            <div class="checkout-summary__line">
+              <span class="checkout-summary__brand">
+                <span class="checkout-summary__brand-mark" aria-hidden="true">
+                  <svg viewBox="0 0 67 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M44.3561 21.6433L33.1255 38.6858L11.5864 6.22082H19.1681L33.0682 27.2548L36.7909 21.6828L36.8026 21.6141L22.4924 0H0L33.0488 50L51.8587 21.6299L41.6796 6.22082H54.549L51.913 10.2778L55.6181 15.9019L66.1354 0H30.0935L44.3561 21.6433Z" fill="currentColor"/>
+                  </svg>
+                </span>
+                Veteran Strong Plus
+              </span>
+              <span class="checkout-summary__price" data-summary-price>$99</span>
+            </div>
+            <p class="checkout-summary__sub" data-summary-sub>Yearly Subscription</p>
+
+            <div class="checkout-summary__line checkout-summary__line--row">
+              <span>Taxes</span>
+              <span data-summary-tax>$10.89</span>
+            </div>
+
+            <hr class="checkout-summary__rule">
+
+            <div class="checkout-summary__line checkout-summary__line--row">
+              <span>Subscription starts</span>
+              <span>April 20, 2026</span>
+            </div>
+            <div class="checkout-summary__line checkout-summary__line--row" data-summary-renews>
+              <span>Subscription renews*</span>
+              <span>April 19, 2027</span>
+            </div>
+
+            <hr class="checkout-summary__rule">
+
+            <div class="checkout-summary__total">
+              <span class="checkout-summary__total-label">Total Due Today</span>
+              <span class="checkout-summary__total-value">
+                <strong data-summary-total>$109.89</strong>
+                <span class="checkout-summary__total-tax">(including tax)</span>
+              </span>
+            </div>
+
+            <p class="checkout-summary__note" data-summary-note>*Automatically renews. We&rsquo;ll email you 7 days before your next charge. Manage or cancel anytime via your dashboard.</p>
+          </aside>
+        </div>
+      </div>
+
+      <!-- ===== Processing payment view ===== -->
+      <div class="checkout__shell checkout__shell--center" data-checkout-view="processing" hidden>
+        <div class="checkout-processing">
+          <span class="checkout-processing__spinner" aria-hidden="true"></span>
+          <p class="checkout-processing__title">Processing payment</p>
+          <p class="checkout-processing__sub">This usually takes a few moments</p>
+        </div>
+      </div>
+
+      <!-- ===== Success view ===== -->
+      <div class="checkout__shell" data-checkout-view="success" hidden>
+        <nav class="agero-crumbs" aria-label="Breadcrumb">
+          <ol class="agero-crumbs__list">
+            <li><a href="portal.html" class="agero-crumbs__link">Dashboard</a></li>
+            <li class="agero-crumbs__sep" aria-hidden="true">
+              <svg viewBox="0 0 6 10" width="6" height="10" fill="none">
+                <path d="M1 1 L5 5 L1 9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </li>
+            <li><a href="vs-plus.html" class="agero-crumbs__link">Veteran Strong Plus</a></li>
+            <li class="agero-crumbs__sep" aria-hidden="true">
+              <svg viewBox="0 0 6 10" width="6" height="10" fill="none">
+                <path d="M1 1 L5 5 L1 9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </li>
+            <li><span class="agero-crumbs__current">Checkout</span></li>
+          </ol>
+        </nav>
+
+        <section class="checkout-success" aria-labelledby="success-title">
+          <span class="checkout-success__icon" aria-hidden="true">
+            <svg viewBox="0 0 60 60" width="60" height="60" fill="none">
+              <circle cx="30" cy="30" r="28" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M18 30 L26 38 L42 22" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <h1 id="success-title" class="checkout-success__title">Payment Successful.</h1>
+          <p class="checkout-success__body">Thank you for taking this next step with us. You now have full access to exclusive savings.</p>
+          <a href="vs-plus-member.html" class="checkout-success__cta">
+            Get started with Veteran Strong Plus
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+              <path d="M4 12 H20 M14 6 L20 12 L14 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+
+          <div class="checkout-success__details">
+            <h2 class="checkout-success__details-title">Subscription details</h2>
+            <p class="checkout-success__brand">
+              <span class="checkout-success__brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 67 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M44.3561 21.6433L33.1255 38.6858L11.5864 6.22082H19.1681L33.0682 27.2548L36.7909 21.6828L36.8026 21.6141L22.4924 0H0L33.0488 50L51.8587 21.6299L41.6796 6.22082H54.549L51.913 10.2778L55.6181 15.9019L66.1354 0H30.0935L44.3561 21.6433Z" fill="currentColor"/>
+                </svg>
+              </span>
+              <strong>Veteran Strong Plus</strong>
+            </p>
+            <p class="checkout-success__sub" data-success-plan>Yearly Subscription</p>
+            <dl class="checkout-success__list">
+              <div class="checkout-success__row">
+                <dt>Subscription Number</dt>
+                <dd>VS-11032</dd>
+              </div>
+              <div class="checkout-success__row">
+                <dt>Total billed today</dt>
+                <dd data-success-total>$109.89</dd>
+              </div>
+              <div class="checkout-success__row">
+                <dt>Payment method</dt>
+                <dd>Visa ending in •••• 1234</dd>
+              </div>
+              <div class="checkout-success__row">
+                <dt>Next billing date</dt>
+                <dd data-success-next>April 19, 2027</dd>
+              </div>
+            </dl>
+            <p class="checkout-success__email">A copy of this receipt has been sent to <strong>jamesjones@gmail.com</strong></p>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer data-portal-footer></footer>
+
+    <script src="assets/js/portal-chrome.js"></script>
+    <script>
+      (() => {
+        const PLANS = {
+          yearly: {
+            label: 'Yearly Subscription',
+            price: '$99',
+            tax: '$10.89',
+            total: '$109.89',
+            continueLabel: 'Continue with yearly plan',
+            renewsLabel: 'Subscription renews*',
+            renewsDate: 'April 19, 2027',
+            note: '*Automatically renews. We’ll email you 7 days before your next charge. Manage or cancel anytime via your dashboard.',
+          },
+          monthly: {
+            label: 'Monthly Subscription',
+            price: '$9.99',
+            tax: '$1.08',
+            total: '$11.07',
+            continueLabel: 'Continue with monthly plan',
+            renewsLabel: 'Renews automatically at $9.99/month. Cancel anytime*',
+            renewsDate: '',
+            note: '*Automatically renews. Manage or cancel anytime via your dashboard.',
+          },
+        };
+
+        const planButtons = document.querySelectorAll('[data-plan-toggle]');
+        const submitBtn = document.querySelector('[data-checkout-submit]');
+        const continueLabel = document.querySelector('[data-continue-label]');
+        const summaryPrice = document.querySelector('[data-summary-price]');
+        const summarySub = document.querySelector('[data-summary-sub]');
+        const summaryTax = document.querySelector('[data-summary-tax]');
+        const summaryTotal = document.querySelector('[data-summary-total]');
+        const summaryRenews = document.querySelector('[data-summary-renews]');
+        const summaryNote = document.querySelector('[data-summary-note]');
+        const successPlan = document.querySelector('[data-success-plan]');
+        const successTotal = document.querySelector('[data-success-total]');
+        const successNext = document.querySelector('[data-success-next]');
+
+        let currentPlan = 'yearly';
+
+        function applyPlan(plan) {
+          const def = PLANS[plan];
+          currentPlan = plan;
+
+          planButtons.forEach((btn) => {
+            const isSel = btn.dataset.planToggle === plan;
+            btn.setAttribute('aria-checked', String(isSel));
+            const card = btn.closest('.checkout-plan');
+            if (card) card.classList.toggle('checkout-plan--selected', isSel);
+          });
+
+          if (continueLabel) continueLabel.textContent = def.continueLabel;
+          if (summaryPrice) summaryPrice.textContent = def.price;
+          if (summarySub) summarySub.textContent = def.label;
+          if (summaryTax) summaryTax.textContent = def.tax;
+          if (summaryTotal) summaryTotal.textContent = def.total;
+          if (summaryNote) summaryNote.textContent = def.note;
+
+          if (summaryRenews) {
+            const labelEl = summaryRenews.querySelector('span:first-child');
+            const dateEl = summaryRenews.querySelector('span:last-child');
+            if (labelEl) labelEl.textContent = def.renewsLabel;
+            if (dateEl) dateEl.textContent = def.renewsDate;
+          }
+
+          if (successPlan) successPlan.textContent = def.label;
+          if (successTotal) successTotal.textContent = def.total;
+          if (successNext) successNext.textContent = plan === 'yearly' ? 'April 19, 2027' : 'May 20, 2026';
+        }
+
+        planButtons.forEach((btn) => {
+          btn.addEventListener('click', () => applyPlan(btn.dataset.planToggle));
+        });
+
+        const requestedPlan = (window.location.hash || '').replace('#', '')
+          || new URLSearchParams(window.location.search).get('plan');
+        if (requestedPlan === 'monthly' || requestedPlan === 'yearly') {
+          applyPlan(requestedPlan);
+        }
+
+        // Section accordion helpers
+        function setSectionOpen(section, open) {
+          if (!section) return;
+          const head = section.querySelector('[data-section-toggle]');
+          const body = section.querySelector('.checkout-section__body');
+          if (head) head.setAttribute('aria-expanded', String(open));
+          section.classList.toggle('checkout-section--open', open);
+          if (body) body.hidden = !open;
+        }
+
+        document.querySelectorAll('[data-section-toggle]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const section = btn.closest('[data-section]');
+            const expanded = btn.getAttribute('aria-expanded') === 'true';
+            setSectionOpen(section, !expanded);
+          });
+        });
+
+        // Step progression: each "Continue" closes its section and opens the next
+        const SECTION_ORDER = ['plan', 'payment', 'billing', 'terms'];
+        document.querySelectorAll('[data-section-next]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const current = btn.dataset.sectionNext;
+            const next = SECTION_ORDER[SECTION_ORDER.indexOf(current) + 1];
+            const currentSection = document.querySelector(`[data-section="${current}"]`);
+            const nextSection = document.querySelector(`[data-section="${next}"]`);
+            setSectionOpen(currentSection, false);
+            setSectionOpen(nextSection, true);
+            if (nextSection) {
+              nextSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+          });
+        });
+
+        // Final submit → process → success
+        function showView(view) {
+          document.querySelectorAll('[data-checkout-view]').forEach((el) => {
+            el.hidden = el.dataset.checkoutView !== view;
+          });
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        if (submitBtn) {
+          submitBtn.addEventListener('click', () => {
+            showView('processing');
+            setTimeout(() => {
+              showView('success');
+            }, 2000);
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>

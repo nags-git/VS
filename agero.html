@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Agero Roadside Assistance — Veteran Strong</title>
+    <meta name="description" content="Activate your Agero 24/7 roadside assistance benefit, included at no cost as part of your Veteran Strong membership." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+  </head>
+  <body class="portal-body agero-body">
+    <a href="#main" class="vs-skip">Skip to content</a>
+
+    <header data-portal-nav data-current="benefits"></header>
+
+    <main id="main" class="agero">
+      <div class="agero__inner">
+
+        <nav class="agero-crumbs" aria-label="Breadcrumb">
+          <ol class="agero-crumbs__list">
+            <li><a href="portal.html" class="agero-crumbs__link">Dashboard</a></li>
+            <li class="agero-crumbs__sep" aria-hidden="true">
+              <svg viewBox="0 0 6 10" width="6" height="10" fill="none">
+                <path d="M1 1 L5 5 L1 9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </li>
+            <li><span class="agero-crumbs__current">Agero Roadside Assistance</span></li>
+          </ol>
+        </nav>
+
+        <!-- Hero card -->
+        <section class="agero-hero" aria-labelledby="agero-hero-title">
+          <img class="agero-hero__bg" src="assets/img/agero/hero-truck.png" alt="" aria-hidden="true">
+          <span class="agero-hero__veil" aria-hidden="true"></span>
+          <div class="agero-hero__content">
+            <img class="agero-hero__logo" src="assets/img/agero/agero-logo-white.svg" alt="Agero">
+            <h1 id="agero-hero-title" class="agero-hero__title">
+              You got 24/7 Roadside Assistance at <strong>No Cost.</strong>
+            </h1>
+            <p class="agero-hero__body">Veteran Strong has partnered with Agero to keep you and your family safe on the road. Top-tier roadside protection as a Veteran Strong member.</p>
+          </div>
+        </section>
+
+        <!-- 2-column main: wizard + cards -->
+        <div class="agero-grid">
+          <!-- LEFT: Activation wizard -->
+          <section class="agero-wizard" aria-labelledby="wizard-title">
+            <header class="agero-wizard__head">
+              <h2 id="wizard-title" class="agero-wizard__title">Activate your Agero no cost roadside assistance</h2>
+              <p class="agero-wizard__step" data-step-label>Step 1 of 11 &middot; Vehicle</p>
+              <ul class="agero-wizard__tabs" role="list">
+                <li class="agero-wizard__tab agero-wizard__tab--active" data-tab="vehicle">
+                  <span class="agero-wizard__tab-bar"></span>
+                  <span class="agero-wizard__tab-label">Vehicle</span>
+                </li>
+                <li class="agero-wizard__tab" data-tab="ownership">
+                  <span class="agero-wizard__tab-bar"></span>
+                  <span class="agero-wizard__tab-label">Ownership</span>
+                </li>
+                <li class="agero-wizard__tab" data-tab="insurance">
+                  <span class="agero-wizard__tab-bar"></span>
+                  <span class="agero-wizard__tab-label">Insurance</span>
+                </li>
+                <li class="agero-wizard__tab" data-tab="drivers">
+                  <span class="agero-wizard__tab-bar"></span>
+                  <span class="agero-wizard__tab-label">Drivers</span>
+                </li>
+              </ul>
+            </header>
+
+            <div class="agero-wizard__body">
+              <!-- ===== STEP 1: Vehicle — Year/Make/Model ===== -->
+              <div class="agero-wizard__panel" data-step="1" data-section="vehicle">
+                <div class="agero-wizard__lead">
+                  <h3 class="agero-wizard__heading">What&rsquo;s your vehicle?</h3>
+                  <p class="agero-wizard__sub">Tell us the year, make, and model so we can match the right service.</p>
+                </div>
+                <div class="agero-wizard__row">
+                  <div class="agero-field">
+                    <label for="ag-year" class="agero-field__label">Year</label>
+                    <select id="ag-year" class="agero-field__input agero-field__input--select">
+                      <option value="">Select year</option>
+                      <option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option>
+                    </select>
+                  </div>
+                  <div class="agero-field">
+                    <label for="ag-make" class="agero-field__label">Make</label>
+                    <select id="ag-make" class="agero-field__input agero-field__input--select">
+                      <option value="">Select manufacturer</option>
+                      <option>Ford</option><option>Chevrolet</option><option>Toyota</option><option>Honda</option><option>RAM</option><option>Jeep</option><option>GMC</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="agero-field">
+                  <label for="ag-model" class="agero-field__label">Model</label>
+                  <select id="ag-model" class="agero-field__input agero-field__input--select">
+                    <option value="">Select model</option>
+                    <option>F-150</option><option>Silverado</option><option>Camry</option><option>Civic</option><option>Wrangler</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- ===== STEP 2: Vehicle — Plate ===== -->
+              <div class="agero-wizard__panel" data-step="2" data-section="vehicle" hidden>
+                <div class="agero-wizard__lead">
+                  <h3 class="agero-wizard__heading">Tell us about your plate</h3>
+                  <p class="agero-wizard__sub">Plate number, state, and color help our drivers locate you on scene.</p>
+                </div>
+                <div class="agero-wizard__row">
+                  <div class="agero-field">
+                    <label for="ag-plate" class="agero-field__label">Plate number</label>
+                    <input id="ag-plate" type="text" class="agero-field__input" placeholder="Enter plate number">
+                  </div>
+                  <div class="agero-field">
+                    <label for="ag-plate-state" class="agero-field__label">Plate state</label>
+                    <select id="ag-plate-state" class="agero-field__input agero-field__input--select">
+                      <option value="">Select state</option>
+                      <option>CA</option><option>NY</option><option>TX</option><option>FL</option><option>VA</option><option>MD</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="agero-wizard__row">
+                  <div class="agero-field">
+                    <label for="ag-color" class="agero-field__label">Color</label>
+                    <select id="ag-color" class="agero-field__input agero-field__input--select">
+                      <option value="">Select color</option>
+                      <option>Pearl White</option><option>Black</option><option>Silver</option><option>Red</option><option>Blue</option><option>Gray</option>
+                    </select>
+                  </div>
+                  <span aria-hidden="true"></span>
+                </div>
+              </div>
+
+              <!-- ===== STEP 3: Vehicle — Mileage & Warranty ===== -->
+              <div class="agero-wizard__panel" data-step="3" data-section="vehicle" hidden>
+                <div class="agero-wizard__lead">
+                  <h3 class="agero-wizard__heading">Mileage &amp; warranty</h3>
+                  <p class="agero-wizard__sub">Almost done with your vehicle. Just a few more details.</p>
+                </div>
+                <div class="agero-field">
+                  <label for="ag-miles" class="agero-field__label">Current mileage</label>
+                  <input id="ag-miles" type="text" class="agero-field__input" placeholder="e.g. 32,500">
+                </div>
+                <div class="agero-field">
+                  <span class="agero-field__label">Active warranty?</span>
+                  <div class="agero-toggle" role="radiogroup" aria-label="Active warranty">
+                    <button type="button" class="agero-toggle__btn agero-toggle__btn--on" role="radio" aria-checked="true" data-toggle="warranty" data-value="yes">Yes</button>
+                    <button type="button" class="agero-toggle__btn" role="radio" aria-checked="false" data-toggle="warranty" data-value="no">No</button>
+                  </div>
+                </div>
+                <div class="agero-wizard__row">
+                  <div class="agero-field">
+                    <label for="ag-warranty-end" class="agero-field__label">Warranty expiration date</label>
+                    <input id="ag-warranty-end" type="text" class="agero-field__input" placeholder="MM / YYYY">
+                  </div>
+                  <span aria-hidden="true"></span>
+                </div>
+              </div>
+
+              <!-- ===== STEP 4: Ownership — Choose ===== -->
+              <div class="agero-wizard__panel" data-step="4" data-section="ownership" hidden>
+                <div class="agero-wizard__lead">
+                  <h3 class="agero-wizard__heading">How do you own this vehicle?</h3>
+                  <p class="agero-wizard__sub">Pick the option that best describes your situation. We will tailor the next step to it.</p>
+                </div>
+                <div class="agero-choices" role="radiogroup" aria-label="Ownership type">
+                  <button type="button" class="agero-choice agero-choice--selected" role="radio" aria-checked="true" data-ownership="purchased">
+                    <span class="agero-choice__icon" aria-hidden="true">$</span>
+                    <span class="agero-choice__copy">
+                      <span class="agero-choice__title">Purchased</span>
+                      <span class="agero-choice__sub">Paying off a loan or financing.</span>
+                    </span>
+                    <span class="agero-choice__radio" aria-hidden="true"></span>
+                  </button>
+                  <button type="button" class="agero-choice" role="radio" aria-checked="false" data-ownership="leased">
+                    <span class="agero-choice__icon" aria-hidden="true">L</span>
+                    <span class="agero-choice__copy">
+                      <span class="agero-choice__title">Leased</span>
+                      <span class="agero-choice__sub">In an active lease agreement.</span>
+                    </span>
+                    <span class="agero-choice__radio" aria-hidden="true"></span>
+                  </button>
+                  <button type="button" class="agero-choice" role="radio" aria-checked="false" data-ownership="owned">
+                    <span class="agero-choice__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
+                        <path d="M5 12 L10 17 L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </span>
+                    <span class="agero-choice__copy">
+                      <span class="agero-choice__title">Owned</span>
+                      <span class="agero-choice__sub">Fully owned, no payments.</span>
+                    </span>
+                    <span class="agero-choice__radio" aria-hidden="true"></span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- ===== STEP 5a: Ownership — Purchased ===== -->
+              <div class="agero-wizard__panel" data-step="5" data-variant="purchased" data-section="ownership" hidden>
+                <div class="agero-wizard__lead">
+                  <h3 class="agero-wizard__heading">Tell us about your loan</h3>
+                  <p class="agero-wizard__sub">These details stay private. They help us anticipate your needs.</p>
+                </div>
+                <p class="agero-section-rule"><span>Loan</span></p>
+                <div class="agero-wizard__row">
+                  <div class="agero-field">
+                    <label for="ag-loan-balance" class="agero-field__label">Loan balance</label>
+                    <span class="agero-field__pre"><span>$</span><input id="ag-loan-balance" type="text" class="agero-field__input agero-field__input--prefixed" placeholder="0.00"></span>
+                  </div>
+                  <div class="agero-field">
+                    <label for="ag-loan-monthly" class="agero-field__label">Monthly payment</label>
+                    <span class="agero-field__pre"><span>$</span><input id="ag-loan-monthly" type="text" class="agero-field__input agero-field__input--prefixed" placeholder="0.00"></span>
+                  </div>
+                </div>
+                <div class="agero-wizard__row">
+                  <div class="agero-field">
+                    <label for="ag-loan-rate" class="agero-field__label">Interest rate</label>
+                    <span class="agero-field__pre"><span>%</span><input id="ag-loan-rate" type="text" class="agero-field__input agero-field__input--prefixed" placeholder="0.0"></span>
+                  </div>
+                  <div class="agero-field">
+                    <label for="ag-loan-year" class="agero-field__label">Year of loan</label>
+                    <select id="ag-loan-year" class="agero-field__input agero-field__input--select">
+                      <option value="">Select year</option>
+                      <option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="agero-wizard__row">
+                  <div class="agero-field">
+                    <label for="ag-loan-left" class="agero-field__label">Years left</label>
+                    <input id="ag-loan-left" type="number" class="agero-field__input" placeholder="0">
+                  </div>
+                  <div class="agero-field">
+                    <label for="ag-loan-value" class="agero-field__label">Estimated car value</label>
+                    <span class="agero-field__pre"><span>$</span><input id="ag-loan-value" type="text" class="agero-field__input agero-field__input--prefixed" placeholder="0.00"></span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ===== STEP 5b: Ownership — Leased ===== -->
+              <div class="agero-wizard__panel" data-step="5" data-variant="leased" data-section="ownership" hidden>
+                <div class="agero-wizard__lead">
+                  <h3 class="agero-wizard__heading">Tell us about your lease</h3>
+                  <p class="agero-wizard__sub">A few quick details about your current lease.</p>
+                </div>
+                <p class="agero-section-rule"><span>Lease</span></p>
+                <div class="agero-wizard__row">
+                  <div class="agero-field">
+                    <label for="ag-lease-start" class="agero-field__label">Lease started</label>
+                    <input id="ag-lease-start" type="text" class="agero-field__input" placeholder="MM / YYYY">
+                  </div>
+                  <div class="agero-field">
+                    <label for="ag-lease-left" class="agero-field__label">Months left</label>
+                    <input id="ag-lease-left" type="number" class="agero-field__input" placeholder="0">
+                  </div>
+                </div>
+                <div class="agero-wizard__row">
+                  <div class="agero-field">
+                    <label for="ag-lease-monthly" class="agero-field__label">Monthly payment</label>
+                    <span class="agero-field__pre"><span>$</span><input id="ag-lease-monthly" type="text" class="agero-field__input agero-field__input--prefixed" placeholder="0.00"></span>
+                  </div>
+                  <div class="agero-field">
+                    <label for="ag-lease-after" class="agero-field__label">Plan after lease</label>
+                    <select id="ag-lease-after" class="agero-field__input agero-field__input--select">
+                      <option value="">Select plan</option>
+                      <option>Buy out</option><option>Return</option><option>Lease another</option><option>Undecided</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ===== STEP 5c: Ownership — Owned ===== -->
+              <div class="agero-wizard__panel" data-step="5" data-variant="owned" data-section="ownership" hidden>
+                <div class="agero-wizard__lead">
+                  <h3 class="agero-wizard__heading">Anything we should know?</h3>
+                  <p class="agero-wizard__sub">Flag any potential maintenance or repairs so we can help proactively.</p>
+                </div>
+                <p class="agero-section-rule"><span>Maintenance</span></p>
+                <span class="agero-field__label">Any potential maintenance or repairs?</span>
+                <div class="agero-checks">
+                  <label class="agero-check"><input type="checkbox" checked><span class="agero-check__box" aria-hidden="true"><svg viewBox="0 0 16 16" width="12" height="12" fill="none"><path d="M3 8 L7 12 L13 4" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Engine / Transmission</span></label>
+                  <label class="agero-check"><input type="checkbox"><span class="agero-check__box" aria-hidden="true"><svg viewBox="0 0 16 16" width="12" height="12" fill="none"><path d="M3 8 L7 12 L13 4" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Body / Cosmetic</span></label>
+                  <label class="agero-check"><input type="checkbox"><span class="agero-check__box" aria-hidden="true"><svg viewBox="0 0 16 16" width="12" height="12" fill="none"><path d="M3 8 L7 12 L13 4" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Brakes / Tires</span></label>
+                  <label class="agero-check"><input type="checkbox" checked><span class="agero-check__box" aria-hidden="true"><svg viewBox="0 0 16 16" width="12" height="12" fill="none"><path d="M3 8 L7 12 L13 4" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>AC / Heating</span></label>
+                  <label class="agero-check"><input type="checkbox"><span class="agero-check__box" aria-hidden="true"><svg viewBox="0 0 16 16" width="12" height="12" fill="none"><path d="M3 8 L7 12 L13 4" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Battery / Electrical</span></label>
+                  <label class="agero-check"><input type="checkbox"><span class="agero-check__box" aria-hidden="true"><svg viewBox="0 0 16 16" width="12" height="12" fill="none"><path d="M3 8 L7 12 L13 4" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Other</span></label>
+                </div>
+                <div class="agero-field">
+                  <label for="ag-repair-notes" class="agero-field__label">Repair notes &amp; estimated cost</label>
+                  <textarea id="ag-repair-notes" class="agero-field__input agero-field__input--textarea" rows="3" placeholder="Add details (optional)…"></textarea>
+                </div>
+                <div class="agero-wizard__row">
+                  <div class="agero-field">
+                    <label for="ag-owned-value" class="agero-field__label">Estimated car value</label>
+                    <span class="agero-field__pre"><span>$</span><input id="ag-owned-value" type="text" class="agero-field__input agero-field__input--prefixed" placeholder="0.00"></span>
+                  </div>
+                  <span aria-hidden="true"></span>
+                </div>
+              </div>
+
+              <!-- ===== STEP 6: Insurance — Company ===== -->
+              <div class="agero-wizard__panel" data-step="6" data-section="insurance" hidden>
+                <div class="agero-wizard__lead">
+                  <h3 class="agero-wizard__heading">Who are you insured with?</h3>
+                  <p class="agero-wizard__sub">Pick your provider, or add another if it is not listed.</p>
+                </div>
+                <div class="agero-providers" role="radiogroup" aria-label="Insurance provider">
+                  <button type="button" class="agero-provider" role="radio" aria-checked="false" data-provider="geico">
+                    <span class="agero-provider__name">GEICO</span>
+                  </button>
+                  <button type="button" class="agero-provider agero-provider--selected" role="radio" aria-checked="true" data-provider="statefarm">
+                    <span class="agero-provider__name">State Farm</span>
+                  </button>
+                  <button type="button" class="agero-provider" role="radio" aria-checked="false" data-provider="progressive">
+                    <span class="agero-provider__name">Progressive</span>
+                  </button>
+                  <button type="button" class="agero-provider" role="radio" aria-checked="false" data-provider="allstate">
+                    <span class="agero-provider__name">Allstate</span>
+                  </button>
+                  <button type="button" class="agero-provider" role="radio" aria-checked="false" data-provider="usaa">
+                    <span class="agero-provider__name">USAA</span>
+                  </button>
+                  <button type="button" class="agero-provider agero-provider--other" role="radio" aria-checked="false" data-provider="other">
+                    <span class="agero-provider__plus" aria-hidden="true">+</span>
+                    <span class="agero-provider__name">Other</span>
+                  </button>
+                </div>
+                <div class="agero-field" data-show-when-other hidden>
+                  <label for="ag-other-provider" class="agero-field__label">Provider name</label>
+                  <input id="ag-other-provider" type="text" class="agero-field__input" placeholder="Enter your insurance provider">
+                </div>
+              </div>
+
+              <!-- ===== STEP 7: Insurance — Dates ===== -->
+              <div class="agero-wizard__panel" data-step="7" data-section="insurance" hidden>
+                <div class="agero-wizard__lead">
+                  <h3 class="agero-wizard__heading">When does your coverage run?</h3>
+                  <p class="agero-wizard__sub">We just need the start and renewal dates of your current policy.</p>
+                </div>
+                <div class="agero-wizard__row">
+                  <div class="agero-field">
+                    <label for="ag-cov-start" class="agero-field__label">Coverage start</label>
+                    <input id="ag-cov-start" type="text" class="agero-field__input" placeholder="MM / YYYY">
+                  </div>
+                  <div class="agero-field">
+                    <label for="ag-cov-end" class="agero-field__label">Coverage end / renewal</label>
+                    <input id="ag-cov-end" type="text" class="agero-field__input" placeholder="MM / YYYY">
+                  </div>
+                </div>
+              </div>
+
+              <!-- ===== STEP 8: Insurance — Payment ===== -->
+              <div class="agero-wizard__panel" data-step="8" data-section="insurance" hidden>
+                <div class="agero-wizard__lead">
+                  <h3 class="agero-wizard__heading">How much do you pay?</h3>
+                  <p class="agero-wizard__sub">Your premium amount stays private. It helps us flag potential savings for you.</p>
+                </div>
+                <div class="agero-field">
+                  <span class="agero-field__label">Pay frequency</span>
+                  <div class="agero-toggle" role="radiogroup" aria-label="Pay frequency">
+                    <button type="button" class="agero-toggle__btn agero-toggle__btn--on" role="radio" aria-checked="true" data-toggle="freq" data-value="monthly">Monthly</button>
+                    <button type="button" class="agero-toggle__btn" role="radio" aria-checked="false" data-toggle="freq" data-value="yearly">Yearly</button>
+                  </div>
+                </div>
+                <div class="agero-wizard__row">
+                  <div class="agero-field">
+                    <label for="ag-premium" class="agero-field__label">Premium amount</label>
+                    <span class="agero-field__pre"><span>$</span><input id="ag-premium" type="text" class="agero-field__input agero-field__input--prefixed" placeholder="0.00"></span>
+                  </div>
+                  <span aria-hidden="true"></span>
+                </div>
+              </div>
+
+              <!-- ===== STEP 9: Drivers — Primary ===== -->
+              <div class="agero-wizard__panel" data-step="9" data-section="drivers" hidden>
+                <div class="agero-wizard__lead">
+                  <h3 class="agero-wizard__heading">Who is the primary driver?</h3>
+                  <p class="agero-wizard__sub">Pre-filled from your account. Edit if someone else drives this vehicle most.</p>
+                </div>
+                <div class="agero-wizard__row">
+                  <div class="agero-field">
+                    <label for="ag-driver-first" class="agero-field__label">First name</label>
+                    <input id="ag-driver-first" type="text" class="agero-field__input" value="James">
+                  </div>
+                  <div class="agero-field">
+                    <label for="ag-driver-last" class="agero-field__label">Last name</label>
+                    <input id="ag-driver-last" type="text" class="agero-field__input" value="Jones">
+                  </div>
+                </div>
+              </div>
+
+              <!-- ===== STEP 10: Drivers — Additional ===== -->
+              <div class="agero-wizard__panel" data-step="10" data-section="drivers" hidden>
+                <div class="agero-wizard__lead">
+                  <h3 class="agero-wizard__heading">Anyone else drive this vehicle?</h3>
+                  <p class="agero-wizard__sub">Add family members or co-drivers covered under this policy. Optional.</p>
+                </div>
+                <ul class="agero-drivers" role="list">
+                  <li class="agero-driver">
+                    <span class="agero-driver__avatar agero-driver__avatar--primary" aria-hidden="true">JJ</span>
+                    <span class="agero-driver__copy">
+                      <span class="agero-driver__name">James Jones</span>
+                      <span class="agero-driver__role agero-driver__role--primary">Primary driver</span>
+                    </span>
+                    <button type="button" class="agero-driver__edit">Edit</button>
+                  </li>
+                  <li class="agero-driver">
+                    <span class="agero-driver__avatar" aria-hidden="true">MJ</span>
+                    <span class="agero-driver__copy">
+                      <span class="agero-driver__name">Mary Jones</span>
+                      <span class="agero-driver__role">Spouse</span>
+                    </span>
+                    <button type="button" class="agero-driver__edit">Edit</button>
+                    <button type="button" class="agero-driver__remove" aria-label="Remove driver">
+                      <svg viewBox="0 0 16 16" width="12" height="12" fill="none">
+                        <path d="M3 3 L13 13 M13 3 L3 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                      </svg>
+                    </button>
+                  </li>
+                </ul>
+                <button type="button" class="agero-driver-add">
+                  <span aria-hidden="true">+</span>
+                  Add another driver
+                </button>
+              </div>
+
+              <!-- ===== STEP 11: Review ===== -->
+              <div class="agero-wizard__panel" data-step="11" data-section="review" hidden>
+                <div class="agero-wizard__lead">
+                  <h3 class="agero-wizard__heading">Almost done — review your info</h3>
+                  <p class="agero-wizard__sub">Check everything looks right. You can edit any section before submitting.</p>
+                </div>
+                <ul class="agero-summary" role="list">
+                  <li class="agero-summary__row">
+                    <span class="agero-summary__check" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                        <path d="M7 12 L11 16 L17 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </span>
+                    <span class="agero-summary__copy">
+                      <span class="agero-summary__title">Vehicle</span>
+                      <span class="agero-summary__line">2021 Toyota Camry &middot; MD plate ABC-1234 &middot; Pearl White &middot; 32,500 mi &middot; Warranty until 06/2027</span>
+                    </span>
+                    <button type="button" class="agero-summary__edit" data-jump="1">Edit</button>
+                  </li>
+                  <li class="agero-summary__row">
+                    <span class="agero-summary__check" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                        <path d="M7 12 L11 16 L17 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </span>
+                    <span class="agero-summary__copy">
+                      <span class="agero-summary__title">Ownership</span>
+                      <span class="agero-summary__line">Purchased &middot; $14,200 balance &middot; $385/mo &middot; 4.5% APR &middot; 3 yrs left &middot; ~$22,000 value</span>
+                    </span>
+                    <button type="button" class="agero-summary__edit" data-jump="4">Edit</button>
+                  </li>
+                  <li class="agero-summary__row">
+                    <span class="agero-summary__check" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                        <path d="M7 12 L11 16 L17 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </span>
+                    <span class="agero-summary__copy">
+                      <span class="agero-summary__title">Insurance</span>
+                      <span class="agero-summary__line">State Farm &middot; Coverage 03/2025 → 03/2026 &middot; $145/mo</span>
+                    </span>
+                    <button type="button" class="agero-summary__edit" data-jump="6">Edit</button>
+                  </li>
+                  <li class="agero-summary__row">
+                    <span class="agero-summary__check" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                        <path d="M7 12 L11 16 L17 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </span>
+                    <span class="agero-summary__copy">
+                      <span class="agero-summary__title">Drivers</span>
+                      <span class="agero-summary__line">James Jones (Primary) &middot; Mary Jones (Spouse)</span>
+                    </span>
+                    <button type="button" class="agero-summary__edit" data-jump="9">Edit</button>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- ===== STEP 12: Success ===== -->
+              <div class="agero-wizard__panel agero-wizard__panel--success" data-step="12" data-section="success" hidden>
+                <span class="agero-success__icon" aria-hidden="true">
+                  <svg viewBox="0 0 60 60" width="60" height="60" fill="none">
+                    <circle cx="30" cy="30" r="28" stroke="currentColor" stroke-width="2.5"/>
+                    <path d="M18 30 L26 38 L42 22" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <h3 class="agero-success__title">You&rsquo;re all set, James.</h3>
+                <p class="agero-success__body">Your Agero roadside assistance is now active. Save the support number — we are with you 24/7.</p>
+                <div class="agero-success__card">
+                  <p class="agero-success__caption">Need roadside assistance?</p>
+                  <p class="agero-success__phone">Call <span>1-800-123-4567</span></p>
+                  <p class="agero-success__caption">Available 24 / 7 &middot; Average dispatch under 35 min</p>
+                </div>
+              </div>
+            </div>
+
+            <footer class="agero-wizard__foot">
+              <button type="button" class="agero-wizard__back" data-wizard-back disabled>Back</button>
+              <p class="agero-wizard__secured">
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true">
+                  <path d="M8 1 L14 4 V8 C14 11 11.5 14 8 15 C4.5 14 2 11 2 8 V4 Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                  <path d="M5.5 8 L7.2 9.5 L10.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Your information is secured
+              </p>
+              <button type="button" class="agero-wizard__continue" data-wizard-continue>Continue</button>
+            </footer>
+          </section>
+
+          <!-- RIGHT: Info cards -->
+          <aside class="agero-side" aria-label="Quick info">
+            <article class="agero-card agero-card--call">
+              <h3 class="agero-card__title">Need Roadside Assistance Now?</h3>
+              <p class="agero-card__body">Save this information in your phone or print it for your glovebox so you are always prepared.</p>
+              <a href="tel:18001234567" class="agero-card__phone">
+                Call <span>1-800-123-4567</span>
+              </a>
+            </article>
+
+            <article class="agero-card agero-card--benefits">
+              <h3 class="agero-card__title">Agero plan at no cost benefits:</h3>
+              <p class="agero-card__body">Hit the road with confidence. As a Veteran Strong member, you are now backed by Agero, the industry leader in driver safety and roadside support.</p>
+              <ul class="agero-benefits" role="list">
+                <li class="agero-benefit">
+                  <span class="agero-benefit__icon" aria-hidden="true">
+                    <svg viewBox="0 0 56 40" width="56" height="40" fill="none">
+                      <path d="M2 28 H30 L34 22 L46 22 L50 28 H54" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                      <rect x="6" y="14" width="20" height="14" stroke="currentColor" stroke-width="2"/>
+                      <circle cx="14" cy="32" r="4" stroke="currentColor" stroke-width="2" fill="white"/>
+                      <circle cx="42" cy="32" r="4" stroke="currentColor" stroke-width="2" fill="white"/>
+                      <path d="M30 18 L34 22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                  </span>
+                  <span class="agero-benefit__label">Towing up to 10 miles</span>
+                </li>
+                <li class="agero-benefit">
+                  <span class="agero-benefit__icon" aria-hidden="true">
+                    <svg viewBox="0 0 40 48" width="40" height="48" fill="none">
+                      <rect x="6" y="22" width="28" height="22" rx="3" stroke="currentColor" stroke-width="2"/>
+                      <path d="M12 22 V14 C12 9 15 6 20 6 C25 6 28 9 28 14 V22" stroke="currentColor" stroke-width="2"/>
+                      <circle cx="20" cy="32" r="3" fill="currentColor"/>
+                      <path d="M20 35 V39" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                  </span>
+                  <span class="agero-benefit__label">Lock out service</span>
+                </li>
+                <li class="agero-benefit">
+                  <span class="agero-benefit__icon" aria-hidden="true">
+                    <svg viewBox="0 0 40 48" width="40" height="48" fill="none">
+                      <rect x="6" y="10" width="20" height="32" rx="2" stroke="currentColor" stroke-width="2"/>
+                      <path d="M6 18 H26" stroke="currentColor" stroke-width="2"/>
+                      <path d="M26 22 L30 22 C32 22 34 24 34 26 V36 C34 37 33 38 32 38 C31 38 30 37 30 36 V30" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                      <path d="M30 16 L33 12 L36 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                  <span class="agero-benefit__label">Gas if you run out on the road</span>
+                </li>
+                <li class="agero-benefit">
+                  <span class="agero-benefit__icon" aria-hidden="true">
+                    <svg viewBox="0 0 56 48" width="56" height="48" fill="none">
+                      <path d="M14 8 L20 24 H14 L20 40" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                      <path d="M42 8 L36 24 H42 L36 40" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                  <span class="agero-benefit__label">Free jump start if battery is dead</span>
+                </li>
+                <li class="agero-benefit">
+                  <span class="agero-benefit__icon" aria-hidden="true">
+                    <svg viewBox="0 0 48 48" width="48" height="48" fill="none">
+                      <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.4"/>
+                      <circle cx="24" cy="24" r="6" stroke="currentColor" stroke-width="2.4"/>
+                      <path d="M24 6 V12 M24 36 V42 M6 24 H12 M36 24 H42" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+                    </svg>
+                  </span>
+                  <span class="agero-benefit__label">Tire change service</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="agero-card agero-card--cs">
+              <div class="agero-card__cs-copy">
+                <h3 class="agero-card__title">Veteran Strong customer service</h3>
+                <p class="agero-card__body">Our dedicated support team is ready to provide personalized assistance.</p>
+                <a href="tel:1800XXXXXXX" class="agero-card__phone agero-card__phone--md">
+                  Call <span>1-800-XXX-XXXX</span>
+                </a>
+              </div>
+              <img class="agero-card__cs-photo" src="assets/img/agero/customer-service-person.png" alt="" aria-hidden="true">
+            </article>
+          </aside>
+        </div>
+
+        <!-- FAQ -->
+        <section class="agero-faq" aria-labelledby="agero-faq-title">
+          <div class="agero-faq__copy">
+            <p class="agero-faq__eyebrow">FAQs</p>
+            <h2 id="agero-faq-title" class="agero-faq__title">Have Questions?</h2>
+            <p class="agero-faq__body">Navigating your benefits should be the easiest part of your day. Browse our frequently asked questions to learn more, or reach out to our dedicated support team for personalized assistance.</p>
+            <a href="contact.html" class="agero-btn agero-btn--primary">
+              Get in touch
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+                <path d="M4 12 H20 M14 6 L20 12 L14 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+          <ul class="agero-faq__list" role="list">
+            <li>
+              <button class="agero-faq__item" type="button" aria-expanded="false" aria-controls="ag-faq-1">
+                <span class="agero-faq__q">Is there a membership fee?</span>
+                <span class="agero-faq__icon" aria-hidden="true">
+                  <img class="agero-faq__icon-plus" src="assets/img/home/faq-plus-circle.svg" alt="">
+                  <img class="agero-faq__icon-x" src="assets/img/home/faq-close-circle.svg" alt="">
+                </span>
+              </button>
+              <div id="ag-faq-1" class="agero-faq__a" hidden>
+                <p>No. Veteran Strong is delivered at no cost to qualifying Veterans. Roadside assistance, credit monitoring, tax preparation, and other benefits are all part of your free membership.</p>
+              </div>
+            </li>
+            <li>
+              <button class="agero-faq__item" type="button" aria-expanded="false" aria-controls="ag-faq-2">
+                <span class="agero-faq__q">Can my family use my benefits?</span>
+                <span class="agero-faq__icon" aria-hidden="true">
+                  <img class="agero-faq__icon-plus" src="assets/img/home/faq-plus-circle.svg" alt="">
+                  <img class="agero-faq__icon-x" src="assets/img/home/faq-close-circle.svg" alt="">
+                </span>
+              </button>
+              <div id="ag-faq-2" class="agero-faq__a" hidden>
+                <p>Roadside assistance covers any registered vehicle on your policy and any driver in your household. Spouses and dependents can call for service directly using your member number.</p>
+              </div>
+            </li>
+            <li>
+              <button class="agero-faq__item" type="button" aria-expanded="false" aria-controls="ag-faq-3">
+                <span class="agero-faq__q">Do the benefits change over time?</span>
+                <span class="agero-faq__icon" aria-hidden="true">
+                  <img class="agero-faq__icon-plus" src="assets/img/home/faq-plus-circle.svg" alt="">
+                  <img class="agero-faq__icon-x" src="assets/img/home/faq-close-circle.svg" alt="">
+                </span>
+              </button>
+              <div id="ag-faq-3" class="agero-faq__a" hidden>
+                <p>Yes. We&rsquo;re constantly adding new partners and improving existing benefits. Members are notified directly when something new is unlocked.</p>
+              </div>
+            </li>
+            <li>
+              <button class="agero-faq__item" type="button" aria-expanded="false" aria-controls="ag-faq-4">
+                <span class="agero-faq__q">Can I cancel my membership at any time?</span>
+                <span class="agero-faq__icon" aria-hidden="true">
+                  <img class="agero-faq__icon-plus" src="assets/img/home/faq-plus-circle.svg" alt="">
+                  <img class="agero-faq__icon-x" src="assets/img/home/faq-close-circle.svg" alt="">
+                </span>
+              </button>
+              <div id="ag-faq-4" class="agero-faq__a" hidden>
+                <p>Of course. Cancel any time from your account settings &mdash; no calls, no scripts. We&rsquo;ll remove your data on request.</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+      </div>
+    </main>
+
+    <footer data-portal-footer></footer>
+
+    <script src="assets/js/portal-chrome.js"></script>
+    <script>
+      (() => {
+        const tabs = document.querySelectorAll('[data-tab]');
+        const panels = document.querySelectorAll('[data-step]');
+        const back = document.querySelector('[data-wizard-back]');
+        const next = document.querySelector('[data-wizard-continue]');
+        const stepLabel = document.querySelector('[data-step-label]');
+
+        const SECTION_LABEL = { vehicle: 'Vehicle', ownership: 'Ownership', insurance: 'Insurance', drivers: 'Drivers', review: 'Review' };
+        const SECTION_FOR_STEP = { 1: 'vehicle', 2: 'vehicle', 3: 'vehicle', 4: 'ownership', 5: 'ownership', 6: 'insurance', 7: 'insurance', 8: 'insurance', 9: 'drivers', 10: 'drivers', 11: 'review' };
+        const SECTION_DONE_AT = { vehicle: 4, ownership: 6, insurance: 9, drivers: 11 };
+
+        const state = {
+          step: 1,                  // 1..12 (12 = success)
+          ownership: 'purchased',   // purchased | leased | owned
+          provider: 'statefarm',    // selected provider; 'other' shows the extra field
+        };
+
+        function showPanel() {
+          panels.forEach((p) => {
+            const matchesStep = Number(p.dataset.step) === state.step;
+            if (state.step === 5) {
+              p.hidden = !(matchesStep && p.dataset.variant === state.ownership);
+            } else {
+              p.hidden = !matchesStep;
+            }
+          });
+        }
+
+        function paintTabs() {
+          const isSuccess = state.step === 12;
+          tabs.forEach((t) => {
+            const section = t.dataset.tab;
+            const activeSection = isSuccess ? null : SECTION_FOR_STEP[state.step];
+            t.classList.toggle('agero-wizard__tab--active', section === activeSection);
+            const doneAt = SECTION_DONE_AT[section];
+            t.classList.toggle('agero-wizard__tab--done', isSuccess || (state.step >= doneAt));
+          });
+        }
+
+        function paintFooter() {
+          const isReview = state.step === 11;
+          const isSuccess = state.step === 12;
+
+          if (isSuccess) {
+            stepLabel.innerHTML = '<span class="agero-wizard__success-eyebrow"><svg viewBox="0 0 24 24" width="16" height="16" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><path d="M7 12 L11 16 L17 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Coverage activated</span>';
+          } else {
+            const section = SECTION_FOR_STEP[state.step];
+            stepLabel.innerHTML = `Step ${state.step} of 11 &middot; ${SECTION_LABEL[section]}`;
+          }
+
+          back.disabled = state.step === 1 || isSuccess;
+          if (isSuccess) {
+            next.textContent = 'Finish';
+          } else if (isReview) {
+            next.textContent = 'Activate coverage';
+          } else {
+            next.textContent = 'Continue';
+          }
+        }
+
+        function paint() {
+          showPanel();
+          paintTabs();
+          paintFooter();
+        }
+
+        function goToStep(step) {
+          state.step = Math.max(1, Math.min(12, step));
+          paint();
+        }
+
+        // Tab click → jump to first step of that section
+        const FIRST_STEP_FOR_SECTION = { vehicle: 1, ownership: 4, insurance: 6, drivers: 9 };
+        tabs.forEach((t) => {
+          t.addEventListener('click', () => {
+            const target = FIRST_STEP_FOR_SECTION[t.dataset.tab];
+            if (target) goToStep(target);
+          });
+        });
+
+        back.addEventListener('click', () => {
+          if (state.step > 1) goToStep(state.step - 1);
+        });
+
+        next.addEventListener('click', () => {
+          if (state.step === 12) {
+            // Finish — for v1, route back to portal-scheduled
+            window.location.href = 'portal-scheduled.html';
+            return;
+          }
+          if (state.step < 12) goToStep(state.step + 1);
+        });
+
+        // Ownership choice cards (step 4) — track selection for branching
+        document.querySelectorAll('[data-ownership]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.ownership = btn.dataset.ownership;
+            document.querySelectorAll('[data-ownership]').forEach((b) => {
+              const isSel = b === btn;
+              b.classList.toggle('agero-choice--selected', isSel);
+              b.setAttribute('aria-checked', String(isSel));
+            });
+          });
+        });
+
+        // Insurance provider tiles (step 6)
+        document.querySelectorAll('[data-provider]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.provider = btn.dataset.provider;
+            document.querySelectorAll('[data-provider]').forEach((b) => {
+              const isSel = b === btn;
+              b.classList.toggle('agero-provider--selected', isSel);
+              b.setAttribute('aria-checked', String(isSel));
+            });
+            const otherInput = document.querySelector('[data-show-when-other]');
+            if (otherInput) otherInput.hidden = state.provider !== 'other';
+          });
+        });
+
+        // Yes/No, Monthly/Yearly toggles
+        document.querySelectorAll('[data-toggle]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const group = btn.dataset.toggle;
+            document.querySelectorAll(`[data-toggle="${group}"]`).forEach((b) => {
+              const isOn = b === btn;
+              b.classList.toggle('agero-toggle__btn--on', isOn);
+              b.setAttribute('aria-checked', String(isOn));
+            });
+          });
+        });
+
+        // Review "Edit" buttons jump to specific step
+        document.querySelectorAll('[data-jump]').forEach((btn) => {
+          btn.addEventListener('click', () => goToStep(Number(btn.dataset.jump)));
+        });
+
+        // Initial paint
+        paint();
+
+        // FAQ accordion (single-open)
+        const items = document.querySelectorAll('.agero-faq__item');
+        items.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const expanded = btn.getAttribute('aria-expanded') === 'true';
+            items.forEach((other) => {
+              other.setAttribute('aria-expanded', 'false');
+              const a = document.getElementById(other.getAttribute('aria-controls'));
+              if (a) a.hidden = true;
+            });
+            if (!expanded) {
+              btn.setAttribute('aria-expanded', 'true');
+              const a = document.getElementById(btn.getAttribute('aria-controls'));
+              if (a) a.hidden = false;
+            }
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>

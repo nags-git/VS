@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Credit report — Veteran Strong</title>
+    <meta name="description" content="A member-friendly summary of your Equifax credit report." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="assets/css/pages.css" />
+  </head>
+  <body class="portal-body--credit">
+    <a href="#main" class="vs-skip">Skip to content</a>
+
+    <div class="vs-page">
+      <header data-portal-nav data-current="credit"></header>
+      <nav data-portal-subnav data-current="report"></nav>
+
+      <main id="main" class="vs-main vs-container">
+        <section class="vs-section vs-text-center" aria-labelledby="report-title">
+          <p class="vs-eyebrow">Credit report</p>
+          <h1 id="report-title" class="vs-h1 vs-mt-3">A simple report summary.</h1>
+          <p class="vs-lead vs-mt-3 vs-measure-narrow vs-mx-auto">A member-friendly view with the full report available behind a single click.</p>
+        </section>
+
+        <section class="vs-section" aria-label="Report summary">
+          <article class="vs-card vs-card--lg">
+            <div class="report-summary">
+              <div>
+                <h2 class="report-summary__title">Equifax credit report summary</h2>
+                <p class="report-summary__sub">Sections are summarized for navigation. Full report viewing preserves report integrity.</p>
+              </div>
+              <div class="report-actions">
+                <a class="vs-btn vs-btn--outline" href="#">View full report</a>
+                <a class="vs-btn" href="#">Download PDF</a>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="vs-section vs-section--sticky" aria-label="At a glance">
+          <div class="dash-stats dash-stats--5col">
+            <a class="vs-stat vs-stat--link" href="#accounts">
+              <div>
+                <p class="vs-stat__label">Accounts</p>
+                <p class="vs-stat__value">18</p>
+                <p class="vs-stat__sub">Open and closed tradelines</p>
+              </div>
+              <span class="vs-stat__glyph" aria-hidden="true">A</span>
+              <span class="vs-stat__hint">View details<span class="vs-stat__arrow" aria-hidden="true">&rarr;</span></span>
+            </a>
+            <a class="vs-stat vs-stat--link" href="#inquiries">
+              <div>
+                <p class="vs-stat__label">Inquiries</p>
+                <p class="vs-stat__value">4</p>
+                <p class="vs-stat__sub">Hard and soft inquiries</p>
+              </div>
+              <span class="vs-stat__glyph" aria-hidden="true">I</span>
+              <span class="vs-stat__hint">View details<span class="vs-stat__arrow" aria-hidden="true">&rarr;</span></span>
+            </a>
+            <a class="vs-stat vs-stat--link" href="#personal-info">
+              <div>
+                <p class="vs-stat__label">Personal info</p>
+                <p class="vs-stat__value">6</p>
+                <p class="vs-stat__sub">Names and addresses</p>
+              </div>
+              <span class="vs-stat__glyph" aria-hidden="true">P</span>
+              <span class="vs-stat__hint">View details<span class="vs-stat__arrow" aria-hidden="true">&rarr;</span></span>
+            </a>
+            <a class="vs-stat vs-stat--link" href="#public-records">
+              <div>
+                <p class="vs-stat__label">Public records</p>
+                <p class="vs-stat__value">0</p>
+                <p class="vs-stat__sub">Bankruptcy events</p>
+              </div>
+              <span class="vs-stat__glyph" aria-hidden="true">P</span>
+              <span class="vs-stat__hint">View details<span class="vs-stat__arrow" aria-hidden="true">&rarr;</span></span>
+            </a>
+            <a class="vs-stat vs-stat--link" href="#collections">
+              <div>
+                <p class="vs-stat__label">Collections</p>
+                <p class="vs-stat__value">0</p>
+                <p class="vs-stat__sub">Collection accounts</p>
+              </div>
+              <span class="vs-stat__glyph" aria-hidden="true">C</span>
+              <span class="vs-stat__hint">View details<span class="vs-stat__arrow" aria-hidden="true">&rarr;</span></span>
+            </a>
+          </div>
+        </section>
+
+        <section class="vs-section" aria-label="Accounts">
+          <article class="vs-card vs-card--lg vs-anchor-target" id="accounts" tabindex="-1">
+            <div class="report-summary">
+              <div>
+                <h2 class="report-summary__title">Accounts</h2>
+                <p class="report-summary__sub">Each row is a credit account on file. Sensitive identifiers are masked.</p>
+              </div>
+              <a class="vs-btn vs-btn--ghost" href="#">Search accounts</a>
+            </div>
+
+            <div class="vs-mt-6">
+              <table class="vs-table vs-table--expandable" id="tradelines">
+                <thead>
+                  <tr>
+                    <th scope="col">Account</th>
+                    <th scope="col">Type</th>
+                    <th scope="col">Balance</th>
+                    <th scope="col">Utilization</th>
+                    <th scope="col">Status</th>
+                    <th scope="col" class="vs-table__chev-col"><span class="vs-visually-hidden">Toggle details</span></th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+            <p class="report-detail__note vs-mt-6" id="historical-accounts-note"></p>
+            <p class="vs-caption vs-mt-3">All values are sample data. Sensitive identifiers are masked.</p>
+          </article>
+        </section>
+
+        <section class="vs-section" aria-label="Inquiries">
+          <article class="vs-card vs-card--lg vs-anchor-target" id="inquiries" tabindex="-1">
+            <div class="report-summary">
+              <div>
+                <h2 class="report-summary__title">Inquiries</h2>
+                <p class="report-summary__sub">Companies that requested a copy of your credit file. Hard inquiries can affect your score for up to 24 months; soft inquiries do not.</p>
+              </div>
+            </div>
+            <div class="vs-mt-6">
+              <table class="vs-table" id="inquiries-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Creditor</th>
+                    <th scope="col">Type</th>
+                    <th scope="col">Date</th>
+                    <th scope="col">Purpose</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+
+        <section class="vs-section" aria-label="Personal info">
+          <article class="vs-card vs-card--lg vs-anchor-target" id="personal-info" tabindex="-1">
+            <div class="report-summary">
+              <div>
+                <h2 class="report-summary__title">Personal info</h2>
+                <p class="report-summary__sub">Names, addresses, employers, and phone numbers reported on your credit file. If anything looks wrong, you can dispute it through the full report.</p>
+              </div>
+            </div>
+            <div class="report-detail__grid vs-mt-6" id="personal-info-grid"></div>
+          </article>
+        </section>
+
+        <section class="vs-section" aria-label="Public records">
+          <article class="vs-card vs-card--lg vs-anchor-target" id="public-records" tabindex="-1">
+            <div class="report-summary">
+              <div>
+                <h2 class="report-summary__title">Public records</h2>
+                <p class="report-summary__sub">Bankruptcies, tax liens, and civil judgments that appear on your credit file.</p>
+              </div>
+            </div>
+            <div class="vs-mt-6" id="public-records-body"></div>
+          </article>
+        </section>
+
+        <section class="vs-section" aria-label="Collections">
+          <article class="vs-card vs-card--lg vs-anchor-target" id="collections" tabindex="-1">
+            <div class="report-summary">
+              <div>
+                <h2 class="report-summary__title">Collections</h2>
+                <p class="report-summary__sub">Accounts that have been sent to a collections agency.</p>
+              </div>
+            </div>
+            <div class="vs-mt-6" id="collections-body"></div>
+          </article>
+        </section>
+      </main>
+
+      <footer data-portal-footer></footer>
+    </div>
+
+    <script src="assets/js/portal-chrome.js"></script>
+
+    <script type="module">
+      import { loadData, fmt } from "./assets/js/data.js";
+      import { markActiveNav } from "./assets/js/nav.js";
+
+      markActiveNav("report");
+      const data = await loadData();
+      const report = data.report;
+
+      // Tradelines (Accounts) — each tradeline emits a toggle row + an expand row.
+      const tbody = document.querySelector("#tradelines tbody");
+      const aprFmt = (n) => n == null ? "—" : new Intl.NumberFormat("en-US", { style: "percent", minimumFractionDigits: 1, maximumFractionDigits: 2 }).format(n);
+      const statusExplainer = (s) => ({
+        "Pays as agreed": "Reported on time every month.",
+        "Current": "Account is in good standing with no missed payments.",
+      })[s] || "";
+      const holderLabel = (k) => ({
+        individual: "Individual",
+        joint: "Joint with spouse",
+        authorized: "Authorized user",
+      })[k] || "—";
+      const codeLabel = (c) => ({
+        ok: "Paid as agreed",
+        late30: "30 days late",
+        late60: "60 days late",
+        late90: "90+ days late",
+        co: "Charge-off",
+        col: "In collection",
+        unreported: "No data reported",
+      })[c] || "No data reported";
+      const monthLabel = (iso) => {
+        const d = new Date(iso + "-01T00:00:00");
+        return d.toLocaleDateString("en-US", { month: "short", year: "numeric" });
+      };
+      const formatRemainingTerm = (months) => {
+        if (months == null) return "—";
+        const y = Math.floor(months / 12);
+        const m = months % 12;
+        if (y === 0) return `${m} months left`;
+        if (m === 0) return `${y} ${y === 1 ? "year" : "years"} left`;
+        return `${y} ${y === 1 ? "year" : "years"} ${m} months left`;
+      };
+
+      tbody.innerHTML = report.tradelines.map((t) => {
+        const statusClass = t.status === "Pays as agreed" || t.status === "Current" ? "vs-chip vs-chip--strong" : "vs-chip vs-chip--watch";
+        const expandId = `tl-${t.mask}`;
+        const isRevolving = t.type === "Revolving";
+        const isInstallment = t.type === "Installment" || t.type === "Mortgage";
+
+        const detailRows = [
+          isRevolving ? { label: "Credit limit", value: fmt.money(t.limit) } : null,
+          isRevolving ? { label: "Utilization", value: t.utilization == null ? "—" : fmt.percent(t.utilization) } : null,
+          isRevolving ? { label: "High balance", value: fmt.money(t.highBalance) } : null,
+          isInstallment ? { label: "Original loan amount", value: fmt.money(t.originalAmount) } : null,
+          { label: "APR", value: aprFmt(t.apr) },
+          { label: "Minimum payment", value: fmt.money(t.minPayment) },
+          { label: "Past due", value: fmt.money(t.pastDue || 0) },
+          { label: "Account opened", value: fmt.dateLong(t.opened) },
+          { label: "Last reported", value: fmt.dateLong(t.lastReported) },
+          { label: "Account type", value: t.type },
+          { label: "Account holder", value: holderLabel(t.holderType) },
+          { label: "Status detail", value: `${t.status}. ${statusExplainer(t.status)}`.trim() },
+        ].filter(Boolean);
+
+        const detailGrid = detailRows.map((r) => `
+          <div class="vs-account-detail__item">
+            <p class="vs-account-detail__label">${r.label}</p>
+            <p class="vs-account-detail__value">${r.value}</p>
+          </div>
+        `).join("");
+
+        // 24-month payment history grid
+        const history = (t.paymentHistory || []).slice(-24);
+        const historyCells = history.map((h) => {
+          const code = h.code || "unreported";
+          return `<li class="vs-payment-grid__cell vs-payment-grid__cell--${code}" aria-label="${monthLabel(h.month)}: ${codeLabel(code)}"><span class="vs-visually-hidden">${monthLabel(h.month)}: ${codeLabel(code)}</span></li>`;
+        }).join("");
+        const historyLabels = history.map((h, idx) => {
+          const show = idx % 6 === 0 || idx === history.length - 1;
+          const d = new Date(h.month + "-01T00:00:00");
+          const short = d.toLocaleDateString("en-US", { month: "short", year: "2-digit" });
+          return `<span class="vs-payment-grid__month${show ? "" : " vs-payment-grid__month--hidden"}" aria-hidden="true">${short}</span>`;
+        }).join("");
+        const firstMonth = history[0] ? monthLabel(history[0].month) : "";
+        const lastMonth = history[history.length - 1] ? monthLabel(history[history.length - 1].month) : "";
+        const historyBlock = history.length > 0 ? `
+          <div class="vs-account-detail__history">
+            <p class="vs-eyebrow">Payment history (last 24 months)</p>
+            <ol class="vs-payment-grid" aria-label="24 months of payment history for ${t.creditor} *${t.mask}">${historyCells}</ol>
+            <div class="vs-payment-grid__months" aria-hidden="true">${historyLabels}</div>
+            <p class="vs-payment-grid__range" aria-hidden="true">${firstMonth} — ${lastMonth}</p>
+            <ul class="vs-payment-grid__legend" aria-hidden="true">
+              <li><span class="vs-payment-grid__swatch vs-payment-grid__cell--ok"></span>Paid as agreed</li>
+              <li><span class="vs-payment-grid__swatch vs-payment-grid__cell--late30"></span>30 days late</li>
+              <li><span class="vs-payment-grid__swatch vs-payment-grid__cell--late90"></span>60+ days late</li>
+              <li><span class="vs-payment-grid__swatch vs-payment-grid__cell--unreported"></span>No data</li>
+            </ul>
+          </div>
+        ` : "";
+
+        // Pay-off progress (installment + mortgage)
+        let progressBlock = "";
+        if (isInstallment && t.originalAmount) {
+          const paid = Math.max(0, t.originalAmount - t.balance);
+          const pct = Math.min(100, Math.round((paid / t.originalAmount) * 100));
+          progressBlock = `
+            <div class="vs-account-detail__progress">
+              <p class="vs-eyebrow">Pay-off progress</p>
+              <div class="vs-progress-bar" role="img" aria-label="${pct}% of ${fmt.money(t.originalAmount)} paid off">
+                <div class="vs-progress-bar__fill" style="--pct: ${pct}%"></div>
+              </div>
+              <p class="vs-account-detail__progress-label">Paid off so far: ${fmt.money(paid)} of ${fmt.money(t.originalAmount)} · ${pct}%</p>
+              <p class="vs-account-detail__progress-sub">${formatRemainingTerm(t.remainingTermMonths)} at ${fmt.money(t.minPayment)} monthly payment</p>
+            </div>
+          `;
+        }
+
+        return `
+          <tr class="vs-table__row vs-table__row--toggle"
+              data-toggle-row="${expandId}">
+            <td>
+              <span class="vs-table__primary">${t.creditor}</span>
+              <span class="vs-table__sub">*${t.mask}</span>
+            </td>
+            <td>${t.type}</td>
+            <td>${fmt.money(t.balance)}</td>
+            <td>${t.utilization == null ? "—" : fmt.percent(t.utilization)}</td>
+            <td><span class="${statusClass}">${t.status}</span></td>
+            <td class="vs-table__chev-col">
+              <button type="button"
+                      class="vs-table__chevron-btn"
+                      aria-expanded="false"
+                      aria-controls="${expandId}"
+                      aria-label="Toggle details for ${t.creditor} *${t.mask}"
+                      data-toggle-btn="${expandId}">
+                <span class="vs-table__chevron" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" width="16" height="16" focusable="false"><path d="M3.5 6 8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </button>
+            </td>
+          </tr>
+          <tr class="vs-table__expand" id="${expandId}" hidden>
+            <td colspan="6">
+              <div class="vs-account-detail">
+                <div class="vs-account-detail__grid">${detailGrid}</div>
+                ${historyBlock}
+                ${progressBlock}
+              </div>
+            </td>
+          </tr>
+        `;
+      }).join("");
+      const note = document.querySelector("#historical-accounts-note");
+      if (report.historicalAccountsNote) note.textContent = report.historicalAccountsNote;
+
+      // Tradeline expand/collapse: delegated on tbody. Click anywhere on row OR on the chevron button toggles.
+      function setOpen(panelId, open) {
+        const panel = document.getElementById(panelId);
+        const btn = document.querySelector(`[data-toggle-btn="${panelId}"]`);
+        const row = document.querySelector(`[data-toggle-row="${panelId}"]`);
+        if (!panel || !btn || !row) return;
+        btn.setAttribute("aria-expanded", open ? "true" : "false");
+        row.classList.toggle("is-open", open);
+        if (open) panel.removeAttribute("hidden");
+        else panel.setAttribute("hidden", "");
+      }
+      function isOpen(panelId) {
+        const btn = document.querySelector(`[data-toggle-btn="${panelId}"]`);
+        return btn?.getAttribute("aria-expanded") === "true";
+      }
+      function closeAll(exceptPanelId) {
+        document.querySelectorAll("[data-toggle-btn]").forEach((b) => {
+          const id = b.getAttribute("data-toggle-btn");
+          if (id !== exceptPanelId && isOpen(id)) setOpen(id, false);
+        });
+      }
+      function toggle(panelId) {
+        const open = isOpen(panelId);
+        closeAll(panelId);
+        setOpen(panelId, !open);
+      }
+      tbody.addEventListener("click", (e) => {
+        if (e.target.closest("a")) return;
+        const btn = e.target.closest("[data-toggle-btn]");
+        if (btn) { toggle(btn.getAttribute("data-toggle-btn")); return; }
+        const row = e.target.closest("[data-toggle-row]");
+        if (row) toggle(row.getAttribute("data-toggle-row"));
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeAll(null);
+      });
+
+      // Inquiries
+      const inqBody = document.querySelector("#inquiries-table tbody");
+      inqBody.innerHTML = (report.inquiries || []).map((q) => {
+        const chipMod = q.type === "hard" ? "watch" : "info";
+        const typeLabel = q.type === "hard" ? "Hard" : "Soft";
+        return `
+          <tr>
+            <td><span class="vs-table__primary">${q.creditor}</span></td>
+            <td><span class="vs-chip vs-chip--${chipMod}">${typeLabel}</span></td>
+            <td>${fmt.dateLong(q.date)}</td>
+            <td>${q.purpose}</td>
+          </tr>
+        `;
+      }).join("");
+
+      // Personal info
+      const pi = report.personalInfo || {};
+      const groups = [
+        { label: "Names", items: pi.names },
+        { label: "Addresses", items: pi.addresses },
+        { label: "Employers", items: pi.employers },
+        { label: "Phones", items: pi.phones },
+      ];
+      const piGrid = document.querySelector("#personal-info-grid");
+      piGrid.innerHTML = groups.map((g) => {
+        if (!g.items || !g.items.length) return "";
+        const rows = g.items.map((it) => {
+          const meta = it.current === true ? "Current" : it.current === false ? "Previous" : it.primary ? "Primary" : "";
+          return `
+            <li class="report-detail__item">
+              <span class="report-detail__value">${it.value}</span>
+              ${meta ? `<span class="report-detail__meta">${meta}</span>` : ""}
+            </li>
+          `;
+        }).join("");
+        return `
+          <div class="report-detail__group">
+            <p class="vs-eyebrow">${g.label}</p>
+            <ul class="report-detail__list vs-mt-3">${rows}</ul>
+          </div>
+        `;
+      }).join("");
+
+      // Public records — empty state
+      const prBody = document.querySelector("#public-records-body");
+      prBody.innerHTML = (report.publicRecords && report.publicRecords.length)
+        ? report.publicRecords.map((r) => `<p class="report-detail__value">${r.title}</p>`).join("")
+        : `
+          <div class="report-detail__empty">
+            <p class="report-detail__empty-headline">No public records on file.</p>
+            <p class="report-detail__empty-body">We will alert you if a bankruptcy, tax lien, or civil judgment is reported.</p>
+          </div>
+        `;
+
+      // Collections — empty state
+      const colBody = document.querySelector("#collections-body");
+      colBody.innerHTML = (report.collections && report.collections.length)
+        ? report.collections.map((c) => `<p class="report-detail__value">${c.title}</p>`).join("")
+        : `
+          <div class="report-detail__empty">
+            <p class="report-detail__empty-headline">No collection accounts.</p>
+            <p class="report-detail__empty-body">If a creditor sends an account to collections, it will appear here and you will receive an alert.</p>
+          </div>
+        `;
+    </script>
+  </body>
+</html>
